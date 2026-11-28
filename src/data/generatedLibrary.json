@@ -1,0 +1,3822 @@
+[
+  {
+    "id": "btech",
+    "title": "B.Tech",
+    "fullName": "Bachelor of Technology",
+    "years": [
+      {
+        "id": "year-1",
+        "title": "Year 1",
+        "subtitle": "1st Year PYQs",
+        "semesters": [
+          {
+            "id": "sem-1",
+            "title": "Semester 1",
+            "subtitle": "1st Semester subjects",
+            "subjects": [
+              {
+                "id": "tch-101",
+                "title": "Engineering Chemistry (TCH-101)",
+                "code": "TCH-101",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-1-tch-101-2024-tch-101-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TCH-101, END, 2024.pdf",
+                      "fileName": "TCH-101, END, 2024.pdf",
+                      "fileSize": "103 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2024/TCH-101, END, 2024.pdf"
+                    },
+                    {
+                      "id": "btech-sem-1-tch-101-2023-tch-101-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TCH-101-END-2023.pdf",
+                      "fileName": "TCH-101-END-2023.pdf",
+                      "fileSize": "191 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2023/TCH-101-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-101",
+                "title": "Fundamentals of Computers & Introduction to Programming (TCS-101)",
+                "code": "TCS-101",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-1-tcs-101-2025-tcs-101-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-101 END 2025.pdf",
+                      "fileName": "TCS-101 END 2025.pdf",
+                      "fileSize": "1.1 MB",
+                      "pdfUrl": "/papers/btech/sem-1/2025/TCS-101 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-1-tcs-101-2024-tcs-101-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TCS-101, END, 2024.pdf",
+                      "fileName": "TCS-101, END, 2024.pdf",
+                      "fileSize": "319 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2024/TCS-101, END, 2024.pdf"
+                    },
+                    {
+                      "id": "btech-sem-1-tcs-101-2023-tcs-101-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TCS-101-END-2023.pdf",
+                      "fileName": "TCS-101-END-2023.pdf",
+                      "fileSize": "260 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2023/TCS-101-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-102",
+                "title": "Introduction to Python Programming (TCS-102)",
+                "code": "TCS-102",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-1-tcs-102-2025-tcs-102-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-102 END 2025.pdf",
+                      "fileName": "TCS-102 END 2025.pdf",
+                      "fileSize": "702 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2025/TCS-102 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tec-101",
+                "title": "Basic Electronics Engineering (TEC-101)",
+                "code": "TEC-101",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-1-tec-101-2025-tec-101-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TEC-101 END 2025.pdf",
+                      "fileName": "TEC-101 END 2025.pdf",
+                      "fileSize": "778 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2025/TEC-101 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-1-tec-101-2024-tec-101-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TEC-101, END, 2024.pdf",
+                      "fileName": "TEC-101, END, 2024.pdf",
+                      "fileSize": "215 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2024/TEC-101, END, 2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tee-101",
+                "title": "Basic Electrical Engineering (TEE-101)",
+                "code": "TEE-101",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-1-tee-101-2025-tee-101-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TEE-101 END 2025.pdf",
+                      "fileName": "TEE-101 END 2025.pdf",
+                      "fileSize": "604 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2025/TEE-101 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-1-tee-101-2024-tee-101-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TEE-101, END, 2024.pdf",
+                      "fileName": "TEE-101, END, 2024.pdf",
+                      "fileSize": "222 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2024/TEE-101, END, 2024.pdf"
+                    },
+                    {
+                      "id": "btech-sem-1-tee-101-2023-tee-101-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TEE-101-END-2023.pdf",
+                      "fileName": "TEE-101-END-2023.pdf",
+                      "fileSize": "134 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2023/TEE-101-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tev-101",
+                "title": "Environmental Science (TEV-101)",
+                "code": "TEV-101",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-1-tev-101-2025-tev-101-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TEV-101 END 2025.pdf",
+                      "fileName": "TEV-101 END 2025.pdf",
+                      "fileSize": "388 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2025/TEV-101 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-1-tev-101-2024-tev-101-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TEV-101, END, 2024.pdf",
+                      "fileName": "TEV-101, END, 2024.pdf",
+                      "fileSize": "126 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2024/TEV-101, END, 2024.pdf"
+                    },
+                    {
+                      "id": "btech-sem-1-tev-101-2023-tev-101-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TEV-101-END-2023.pdf",
+                      "fileName": "TEV-101-END-2023.pdf",
+                      "fileSize": "170 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2023/TEV-101-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "thf-101",
+                "title": "Healthy Living and Fitness (THF-101)",
+                "code": "THF-101",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-1-thf-101-2025-thf-101-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "THF-101 END 2025.pdf",
+                      "fileName": "THF-101 END 2025.pdf",
+                      "fileSize": "1.6 MB",
+                      "pdfUrl": "/papers/btech/sem-1/2025/THF-101 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-1-thf-101-2024-thf-101-ahf-101-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "THF-101- AHF-101, END, 2024.pdf",
+                      "fileName": "THF-101- AHF-101, END, 2024.pdf",
+                      "fileSize": "355 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2024/THF-101- AHF-101, END, 2024.pdf"
+                    },
+                    {
+                      "id": "btech-sem-1-thf-101-2023-thf-101-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "THF-101-END-2023.pdf",
+                      "fileName": "THF-101-END-2023.pdf",
+                      "fileSize": "290 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2023/THF-101-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "thu-101",
+                "title": "Professional Communication (THU-101)",
+                "code": "THU-101",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-1-thu-101-2025-thu-101-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "THU-101 END 2025.pdf",
+                      "fileName": "THU-101 END 2025.pdf",
+                      "fileSize": "915 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2025/THU-101 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-1-thu-101-2024-thu-101-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "THU-101, END, 2024.pdf",
+                      "fileName": "THU-101, END, 2024.pdf",
+                      "fileSize": "264 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2024/THU-101, END, 2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tma-101",
+                "title": "Engineering Mathematics-I (TMA-101)",
+                "code": "TMA-101",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-1-tma-101-2025-tma-101-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TMA-101 END 2025.pdf",
+                      "fileName": "TMA-101 END 2025.pdf",
+                      "fileSize": "508 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2025/TMA-101 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-1-tma-101-2024-tma-101-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TMA-101, END, 2024.pdf",
+                      "fileName": "TMA-101, END, 2024.pdf",
+                      "fileSize": "132 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2024/TMA-101, END, 2024.pdf"
+                    },
+                    {
+                      "id": "btech-sem-1-tma-101-2023-tma-101-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TMA-101-END-2023.pdf",
+                      "fileName": "TMA-101-END-2023.pdf",
+                      "fileSize": "95 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2023/TMA-101-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tma-102",
+                "title": "Engineering Mathematics for Artificial Intelligence-I (TMA-102)",
+                "code": "TMA-102",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-1-tma-102-2025-tma-102-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TMA-102 END 2025.pdf",
+                      "fileName": "TMA-102 END 2025.pdf",
+                      "fileSize": "512 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2025/TMA-102 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tph-101",
+                "title": "Engineering Physics (TPH-101)",
+                "code": "TPH-101",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-1-tph-101-2025-tph-101-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TPH-101 END 2025.pdf",
+                      "fileName": "TPH-101 END 2025.pdf",
+                      "fileSize": "715 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2025/TPH-101 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-1-tph-101-2024-tph-101-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TPH-101, END, 2024.pdf",
+                      "fileName": "TPH-101, END, 2024.pdf",
+                      "fileSize": "127 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2024/TPH-101, END, 2024.pdf"
+                    },
+                    {
+                      "id": "btech-sem-1-tph-101-2023-tph-101-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TPH-101-END-2023.pdf",
+                      "fileName": "TPH-101-END-2023.pdf",
+                      "fileSize": "186 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2023/TPH-101-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "year-2",
+        "title": "Year 2",
+        "subtitle": "2nd Year PYQs",
+        "semesters": [
+          {
+            "id": "sem-3",
+            "title": "Semester 3",
+            "subtitle": "3rd Semester subjects",
+            "subjects": [
+              {
+                "id": "tcs-302",
+                "title": "Data Structures with C (TCS-302)",
+                "code": "TCS-302",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-3-tcs-302-2025-tcs-302-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-302 END 2025.pdf",
+                      "fileName": "TCS-302 END 2025.pdf",
+                      "fileSize": "1.4 MB",
+                      "pdfUrl": "/papers/btech/sem-3/2025/TCS-302 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-3-tcs-302-2024-tcs-302-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TCS-302,END-2024.pdf",
+                      "fileName": "TCS-302,END-2024.pdf",
+                      "fileSize": "533 KB",
+                      "pdfUrl": "/papers/btech/sem-3/2024/TCS-302,END-2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-307",
+                "title": "OOP with C++ (TCS-307)",
+                "code": "TCS-307",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-3-tcs-307-2025-tcs-307-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-307 END 2025.pdf",
+                      "fileName": "TCS-307 END 2025.pdf",
+                      "fileSize": "947 KB",
+                      "pdfUrl": "/papers/btech/sem-3/2025/TCS-307 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-3-tcs-307-2024-tcs-307-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TCS-307,END-2024.pdf",
+                      "fileName": "TCS-307,END-2024.pdf",
+                      "fileSize": "1021 KB",
+                      "pdfUrl": "/papers/btech/sem-3/2024/TCS-307,END-2024.pdf"
+                    },
+                    {
+                      "id": "btech-sem-3-tcs-307-2023-tcs-307-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TCS-307-END-2023.pdf",
+                      "fileName": "TCS-307-END-2023.pdf",
+                      "fileSize": "351 KB",
+                      "pdfUrl": "/papers/btech/sem-3/2023/TCS-307-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-308",
+                "title": "Logic Design & Computer Organization (TCS-308)",
+                "code": "TCS-308",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-3-tcs-308-2025-tcs-308-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-308 END 2025.pdf",
+                      "fileName": "TCS-308 END 2025.pdf",
+                      "fileSize": "403 KB",
+                      "pdfUrl": "/papers/btech/sem-3/2025/TCS-308 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-3-tcs-308-2024-tcs-308-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TCS-308,END-2024.pdf",
+                      "fileName": "TCS-308,END-2024.pdf",
+                      "fileSize": "339 KB",
+                      "pdfUrl": "/papers/btech/sem-3/2024/TCS-308,END-2024.pdf"
+                    },
+                    {
+                      "id": "btech-sem-3-tcs-308-2023-tcs-308-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TCS-308-END-2023.pdf",
+                      "fileName": "TCS-308-END-2023.pdf",
+                      "fileSize": "259 KB",
+                      "pdfUrl": "/papers/btech/sem-3/2023/TCS-308-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-343",
+                "title": "Mathematical Foundations for Artificial Intelligence (TCS-343)",
+                "code": "TCS-343",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-3-tcs-343-2023-tcs-343-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TCS-343-END-2023.pdf",
+                      "fileName": "TCS-343-END-2023.pdf",
+                      "fileSize": "201 KB",
+                      "pdfUrl": "/papers/btech/sem-3/2023/TCS-343-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-346",
+                "title": "Python Programming (TCS-346)",
+                "code": "TCS-346",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-3-tcs-346-2025-tcs-346-end-2025-1-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-346 END 2025 (1).pdf",
+                      "fileName": "TCS-346 END 2025 (1).pdf",
+                      "fileSize": "1.2 MB",
+                      "pdfUrl": "/papers/btech/sem-3/2025/TCS-346 END 2025 (1).pdf"
+                    },
+                    {
+                      "id": "btech-sem-3-tcs-346-2025-tcs-346-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-346 END 2025.pdf",
+                      "fileName": "TCS-346 END 2025.pdf",
+                      "fileSize": "1.2 MB",
+                      "pdfUrl": "/papers/btech/sem-3/2025/TCS-346 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-3-tcs-346-2024-tcs-346-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TCS-346, END-2024.pdf",
+                      "fileName": "TCS-346, END-2024.pdf",
+                      "fileSize": "845 KB",
+                      "pdfUrl": "/papers/btech/sem-3/2024/TCS-346, END-2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-364",
+                "title": "Fundamentals of AI and ML (TCS-364)",
+                "code": "TCS-364",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-3-tcs-364-2025-tcs-364-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-364 END 2025.pdf",
+                      "fileName": "TCS-364 END 2025.pdf",
+                      "fileSize": "1.1 MB",
+                      "pdfUrl": "/papers/btech/sem-3/2025/TCS-364 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-392",
+                "title": "Introduction to Cryptography (TCS-392)",
+                "code": "TCS-392",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-3-tcs-392-2025-tcs-392-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-392 END 2025.pdf",
+                      "fileName": "TCS-392 END 2025.pdf",
+                      "fileSize": "681 KB",
+                      "pdfUrl": "/papers/btech/sem-3/2025/TCS-392 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-3-tcs-392-2024-tcs-392-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TCS-392,END-2024.pdf",
+                      "fileName": "TCS-392,END-2024.pdf",
+                      "fileSize": "447 KB",
+                      "pdfUrl": "/papers/btech/sem-3/2024/TCS-392,END-2024.pdf"
+                    },
+                    {
+                      "id": "btech-sem-3-tcs-392-2023-tcs-392-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TCS-392-END-2023.pdf",
+                      "fileName": "TCS-392-END-2023.pdf",
+                      "fileSize": "136 KB",
+                      "pdfUrl": "/papers/btech/sem-3/2023/TCS-392-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tma-303",
+                "title": "Engineering Mathematics-III (TMA-303)",
+                "code": "TMA-303",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-3-tma-303-2023-tma-303-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TMA-303-END-2023.pdf",
+                      "fileName": "TMA-303-END-2023.pdf",
+                      "fileSize": "293 KB",
+                      "pdfUrl": "/papers/btech/sem-3/2023/TMA-303-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tma-316",
+                "title": "Discrete Structures and Combinatorics (TMA-316)",
+                "code": "TMA-316",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-3-tma-316-2025-tma-316-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TMA-316 END 2025 .pdf",
+                      "fileName": "TMA-316 END 2025 .pdf",
+                      "fileSize": "887 KB",
+                      "pdfUrl": "/papers/btech/sem-3/2025/TMA-316 END 2025 .pdf"
+                    },
+                    {
+                      "id": "btech-sem-3-tma-316-2024-tma-316-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TMA-316,END-2024.pdf",
+                      "fileName": "TMA-316,END-2024.pdf",
+                      "fileSize": "399 KB",
+                      "pdfUrl": "/papers/btech/sem-3/2024/TMA-316,END-2024.pdf"
+                    },
+                    {
+                      "id": "btech-sem-3-tma-316-2023-tma-316-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TMA-316-END-2023.pdf",
+                      "fileName": "TMA-316-END-2023.pdf",
+                      "fileSize": "262 KB",
+                      "pdfUrl": "/papers/btech/sem-3/2023/TMA-316-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "xcs-300",
+                "title": "Career Skills (XCS-300)",
+                "code": "XCS-300",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-3-xcs-300-2023-xcs-300-a-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "XCS-300-(A)-END-2023.pdf",
+                      "fileName": "XCS-300-(A)-END-2023.pdf",
+                      "fileSize": "1.6 MB",
+                      "pdfUrl": "/papers/btech/sem-3/2023/XCS-300-(A)-END-2023.pdf"
+                    },
+                    {
+                      "id": "btech-sem-3-xcs-300-2023-xcs-300-b-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "XCS-300-(B)-END-2023.pdf",
+                      "fileName": "XCS-300-(B)-END-2023.pdf",
+                      "fileSize": "1.7 MB",
+                      "pdfUrl": "/papers/btech/sem-3/2023/XCS-300-(B)-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "year-3",
+        "title": "Year 3",
+        "subtitle": "3rd Year PYQs",
+        "semesters": [
+          {
+            "id": "sem-5",
+            "title": "Semester 5",
+            "subtitle": "5th Semester subjects",
+            "subjects": [
+              {
+                "id": "tcs-502",
+                "title": "Operating System (TCS-502)",
+                "code": "TCS-502",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-5-tcs-502-2025-tcs-502-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-502 END 2025.pdf",
+                      "fileName": "TCS-502 END 2025.pdf",
+                      "fileSize": "714 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2025/TCS-502 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-5-tcs-502-2023-tcs-502-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TCS-502-END-2023.pdf",
+                      "fileName": "TCS-502-END-2023.pdf",
+                      "fileSize": "433 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2023/TCS-502-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-503",
+                "title": "Database Management System (TCS-503)",
+                "code": "TCS-503",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-5-tcs-503-2025-tcs-503-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-503 END 2025.pdf",
+                      "fileName": "TCS-503 END 2025.pdf",
+                      "fileSize": "665 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2025/TCS-503 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-5-tcs-503-2024-tcs-503-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TCS-503,END-2024.pdf",
+                      "fileName": "TCS-503,END-2024.pdf",
+                      "fileSize": "928 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2024/TCS-503,END-2024.pdf"
+                    },
+                    {
+                      "id": "btech-sem-5-tcs-503-2023-tcs-503-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TCS-503-END-2023.pdf",
+                      "fileName": "TCS-503-END-2023.pdf",
+                      "fileSize": "269 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2023/TCS-503-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-509",
+                "title": "Machine Learning (TCS-509)",
+                "code": "TCS-509",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-5-tcs-509-2025-tcs-509-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-509 END 2025.pdf",
+                      "fileName": "TCS-509 END 2025.pdf",
+                      "fileSize": "753 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2025/TCS-509 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-5-tcs-509-2024-tcs-509-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TCS-509,END-2024.pdf",
+                      "fileName": "TCS-509,END-2024.pdf",
+                      "fileSize": "820 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2024/TCS-509,END-2024.pdf"
+                    },
+                    {
+                      "id": "btech-sem-5-tcs-509-2023-tcs-509-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TCS-509-END-2023.pdf",
+                      "fileName": "TCS-509-END-2023.pdf",
+                      "fileSize": "261 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2023/TCS-509-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-511",
+                "title": "Computer Networks (TCS-511)",
+                "code": "TCS-511",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-5-tcs-511-2025-tcs-511-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-511 END 2025.pdf",
+                      "fileName": "TCS-511 END 2025.pdf",
+                      "fileSize": "732 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2025/TCS-511 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-5-tcs-511-2024-tcs-511-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TCS-511,END-2024.pdf",
+                      "fileName": "TCS-511,END-2024.pdf",
+                      "fileSize": "601 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2024/TCS-511,END-2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-512",
+                "title": "Artificial Intelligence and Machine Learning (TCS-512)",
+                "code": "TCS-512",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-5-tcs-512-2024-tcs-512-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TCS-512,END-2024.pdf",
+                      "fileName": "TCS-512,END-2024.pdf",
+                      "fileSize": "517 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2024/TCS-512,END-2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-514",
+                "title": "Computer Networks-I (TCS-514)",
+                "code": "TCS-514",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-5-tcs-514-2025-tcs-514-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-514 END 2025.pdf",
+                      "fileName": "TCS-514 END 2025.pdf",
+                      "fileSize": "864 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2025/TCS-514 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-519",
+                "title": "Natural Language Processing (TCS-519)",
+                "code": "TCS-519",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-5-tcs-519-2024-tcs-519-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TCS-519,END-2024.pdf",
+                      "fileName": "TCS-519,END-2024.pdf",
+                      "fileSize": "283 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2024/TCS-519,END-2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-531",
+                "title": "Communication Model and Protocols (TCS-531)",
+                "code": "TCS-531",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-5-tcs-531-2024-tcs-531-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TCS-531,END-2024.pdf",
+                      "fileName": "TCS-531,END-2024.pdf",
+                      "fileSize": "409 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2024/TCS-531,END-2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-548",
+                "title": "Computer Vision (TCS-548)",
+                "code": "TCS-548",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-5-tcs-548-2023-tcs-548-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TCS-548-END-2023.pdf",
+                      "fileName": "TCS-548-END-2023.pdf",
+                      "fileSize": "211 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2023/TCS-548-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-552",
+                "title": "Cloud-based Application Development and Management (TCS-552)",
+                "code": "TCS-552",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-5-tcs-552-2025-tcs-552-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-552 END 2025.pdf",
+                      "fileName": "TCS-552 END 2025.pdf",
+                      "fileSize": "461 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2025/TCS-552 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-564",
+                "title": "Neural Language Processing and Computer Vision (TCS-564)",
+                "code": "TCS-564",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-5-tcs-564-2025-tcs-564-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-564 END 2025.pdf",
+                      "fileName": "TCS-564 END 2025.pdf",
+                      "fileSize": "761 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2025/TCS-564 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-592",
+                "title": "Ethical Hacking (TCS-592)",
+                "code": "TCS-592",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-5-tcs-592-2023-tcs-592-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TCS-592-END-2023.pdf",
+                      "fileName": "TCS-592-END-2023.pdf",
+                      "fileSize": "106 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2023/TCS-592-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-595",
+                "title": "Security Audit and Compliance-I (TCS-595)",
+                "code": "TCS-595",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-5-tcs-595-2025-tcs-595-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-595 END 2025.pdf",
+                      "fileName": "TCS-595 END 2025.pdf",
+                      "fileSize": "615 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2025/TCS-595 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-597",
+                "title": "Computer System Security (TCS-597)",
+                "code": "TCS-597",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-5-tcs-597-2025-tcs-597-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCS-597 END 2025.pdf",
+                      "fileName": "TCS-597 END 2025.pdf",
+                      "fileSize": "714 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2025/TCS-597 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tma-502",
+                "title": "Computer Based Numerical and Statistical Techniques (TMA-502)",
+                "code": "TMA-502",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-5-tma-502-2024-tma-502-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TMA-502, END-2024.pdf",
+                      "fileName": "TMA-502, END-2024.pdf",
+                      "fileSize": "516 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2024/TMA-502, END-2024.pdf"
+                    },
+                    {
+                      "id": "btech-sem-5-tma-502-2023-tma-502-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TMA-502-END-2023.pdf",
+                      "fileName": "TMA-502-END-2023.pdf",
+                      "fileSize": "403 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2023/TMA-502-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "xcs-501",
+                "title": "Career Skills (XCS-501)",
+                "code": "XCS-501",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-5-xcs-501-2023-xcs-501-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "XCS-501-END-2023.pdf",
+                      "fileName": "XCS-501-END-2023.pdf",
+                      "fileSize": "2.1 MB",
+                      "pdfUrl": "/papers/btech/sem-5/2023/XCS-501-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bba",
+    "title": "BBA",
+    "fullName": "Bachelor of Business Administration",
+    "years": [
+      {
+        "id": "year-1",
+        "title": "Year 1",
+        "subtitle": "1st Year PYQs",
+        "semesters": [
+          {
+            "id": "sem-1",
+            "title": "Semester 1",
+            "subtitle": "1st Semester subjects",
+            "subjects": [
+              {
+                "id": "bba-101",
+                "title": "Principles & Practices of Management (BBA-101)",
+                "code": "BBA-101",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-1-bba-101-2025-bba-101-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA-101 END 2025.pdf",
+                      "fileName": "BBA-101 END 2025.pdf",
+                      "fileSize": "504 KB",
+                      "pdfUrl": "/papers/bba/sem-1/2025/BBA-101 END 2025.pdf"
+                    },
+                    {
+                      "id": "bba-sem-1-bba-101-2024-bba-101-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-101, END, 2024.pdf",
+                      "fileName": "BBA-101, END, 2024.pdf",
+                      "fileSize": "148 KB",
+                      "pdfUrl": "/papers/bba/sem-1/2024/BBA-101, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-1-bba-101-2023-bba-101-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-101-END-2023.pdf",
+                      "fileName": "BBA-101-END-2023.pdf",
+                      "fileSize": "164 KB",
+                      "pdfUrl": "/papers/bba/sem-1/2023/BBA-101-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-102",
+                "title": "Business Communication-I (BBA-102)",
+                "code": "BBA-102",
+                "subtitle": "4 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-1-bba-102-2025-bba-102-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA-102 END 2025.pdf",
+                      "fileName": "BBA-102 END 2025.pdf",
+                      "fileSize": "681 KB",
+                      "pdfUrl": "/papers/bba/sem-1/2025/BBA-102 END 2025.pdf"
+                    },
+                    {
+                      "id": "bba-sem-1-bba-102-2024-bba-102-2024-end-term-year-back-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term (Back)",
+                      "subtitle": "BBA-102, 2024 (END TERM YEAR BACK).pdf",
+                      "fileName": "BBA-102, 2024 (END TERM YEAR BACK).pdf",
+                      "fileSize": "1.4 MB",
+                      "pdfUrl": "/papers/bba/sem-1/2024/BBA-102, 2024 (END TERM YEAR BACK).pdf"
+                    },
+                    {
+                      "id": "bba-sem-1-bba-102-2024-bba-102-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-102, END, 2024.pdf",
+                      "fileName": "BBA-102, END, 2024.pdf",
+                      "fileSize": "237 KB",
+                      "pdfUrl": "/papers/bba/sem-1/2024/BBA-102, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-1-bba-102-2023-bba-102-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-102-END-2023.pdf",
+                      "fileName": "BBA-102-END-2023.pdf",
+                      "fileSize": "217 KB",
+                      "pdfUrl": "/papers/bba/sem-1/2023/BBA-102-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-103",
+                "title": "Financial Accounting (BBA-103)",
+                "code": "BBA-103",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-1-bba-103-2025-bba-103-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA-103 END 2025.pdf",
+                      "fileName": "BBA-103 END 2025.pdf",
+                      "fileSize": "1.1 MB",
+                      "pdfUrl": "/papers/bba/sem-1/2025/BBA-103 END 2025.pdf"
+                    },
+                    {
+                      "id": "bba-sem-1-bba-103-2024-bba-103-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-103, END, 2024.pdf",
+                      "fileName": "BBA-103, END, 2024.pdf",
+                      "fileSize": "278 KB",
+                      "pdfUrl": "/papers/bba/sem-1/2024/BBA-103, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-1-bba-103-2023-bba-103-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-103-END-2023.pdf",
+                      "fileName": "BBA-103-END-2023.pdf",
+                      "fileSize": "186 KB",
+                      "pdfUrl": "/papers/bba/sem-1/2023/BBA-103-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-104",
+                "title": "Business Economics (BBA-104)",
+                "code": "BBA-104",
+                "subtitle": "5 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-1-bba-104-2025-bba-104-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA-104 END 2025.pdf",
+                      "fileName": "BBA-104 END 2025.pdf",
+                      "fileSize": "740 KB",
+                      "pdfUrl": "/papers/bba/sem-1/2025/BBA-104 END 2025.pdf"
+                    },
+                    {
+                      "id": "bba-sem-1-bba-104-2024-bba-104-2024-end-term-back-1-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term (Back)",
+                      "subtitle": "BBA-104, 2024 (END TERM BACK) (1).pdf",
+                      "fileName": "BBA-104, 2024 (END TERM BACK) (1).pdf",
+                      "fileSize": "2.4 MB",
+                      "pdfUrl": "/papers/bba/sem-1/2024/BBA-104, 2024 (END TERM BACK) (1).pdf"
+                    },
+                    {
+                      "id": "bba-sem-1-bba-104-2024-bba-104-2024-end-term-back-2-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term (Back)",
+                      "subtitle": "BBA-104, 2024 (END TERM BACK) (2).pdf",
+                      "fileName": "BBA-104, 2024 (END TERM BACK) (2).pdf",
+                      "fileSize": "2.2 MB",
+                      "pdfUrl": "/papers/bba/sem-1/2024/BBA-104, 2024 (END TERM BACK) (2).pdf"
+                    },
+                    {
+                      "id": "bba-sem-1-bba-104-2024-bba-104-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-104, END, 2024.pdf",
+                      "fileName": "BBA-104, END, 2024.pdf",
+                      "fileSize": "251 KB",
+                      "pdfUrl": "/papers/bba/sem-1/2024/BBA-104, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-1-bba-104-2023-bba-104-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-104-END-2023.pdf",
+                      "fileName": "BBA-104-END-2023.pdf",
+                      "fileSize": "326 KB",
+                      "pdfUrl": "/papers/bba/sem-1/2023/BBA-104-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-105",
+                "title": "Business Communication (BBA-105)",
+                "code": "BBA-105",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-1-bba-105-2023-bba-105-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-105-END-2023.pdf",
+                      "fileName": "BBA-105-END-2023.pdf",
+                      "fileSize": "154 KB",
+                      "pdfUrl": "/papers/bba/sem-1/2023/BBA-105-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-106",
+                "title": "Indian Knowledge System (BBA-106)",
+                "code": "BBA-106",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-1-bba-106-2025-bba-106-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA-106 END 2025.pdf",
+                      "fileName": "BBA-106 END 2025.pdf",
+                      "fileSize": "411 KB",
+                      "pdfUrl": "/papers/bba/sem-1/2025/BBA-106 END 2025.pdf"
+                    },
+                    {
+                      "id": "bba-sem-1-bba-106-2024-bba-106-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-106, END, 2024.pdf",
+                      "fileName": "BBA-106, END, 2024.pdf",
+                      "fileSize": "184 KB",
+                      "pdfUrl": "/papers/bba/sem-1/2024/BBA-106, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-1-bba-106-2023-bba-106-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-106-END-2023.pdf",
+                      "fileName": "BBA-106-END-2023.pdf",
+                      "fileSize": "175 KB",
+                      "pdfUrl": "/papers/bba/sem-1/2023/BBA-106-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-107",
+                "title": "Environmental Sustainability Studies (BBA-107)",
+                "code": "BBA-107",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-1-bba-107-2025-bba-107-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA-107 END 2025.pdf",
+                      "fileName": "BBA-107 END 2025.pdf",
+                      "fileSize": "422 KB",
+                      "pdfUrl": "/papers/bba/sem-1/2025/BBA-107 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "year-2",
+        "title": "Year 2",
+        "subtitle": "2nd Year PYQs",
+        "semesters": [
+          {
+            "id": "sem-3",
+            "title": "Semester 3",
+            "subtitle": "3rd Semester subjects",
+            "subjects": [
+              {
+                "id": "bba-301",
+                "title": "Management Accounting (BBA-301)",
+                "code": "BBA-301",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-3-bba-301-2025-bba-301-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA-301 END 2025.pdf",
+                      "fileName": "BBA-301 END 2025.pdf",
+                      "fileSize": "1.2 MB",
+                      "pdfUrl": "/papers/bba/sem-3/2025/BBA-301 END 2025.pdf"
+                    },
+                    {
+                      "id": "bba-sem-3-bba-301-2024-bba-301-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-301, END, 2024.pdf",
+                      "fileName": "BBA-301, END, 2024.pdf",
+                      "fileSize": "403 KB",
+                      "pdfUrl": "/papers/bba/sem-3/2024/BBA-301, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-3-bba-301-2023-bba-301-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-301-END-2023.pdf",
+                      "fileName": "BBA-301-END-2023.pdf",
+                      "fileSize": "436 KB",
+                      "pdfUrl": "/papers/bba/sem-3/2023/BBA-301-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-302",
+                "title": "Legal and Ethical Issues in Business (BBA-302)",
+                "code": "BBA-302",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-3-bba-302-2025-bba-302-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA-302 END 2025.pdf",
+                      "fileName": "BBA-302 END 2025.pdf",
+                      "fileSize": "465 KB",
+                      "pdfUrl": "/papers/bba/sem-3/2025/BBA-302 END 2025.pdf"
+                    },
+                    {
+                      "id": "bba-sem-3-bba-302-2024-bba-302-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-302, END, 2024.pdf",
+                      "fileName": "BBA-302, END, 2024.pdf",
+                      "fileSize": "186 KB",
+                      "pdfUrl": "/papers/bba/sem-3/2024/BBA-302, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-3-bba-302-2023-bba-302-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-302-END-2023.pdf",
+                      "fileName": "BBA-302-END-2023.pdf",
+                      "fileSize": "201 KB",
+                      "pdfUrl": "/papers/bba/sem-3/2023/BBA-302-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-303",
+                "title": "Human Resource Management (BBA-303)",
+                "code": "BBA-303",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-3-bba-303-2025-bba-303-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA-303 END 2025.pdf",
+                      "fileName": "BBA-303 END 2025.pdf",
+                      "fileSize": "468 KB",
+                      "pdfUrl": "/papers/bba/sem-3/2025/BBA-303 END 2025.pdf"
+                    },
+                    {
+                      "id": "bba-sem-3-bba-303-2024-bba-303-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-303, END, 2024.pdf",
+                      "fileName": "BBA-303, END, 2024.pdf",
+                      "fileSize": "235 KB",
+                      "pdfUrl": "/papers/bba/sem-3/2024/BBA-303, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-3-bba-303-2023-bba-303-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-303-END-2023.pdf",
+                      "fileName": "BBA-303-END-2023.pdf",
+                      "fileSize": "187 KB",
+                      "pdfUrl": "/papers/bba/sem-3/2023/BBA-303-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-304",
+                "title": "Macro Economics (BBA-304)",
+                "code": "BBA-304",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-3-bba-304-2023-bba-304-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-304-END-2023.pdf",
+                      "fileName": "BBA-304-END-2023.pdf",
+                      "fileSize": "233 KB",
+                      "pdfUrl": "/papers/bba/sem-3/2023/BBA-304-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-305",
+                "title": "Management Information System (BBA-305)",
+                "code": "BBA-305",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-3-bba-305-2025-bba-305-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA-305 END 2025.pdf",
+                      "fileName": "BBA-305 END 2025.pdf",
+                      "fileSize": "623 KB",
+                      "pdfUrl": "/papers/bba/sem-3/2025/BBA-305 END 2025.pdf"
+                    },
+                    {
+                      "id": "bba-sem-3-bba-305-2024-bba-305-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-305, END, 2024.pdf",
+                      "fileName": "BBA-305, END, 2024.pdf",
+                      "fileSize": "241 KB",
+                      "pdfUrl": "/papers/bba/sem-3/2024/BBA-305, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-3-bba-305-2023-bba-305-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-305-END-2023.pdf",
+                      "fileName": "BBA-305-END-2023.pdf",
+                      "fileSize": "189 KB",
+                      "pdfUrl": "/papers/bba/sem-3/2023/BBA-305-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-306",
+                "title": "Consumer Protection Act (BBA-306)",
+                "code": "BBA-306",
+                "subtitle": "4 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-3-bba-306-2025-bba-306-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA-306 END 2025.pdf",
+                      "fileName": "BBA-306 END 2025.pdf",
+                      "fileSize": "659 KB",
+                      "pdfUrl": "/papers/bba/sem-3/2025/BBA-306 END 2025.pdf"
+                    },
+                    {
+                      "id": "bba-sem-3-bba-306-2024-bba-306-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-306, END, 2024.pdf",
+                      "fileName": "BBA-306, END, 2024.pdf",
+                      "fileSize": "169 KB",
+                      "pdfUrl": "/papers/bba/sem-3/2024/BBA-306, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-3-bba-306-2023-bba-306-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-306-END-2023.pdf",
+                      "fileName": "BBA-306-END-2023.pdf",
+                      "fileSize": "2.4 MB",
+                      "pdfUrl": "/papers/bba/sem-3/2023/BBA-306-END-2023.pdf"
+                    },
+                    {
+                      "id": "bba-sem-3-bba-306-2023-bba-306-mid-2023-a-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 Mid Term",
+                      "subtitle": "BBA-306-MID-2023(A).pdf",
+                      "fileName": "BBA-306-MID-2023(A).pdf",
+                      "fileSize": "2.2 MB",
+                      "pdfUrl": "/papers/bba/sem-3/2023/BBA-306-MID-2023(A).pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "year-3",
+        "title": "Year 3",
+        "subtitle": "3rd Year PYQs",
+        "semesters": [
+          {
+            "id": "sem-5",
+            "title": "Semester 5",
+            "subtitle": "5th Semester subjects",
+            "subjects": [
+              {
+                "id": "bba-501",
+                "title": "Strategic Management / Indian Economy (BBA-501)",
+                "code": "BBA-501",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-5-bba-501-2025-bba-501-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA-501 END 2025.pdf",
+                      "fileName": "BBA-501 END 2025.pdf",
+                      "fileSize": "376 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2025/BBA-501 END 2025.pdf"
+                    },
+                    {
+                      "id": "bba-sem-5-bba-501-2024-bba-501-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-501, END, 2024.pdf",
+                      "fileName": "BBA-501, END, 2024.pdf",
+                      "fileSize": "166 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2024/BBA-501, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-5-bba-501-2023-bba-501-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-501-END-2023.pdf",
+                      "fileName": "BBA-501-END-2023.pdf",
+                      "fileSize": "178 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2023/BBA-501-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-502",
+                "title": "Logistics and Supply Chain Management (BBA-502)",
+                "code": "BBA-502",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-5-bba-502-2025-bba-502-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA-502 END 2025.pdf",
+                      "fileName": "BBA-502 END 2025.pdf",
+                      "fileSize": "453 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2025/BBA-502 END 2025.pdf"
+                    },
+                    {
+                      "id": "bba-sem-5-bba-502-2024-bba-502-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-502, END, 2024.pdf",
+                      "fileName": "BBA-502, END, 2024.pdf",
+                      "fileSize": "163 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2024/BBA-502, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-5-bba-502-2023-bba-502-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-502-END-2023.pdf",
+                      "fileName": "BBA-502-END-2023.pdf",
+                      "fileSize": "175 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2023/BBA-502-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-503",
+                "title": "E-Commerce (BBA-503)",
+                "code": "BBA-503",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-5-bba-503-2024-bba-503-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-503, END, 2024.pdf",
+                      "fileName": "BBA-503, END, 2024.pdf",
+                      "fileSize": "333 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2024/BBA-503, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-5-bba-503-2023-bba-503-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-503-END-2023.pdf",
+                      "fileName": "BBA-503-END-2023.pdf",
+                      "fileSize": "181 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2023/BBA-503-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-504-f1",
+                "title": "Working Capital Management (BBA-504-F1)",
+                "code": "BBA-504-F1",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-5-bba-504-f1-2024-bba-504-f1-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-504 F1, END, 2024.pdf",
+                      "fileName": "BBA-504 F1, END, 2024.pdf",
+                      "fileSize": "344 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2024/BBA-504 F1, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-5-bba-504-f1-2023-bba-504-f1-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-504-F1-END-2023.pdf",
+                      "fileName": "BBA-504-F1-END-2023.pdf",
+                      "fileSize": "298 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2023/BBA-504-F1-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-504-f2",
+                "title": "Direct Tax Law (BBA-504-F2)",
+                "code": "BBA-504-F2",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-5-bba-504-f2-2024-bba-504-f2-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-504 F2, END, 2024.pdf",
+                      "fileName": "BBA-504 F2, END, 2024.pdf",
+                      "fileSize": "228 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2024/BBA-504 F2, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-5-bba-504-f2-2023-bba-504-f2-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-504-F2-END-2023.pdf",
+                      "fileName": "BBA-504-F2-END-2023.pdf",
+                      "fileSize": "300 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2023/BBA-504-F2-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-504-h1",
+                "title": "Performance Management (BBA-504-H1)",
+                "code": "BBA-504-H1",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-5-bba-504-h1-2024-bba-504-h1-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-504 H1, END, 2024.pdf",
+                      "fileName": "BBA-504 H1, END, 2024.pdf",
+                      "fileSize": "141 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2024/BBA-504 H1, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-5-bba-504-h1-2023-bba-504-h1-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-504-H1-END-2023.pdf",
+                      "fileName": "BBA-504-H1-END-2023.pdf",
+                      "fileSize": "179 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2023/BBA-504-H1-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-504-h2",
+                "title": "Industrial Relations (BBA-504-H2)",
+                "code": "BBA-504-H2",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-5-bba-504-h2-2024-bba-504-h2-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-504 H2, END, 2024.pdf",
+                      "fileName": "BBA-504 H2, END, 2024.pdf",
+                      "fileSize": "117 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2024/BBA-504 H2, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-5-bba-504-h2-2023-bba-504-h2-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-504-H2-END-2023.pdf",
+                      "fileName": "BBA-504-H2-END-2023.pdf",
+                      "fileSize": "182 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2023/BBA-504-H2-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-504-m1",
+                "title": "Advertising (BBA-504-M1)",
+                "code": "BBA-504-M1",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-5-bba-504-m1-2024-bba-504-m1-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-504 M1, END, 2024.pdf",
+                      "fileName": "BBA-504 M1, END, 2024.pdf",
+                      "fileSize": "158 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2024/BBA-504 M1, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bba-sem-5-bba-504-m1-2023-bba-504-m1-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-504-M1-END-2023.pdf",
+                      "fileName": "BBA-504-M1-END-2023.pdf",
+                      "fileSize": "205 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2023/BBA-504-M1-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-504-m2",
+                "title": "Sales Management (BBA-504-M2)",
+                "code": "BBA-504-M2",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-5-bba-504-m2-2024-bba-504-m2-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BBA-504 M2, END, 2024.pdf",
+                      "fileName": "BBA-504 M2, END, 2024.pdf",
+                      "fileSize": "145 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2024/BBA-504 M2, END, 2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-506",
+                "title": "Career Skills (BBA-506)",
+                "code": "BBA-506",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-5-bba-506-2023-bba-506-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BBA-506-END-2023.pdf",
+                      "fileName": "BBA-506-END-2023.pdf",
+                      "fileSize": "1.8 MB",
+                      "pdfUrl": "/papers/bba/sem-5/2023/BBA-506-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-dse-f1",
+                "title": "Working Capital Management (BBA-DSE-F1)",
+                "code": "BBA-DSE-F1",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-5-bba-dse-f1-2025-bba-dse-f1-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA DSE F1 END 2025.pdf",
+                      "fileName": "BBA DSE F1 END 2025.pdf",
+                      "fileSize": "734 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2025/BBA DSE F1 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-dse-f2",
+                "title": "Financial Institutions & Services (BBA-DSE-F2)",
+                "code": "BBA-DSE-F2",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-5-bba-dse-f2-2025-bba-dse-f2-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA DSE F2 END 2025.pdf",
+                      "fileName": "BBA DSE F2 END 2025.pdf",
+                      "fileSize": "381 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2025/BBA DSE F2 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-dse-h1",
+                "title": "Performance Management (BBA-DSE-H1)",
+                "code": "BBA-DSE-H1",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-5-bba-dse-h1-2025-bba-dse-h1-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA DSE H1 END 2025.pdf",
+                      "fileName": "BBA DSE H1 END 2025.pdf",
+                      "fileSize": "432 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2025/BBA DSE H1 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-dse-h2",
+                "title": "Industrial Relations (BBA-DSE-H2)",
+                "code": "BBA-DSE-H2",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-5-bba-dse-h2-2025-bba-dse-h2-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA DSE H2 END 2025.pdf",
+                      "fileName": "BBA DSE H2 END 2025.pdf",
+                      "fileSize": "518 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2025/BBA DSE H2 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-dse-m1",
+                "title": "Advertising (BBA-DSE-M1)",
+                "code": "BBA-DSE-M1",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-5-bba-dse-m1-2025-bba-dse-m1-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA DSE M1 END 2025.pdf",
+                      "fileName": "BBA DSE M1 END 2025.pdf",
+                      "fileSize": "488 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2025/BBA DSE M1 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bba-dse-m2",
+                "title": "Sales Management (BBA-DSE-M2)",
+                "code": "BBA-DSE-M2",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bba-sem-5-bba-dse-m2-2025-bba-dse-m2-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BBA DSE M2 END 2025.pdf",
+                      "fileName": "BBA DSE M2 END 2025.pdf",
+                      "fileSize": "474 KB",
+                      "pdfUrl": "/papers/bba/sem-5/2025/BBA DSE M2 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bca",
+    "title": "BCA",
+    "fullName": "Bachelor of Computer Applications",
+    "years": [
+      {
+        "id": "year-1",
+        "title": "Year 1",
+        "subtitle": "1st Year PYQs",
+        "semesters": [
+          {
+            "id": "sem-1",
+            "title": "Semester 1",
+            "subtitle": "1st Semester subjects",
+            "subjects": [
+              {
+                "id": "tbc-101",
+                "title": "Computational Thinking and Fundamentals of IT (TBC-101)",
+                "code": "TBC-101",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-1-tbc-101-2025-tbc-101-tbl-101-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBC-101, TBL-101 END 2025.pdf",
+                      "fileName": "TBC-101, TBL-101 END 2025.pdf",
+                      "fileSize": "534 KB",
+                      "pdfUrl": "/papers/bca/sem-1/2025/TBC-101, TBL-101 END 2025.pdf"
+                    },
+                    {
+                      "id": "bca-sem-1-tbc-101-2024-tbc-101-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TBC-101-END-2024.pdf",
+                      "fileName": "TBC-101-END-2024.pdf",
+                      "fileSize": "105 KB",
+                      "pdfUrl": "/papers/bca/sem-1/2024/TBC-101-END-2024.pdf"
+                    },
+                    {
+                      "id": "bca-sem-1-tbc-101-2023-tbc-101-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TBC-101-END-2023.pdf",
+                      "fileName": "TBC-101-END-2023.pdf",
+                      "fileSize": "168 KB",
+                      "pdfUrl": "/papers/bca/sem-1/2023/TBC-101-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-102",
+                "title": "Foundations of Computer Programming (TBC-102)",
+                "code": "TBC-102",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-1-tbc-102-2025-tbc-102-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBC-102 END 2025.pdf",
+                      "fileName": "TBC-102 END 2025.pdf",
+                      "fileSize": "468 KB",
+                      "pdfUrl": "/papers/bca/sem-1/2025/TBC-102 END 2025.pdf"
+                    },
+                    {
+                      "id": "bca-sem-1-tbc-102-2024-tbc-102-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TBC-102-END-2024.pdf",
+                      "fileName": "TBC-102-END-2024.pdf",
+                      "fileSize": "74 KB",
+                      "pdfUrl": "/papers/bca/sem-1/2024/TBC-102-END-2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-103",
+                "title": "Mathematical Foundations of Computer Science (TBC-103)",
+                "code": "TBC-103",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-1-tbc-103-2025-tbc-103-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBC-103 END 2025.pdf",
+                      "fileName": "TBC-103 END 2025.pdf",
+                      "fileSize": "672 KB",
+                      "pdfUrl": "/papers/bca/sem-1/2025/TBC-103 END 2025.pdf"
+                    },
+                    {
+                      "id": "bca-sem-1-tbc-103-2024-tbc-103-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TBC-103-END-2024.pdf",
+                      "fileName": "TBC-103-END-2024.pdf",
+                      "fileSize": "104 KB",
+                      "pdfUrl": "/papers/bca/sem-1/2024/TBC-103-END-2024.pdf"
+                    },
+                    {
+                      "id": "bca-sem-1-tbc-103-2023-tbc-103-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TBC-103-END-2023.pdf",
+                      "fileName": "TBC-103-END-2023.pdf",
+                      "fileSize": "235 KB",
+                      "pdfUrl": "/papers/bca/sem-1/2023/TBC-103-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-104",
+                "title": "Professional Communication (TBC-104)",
+                "code": "TBC-104",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-1-tbc-104-2025-tbc-104-tbi-104-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBC-104, TBI-104 END 2025.pdf",
+                      "fileName": "TBC-104, TBI-104 END 2025.pdf",
+                      "fileSize": "1.1 MB",
+                      "pdfUrl": "/papers/bca/sem-1/2025/TBC-104, TBI-104 END 2025.pdf"
+                    },
+                    {
+                      "id": "bca-sem-1-tbc-104-2024-tbc-104-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TBC-104-END-2024.pdf",
+                      "fileName": "TBC-104-END-2024.pdf",
+                      "fileSize": "367 KB",
+                      "pdfUrl": "/papers/bca/sem-1/2024/TBC-104-END-2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-111",
+                "title": "Basic Mathematics-I (Bridge Course) (TBC-111)",
+                "code": "TBC-111",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-1-tbc-111-2025-tbc-111-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBC-111 END 2025.pdf",
+                      "fileName": "TBC-111 END 2025.pdf",
+                      "fileSize": "2.3 MB",
+                      "pdfUrl": "/papers/bca/sem-1/2025/TBC-111 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbd-102",
+                "title": "Fundamentals of Python Programming (TBD-102)",
+                "code": "TBD-102",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-1-tbd-102-2025-tbd-102-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBD-102 END 2025.pdf",
+                      "fileName": "TBD-102 END 2025.pdf",
+                      "fileSize": "645 KB",
+                      "pdfUrl": "/papers/bca/sem-1/2025/TBD-102 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbd-103",
+                "title": "Mathematical Foundations for AI (TBD-103)",
+                "code": "TBD-103",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-1-tbd-103-2025-tbd-103-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBD-103 END 2025.pdf",
+                      "fileName": "TBD-103 END 2025.pdf",
+                      "fileSize": "668 KB",
+                      "pdfUrl": "/papers/bca/sem-1/2025/TBD-103 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "thu-101",
+                "title": "Professional Communication (THU-101)",
+                "code": "THU-101",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-1-thu-101-2023-thu-101-end-2023-bca-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "THU_101_END_2023(BCA).pdf",
+                      "fileName": "THU_101_END_2023(BCA).pdf",
+                      "fileSize": "513 KB",
+                      "pdfUrl": "/papers/bca/sem-1/2023/THU_101_END_2023(BCA).pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "year-2",
+        "title": "Year 2",
+        "subtitle": "2nd Year PYQs",
+        "semesters": [
+          {
+            "id": "sem-3",
+            "title": "Semester 3",
+            "subtitle": "3rd Semester subjects",
+            "subjects": [
+              {
+                "id": "tbc-301",
+                "title": "Introduction to Data Structures (TBC-301)",
+                "code": "TBC-301",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-3-tbc-301-2025-tbc-301-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBC-301 END 2025.pdf",
+                      "fileName": "TBC-301 END 2025.pdf",
+                      "fileSize": "591 KB",
+                      "pdfUrl": "/papers/bca/sem-3/2025/TBC-301 END 2025.pdf"
+                    },
+                    {
+                      "id": "bca-sem-3-tbc-301-2024-tbc-301-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TBC-301-END-2024.pdf",
+                      "fileName": "TBC-301-END-2024.pdf",
+                      "fileSize": "79 KB",
+                      "pdfUrl": "/papers/bca/sem-3/2024/TBC-301-END-2024.pdf"
+                    },
+                    {
+                      "id": "bca-sem-3-tbc-301-2023-tbc-301-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TBC-301-END-2023.pdf",
+                      "fileName": "TBC-301-END-2023.pdf",
+                      "fileSize": "204 KB",
+                      "pdfUrl": "/papers/bca/sem-3/2023/TBC-301-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-302",
+                "title": "Introduction to Database Management System (TBC-302)",
+                "code": "TBC-302",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-3-tbc-302-2025-tbc-302-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBC-302 END 2025.pdf",
+                      "fileName": "TBC-302 END 2025.pdf",
+                      "fileSize": "1.0 MB",
+                      "pdfUrl": "/papers/bca/sem-3/2025/TBC-302 END 2025.pdf"
+                    },
+                    {
+                      "id": "bca-sem-3-tbc-302-2024-tbc-302-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TBC-302-END-2024.pdf",
+                      "fileName": "TBC-302-END-2024.pdf",
+                      "fileSize": "145 KB",
+                      "pdfUrl": "/papers/bca/sem-3/2024/TBC-302-END-2024.pdf"
+                    },
+                    {
+                      "id": "bca-sem-3-tbc-302-2023-tbc-302-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TBC-302-END-2023.pdf",
+                      "fileName": "TBC-302-END-2023.pdf",
+                      "fileSize": "278 KB",
+                      "pdfUrl": "/papers/bca/sem-3/2023/TBC-302-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-303",
+                "title": "Digital Logic Design (TBC-303)",
+                "code": "TBC-303",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-3-tbc-303-2025-tbc-303-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBC-303 END 2025.pdf",
+                      "fileName": "TBC-303 END 2025.pdf",
+                      "fileSize": "369 KB",
+                      "pdfUrl": "/papers/bca/sem-3/2025/TBC-303 END 2025.pdf"
+                    },
+                    {
+                      "id": "bca-sem-3-tbc-303-2024-tbc-303-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TBC-303-END-2024.pdf",
+                      "fileName": "TBC-303-END-2024.pdf",
+                      "fileSize": "96 KB",
+                      "pdfUrl": "/papers/bca/sem-3/2024/TBC-303-END-2024.pdf"
+                    },
+                    {
+                      "id": "bca-sem-3-tbc-303-2023-tbc-303-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TBC-303-END-2023.pdf",
+                      "fileName": "TBC-303-END-2023.pdf",
+                      "fileSize": "280 KB",
+                      "pdfUrl": "/papers/bca/sem-3/2023/TBC-303-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-304",
+                "title": "Python Programming (TBC-304)",
+                "code": "TBC-304",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-3-tbc-304-2024-tbc-304-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TBC-304-END-2024.pdf",
+                      "fileName": "TBC-304-END-2024.pdf",
+                      "fileSize": "126 KB",
+                      "pdfUrl": "/papers/bca/sem-3/2024/TBC-304-END-2024.pdf"
+                    },
+                    {
+                      "id": "bca-sem-3-tbc-304-2023-tbc-304-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TBC-304-END-2023.pdf",
+                      "fileName": "TBC-304-END-2023.pdf",
+                      "fileSize": "196 KB",
+                      "pdfUrl": "/papers/bca/sem-3/2023/TBC-304-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-305",
+                "title": "Software Engineering (TBC-305)",
+                "code": "TBC-305",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-3-tbc-305-2024-tbc-305-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TBC-305-END-2024.pdf",
+                      "fileName": "TBC-305-END-2024.pdf",
+                      "fileSize": "87 KB",
+                      "pdfUrl": "/papers/bca/sem-3/2024/TBC-305-END-2024.pdf"
+                    },
+                    {
+                      "id": "bca-sem-3-tbc-305-2023-tbc-305-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TBC-305-END-2023.pdf",
+                      "fileName": "TBC-305-END-2023.pdf",
+                      "fileSize": "274 KB",
+                      "pdfUrl": "/papers/bca/sem-3/2023/TBC-305-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-311",
+                "title": "Foundations of Artificial Intelligence (TBC-311)",
+                "code": "TBC-311",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-3-tbc-311-2025-tbc-311-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBC-311 END 2025.pdf",
+                      "fileName": "TBC-311 END 2025.pdf",
+                      "fileSize": "906 KB",
+                      "pdfUrl": "/papers/bca/sem-3/2025/TBC-311 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbd-303",
+                "title": "Introduction to Data Science (TBD-303)",
+                "code": "TBD-303",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-3-tbd-303-2025-tbd-303-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBD-303 END 2025.pdf",
+                      "fileName": "TBD-303 END 2025.pdf",
+                      "fileSize": "741 KB",
+                      "pdfUrl": "/papers/bca/sem-3/2025/TBD-303 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbd-311",
+                "title": "Introduction to Soft Computing (TBD-311)",
+                "code": "TBD-311",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-3-tbd-311-2025-tbd-311-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBD-311 END 2025.pdf",
+                      "fileName": "TBD-311 END 2025.pdf",
+                      "fileSize": "784 KB",
+                      "pdfUrl": "/papers/bca/sem-3/2025/TBD-311 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "year-3",
+        "title": "Year 3",
+        "subtitle": "3rd Year PYQs",
+        "semesters": [
+          {
+            "id": "sem-5",
+            "title": "Semester 5",
+            "subtitle": "5th Semester subjects",
+            "subjects": [
+              {
+                "id": "tbc-305",
+                "title": "R Programming (TBC-305)",
+                "code": "TBC-305",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-5-tbc-305-2023-tbc-305-end-202-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TBC-305-END-202.pdf",
+                      "fileName": "TBC-305-END-202.pdf",
+                      "fileSize": "66 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2023/TBC-305-END-202.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-501",
+                "title": "Introduction to Java Programming / Android Programming (TBC-501)",
+                "code": "TBC-501",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-5-tbc-501-2025-tbc-501-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBC-501 END 2025.pdf",
+                      "fileName": "TBC-501 END 2025.pdf",
+                      "fileSize": "547 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2025/TBC-501 END 2025.pdf"
+                    },
+                    {
+                      "id": "bca-sem-5-tbc-501-2024-tbc-501-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TBC-501-END-2024.pdf",
+                      "fileName": "TBC-501-END-2024.pdf",
+                      "fileSize": "77 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2024/TBC-501-END-2024.pdf"
+                    },
+                    {
+                      "id": "bca-sem-5-tbc-501-2023-tbc-501-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TBC-501-END-2023.pdf",
+                      "fileName": "TBC-501-END-2023.pdf",
+                      "fileSize": "97 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2023/TBC-501-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-502",
+                "title": "Introduction to Artificial Intelligence (TBC-502)",
+                "code": "TBC-502",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-5-tbc-502-2025-tbc-502-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBC-502 END 2025.pdf",
+                      "fileName": "TBC-502 END 2025.pdf",
+                      "fileSize": "1000 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2025/TBC-502 END 2025.pdf"
+                    },
+                    {
+                      "id": "bca-sem-5-tbc-502-2024-tbc-502-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TBC-502-END-2024.pdf",
+                      "fileName": "TBC-502-END-2024.pdf",
+                      "fileSize": "101 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2024/TBC-502-END-2024.pdf"
+                    },
+                    {
+                      "id": "bca-sem-5-tbc-502-2023-tbc-502-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TBC-502-END-2023.pdf",
+                      "fileName": "TBC-502-END-2023.pdf",
+                      "fileSize": "203 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2023/TBC-502-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-503",
+                "title": "Introduction to Microcontrollers (TBC-503)",
+                "code": "TBC-503",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-5-tbc-503-2025-tbc-503-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBC-503 END 2025.pdf",
+                      "fileName": "TBC-503 END 2025.pdf",
+                      "fileSize": "387 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2025/TBC-503 END 2025.pdf"
+                    },
+                    {
+                      "id": "bca-sem-5-tbc-503-2024-tbc-503-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TBC-503-END-2024.pdf",
+                      "fileName": "TBC-503-END-2024.pdf",
+                      "fileSize": "197 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2024/TBC-503-END-2024.pdf"
+                    },
+                    {
+                      "id": "bca-sem-5-tbc-503-2023-tbc-503-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TBC-503-END-2023.pdf",
+                      "fileName": "TBC-503-END-2023.pdf",
+                      "fileSize": "368 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2023/TBC-503-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-504",
+                "title": "Cryptography (TBC-504)",
+                "code": "TBC-504",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-5-tbc-504-2024-tbc-504-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TBC-504-END-2024.pdf",
+                      "fileName": "TBC-504-END-2024.pdf",
+                      "fileSize": "115 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2024/TBC-504-END-2024.pdf"
+                    },
+                    {
+                      "id": "bca-sem-5-tbc-504-2023-tbc-504-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TBC-504-END-2023.pdf",
+                      "fileName": "TBC-504-END-2023.pdf",
+                      "fileSize": "207 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2023/TBC-504-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-505",
+                "title": "Object-Oriented Analysis and Design (TBC-505)",
+                "code": "TBC-505",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-5-tbc-505-2025-tbc-505-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBC-505 END 2025.pdf",
+                      "fileName": "TBC-505 END 2025.pdf",
+                      "fileSize": "407 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2025/TBC-505 END 2025.pdf"
+                    },
+                    {
+                      "id": "bca-sem-5-tbc-505-2024-tbc-505-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TBC-505-END-2024.pdf",
+                      "fileName": "TBC-505-END-2024.pdf",
+                      "fileSize": "147 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2024/TBC-505-END-2024.pdf"
+                    },
+                    {
+                      "id": "bca-sem-5-tbc-505-2023-tbc-505-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TBC-505-END-2023.pdf",
+                      "fileName": "TBC-505-END-2023.pdf",
+                      "fileSize": "163 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2023/TBC-505-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tcs-502",
+                "title": "Operating System (TCS-502)",
+                "code": "TCS-502",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-5-tcs-502-2024-tcs-502-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TCS-502-END-2024.pdf",
+                      "fileName": "TCS-502-END-2024.pdf",
+                      "fileSize": "285 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2024/TCS-502-END-2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "xbc-501",
+                "title": "Career Skills (XBC-501)",
+                "code": "XBC-501",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-5-xbc-501-2025-xbc-501-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "XBC-501 END 2025.pdf",
+                      "fileName": "XBC-501 END 2025.pdf",
+                      "fileSize": "2.7 MB",
+                      "pdfUrl": "/papers/bca/sem-5/2025/XBC-501 END 2025.pdf"
+                    },
+                    {
+                      "id": "bca-sem-5-xbc-501-2024-xbc-501-b-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "XBC-501- (B)-END-2024.pdf",
+                      "fileName": "XBC-501- (B)-END-2024.pdf",
+                      "fileSize": "471 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2024/XBC-501- (B)-END-2024.pdf"
+                    },
+                    {
+                      "id": "bca-sem-5-xbc-501-2024-xbc-501-a-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "XBC-501-(A)-END-2024.pdf",
+                      "fileName": "XBC-501-(A)-END-2024.pdf",
+                      "fileSize": "457 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2024/XBC-501-(A)-END-2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bcom",
+    "title": "B.Com",
+    "fullName": "Bachelor of Commerce",
+    "years": [
+      {
+        "id": "year-1",
+        "title": "Year 1",
+        "subtitle": "1st Year PYQs",
+        "semesters": [
+          {
+            "id": "sem-1",
+            "title": "Semester 1",
+            "subtitle": "1st Semester subjects",
+            "subjects": [
+              {
+                "id": "bch-101",
+                "title": "Principles of Management (BCH-101)",
+                "code": "BCH-101",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-1-bch-101-2025-bch-101-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-101 END 2025.pdf",
+                      "fileName": "BCH-101 END 2025.pdf",
+                      "fileSize": "380 KB",
+                      "pdfUrl": "/papers/bcom/sem-1/2025/BCH-101 END 2025.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-1-bch-101-2024-bch-101-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BCH-101, END, 2024.pdf",
+                      "fileName": "BCH-101, END, 2024.pdf",
+                      "fileSize": "118 KB",
+                      "pdfUrl": "/papers/bcom/sem-1/2024/BCH-101, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-1-bch-101-2023-bch-101-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-101-END-2023.pdf",
+                      "fileName": "BCH-101-END-2023.pdf",
+                      "fileSize": "104 KB",
+                      "pdfUrl": "/papers/bcom/sem-1/2023/BCH-101-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-101-acca",
+                "title": "Accountant in Business (BCH-101-(ACCA))",
+                "code": "BCH-101-(ACCA)",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-1-bch-101-acca-2025-bch-101-acca-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-101 (ACCA) END 2025.pdf",
+                      "fileName": "BCH-101 (ACCA) END 2025.pdf",
+                      "fileSize": "472 KB",
+                      "pdfUrl": "/papers/bcom/sem-1/2025/BCH-101 (ACCA) END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-102",
+                "title": "Financial Accounting (BCH-102)",
+                "code": "BCH-102",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-1-bch-102-2024-bch-102-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BCH-102, END, 2024.pdf",
+                      "fileName": "BCH-102, END, 2024.pdf",
+                      "fileSize": "419 KB",
+                      "pdfUrl": "/papers/bcom/sem-1/2024/BCH-102, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-1-bch-102-2023-bch-102-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-102-END-2023.pdf",
+                      "fileName": "BCH-102-END-2023.pdf",
+                      "fileSize": "337 KB",
+                      "pdfUrl": "/papers/bcom/sem-1/2023/BCH-102-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-102-acca",
+                "title": "Financial Accounting (BCH-102-ACCA)",
+                "code": "BCH-102-ACCA",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-1-bch-102-acca-2025-bch-102-acca-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-102 ACCA END 2025.pdf",
+                      "fileName": "BCH-102 ACCA END 2025.pdf",
+                      "fileSize": "1.3 MB",
+                      "pdfUrl": "/papers/bcom/sem-1/2025/BCH-102 ACCA END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-103",
+                "title": "Micro Economics (BCH-103)",
+                "code": "BCH-103",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-1-bch-103-2025-bch-103-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-103 END 2025.pdf",
+                      "fileName": "BCH-103 END 2025.pdf",
+                      "fileSize": "412 KB",
+                      "pdfUrl": "/papers/bcom/sem-1/2025/BCH-103 END 2025.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-1-bch-103-2024-bch-103-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BCH-103, END, 2024.pdf",
+                      "fileName": "BCH-103, END, 2024.pdf",
+                      "fileSize": "98 KB",
+                      "pdfUrl": "/papers/bcom/sem-1/2024/BCH-103, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-1-bch-103-2023-bch-103-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-103-END-2023.pdf",
+                      "fileName": "BCH-103-END-2023.pdf",
+                      "fileSize": "115 KB",
+                      "pdfUrl": "/papers/bcom/sem-1/2023/BCH-103-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-104",
+                "title": "Business Communication (BCH-104)",
+                "code": "BCH-104",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-1-bch-104-2025-bch-104-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-104 END 2025.pdf",
+                      "fileName": "BCH-104 END 2025.pdf",
+                      "fileSize": "422 KB",
+                      "pdfUrl": "/papers/bcom/sem-1/2025/BCH-104 END 2025.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-1-bch-104-2024-bch-104-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BCH-104, END, 2024.pdf",
+                      "fileName": "BCH-104, END, 2024.pdf",
+                      "fileSize": "271 KB",
+                      "pdfUrl": "/papers/bcom/sem-1/2024/BCH-104, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-1-bch-104-2023-bch-104-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-104-END-2023.pdf",
+                      "fileName": "BCH-104-END-2023.pdf",
+                      "fileSize": "162 KB",
+                      "pdfUrl": "/papers/bcom/sem-1/2023/BCH-104-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-105",
+                "title": "Fundamentals of Computer (BCH-105)",
+                "code": "BCH-105",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-1-bch-105-2025-bch-105-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-105 END 2025.pdf",
+                      "fileName": "BCH-105 END 2025.pdf",
+                      "fileSize": "429 KB",
+                      "pdfUrl": "/papers/bcom/sem-1/2025/BCH-105 END 2025.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-1-bch-105-2024-bch-105-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BCH-105, END, 2024.pdf",
+                      "fileName": "BCH-105, END, 2024.pdf",
+                      "fileSize": "137 KB",
+                      "pdfUrl": "/papers/bcom/sem-1/2024/BCH-105, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-1-bch-105-2023-bch-105-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-105-END-2023.pdf",
+                      "fileName": "BCH-105-END-2023.pdf",
+                      "fileSize": "76 KB",
+                      "pdfUrl": "/papers/bcom/sem-1/2023/BCH-105-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-106",
+                "title": "Business Mathematics (BCH-106)",
+                "code": "BCH-106",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-1-bch-106-2025-bch-106-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-106 END 2025.pdf",
+                      "fileName": "BCH-106 END 2025.pdf",
+                      "fileSize": "820 KB",
+                      "pdfUrl": "/papers/bcom/sem-1/2025/BCH-106 END 2025.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-1-bch-106-2023-bch-106-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-106-END-2023.pdf",
+                      "fileName": "BCH-106-END-2023.pdf",
+                      "fileSize": "176 KB",
+                      "pdfUrl": "/papers/bcom/sem-1/2023/BCH-106-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "year-2",
+        "title": "Year 2",
+        "subtitle": "2nd Year PYQs",
+        "semesters": [
+          {
+            "id": "sem-3",
+            "title": "Semester 3",
+            "subtitle": "3rd Semester subjects",
+            "subjects": [
+              {
+                "id": "bch-301",
+                "title": "Business Law (BCH-301)",
+                "code": "BCH-301",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-3-bch-301-2025-bch-301-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-301 END 2025.pdf",
+                      "fileName": "BCH-301 END 2025.pdf",
+                      "fileSize": "703 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2025/BCH-301 END 2025.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-3-bch-301-2024-bch-301-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BCH-301, END, 2024.pdf",
+                      "fileName": "BCH-301, END, 2024.pdf",
+                      "fileSize": "172 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2024/BCH-301, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-3-bch-301-2023-bch-301-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-301-END-2023.pdf",
+                      "fileName": "BCH-301-END-2023.pdf",
+                      "fileSize": "152 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2023/BCH-301-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-302",
+                "title": "Research Methodology (BCH-302)",
+                "code": "BCH-302",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-3-bch-302-2025-bch-302-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-302 END 2025.pdf",
+                      "fileName": "BCH-302 END 2025.pdf",
+                      "fileSize": "657 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2025/BCH-302 END 2025.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-3-bch-302-2024-bch-302-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BCH-302, END, 2024.pdf",
+                      "fileName": "BCH-302, END, 2024.pdf",
+                      "fileSize": "752 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2024/BCH-302, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-3-bch-302-2023-bch-302-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-302-END-2023.pdf",
+                      "fileName": "BCH-302-END-2023.pdf",
+                      "fileSize": "526 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2023/BCH-302-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-302-ac",
+                "title": "Audit and Assurance (BCH-302-(AC))",
+                "code": "BCH-302-(AC)",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-3-bch-302-ac-2025-bch-302-ac-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-302 (AC) END 2025.pdf",
+                      "fileName": "BCH-302 (AC) END 2025.pdf",
+                      "fileSize": "472 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2025/BCH-302 (AC) END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-302-acc",
+                "title": "Audit and Assurance (BCH-302-(ACC))",
+                "code": "BCH-302-(ACC)",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-3-bch-302-acc-2023-bch-302-acc-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-302-(ACC)END-2023.pdf",
+                      "fileName": "BCH-302-(ACC)END-2023.pdf",
+                      "fileSize": "295 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2023/BCH-302-(ACC)END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-302x",
+                "title": "Principles of Marketing (BCH-302X)",
+                "code": "BCH-302X",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-3-bch-302x-2025-bch-302x-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-302X END 2025.pdf",
+                      "fileName": "BCH-302X END 2025.pdf",
+                      "fileSize": "469 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2025/BCH-302X END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-303",
+                "title": "Principles of Marketing (BCH-303)",
+                "code": "BCH-303",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-3-bch-303-2024-bch-303-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BCH-303, END, 2024.pdf",
+                      "fileName": "BCH-303, END, 2024.pdf",
+                      "fileSize": "136 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2024/BCH-303, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-3-bch-303-2023-bch-303-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-303-END-2023.pdf",
+                      "fileName": "BCH-303-END-2023.pdf",
+                      "fileSize": "167 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2023/BCH-303-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-303-acc",
+                "title": "Performance Management (BCH-303-(ACC))",
+                "code": "BCH-303-(ACC)",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-3-bch-303-acc-2023-bch-303-acc-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-303-(ACC)END-2023.pdf",
+                      "fileName": "BCH-303-(ACC)END-2023.pdf",
+                      "fileSize": "296 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2023/BCH-303-(ACC)END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-303x",
+                "title": "Working Capital Management (BCH-303X)",
+                "code": "BCH-303X",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-3-bch-303x-2025-bch-303x-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-303X END 2025.pdf",
+                      "fileName": "BCH-303X END 2025.pdf",
+                      "fileSize": "671 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2025/BCH-303X END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-304",
+                "title": "Industry Analysis (BCH-304)",
+                "code": "BCH-304",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-3-bch-304-2024-bch-304-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BCH-304, END, 2024.pdf",
+                      "fileName": "BCH-304, END, 2024.pdf",
+                      "fileSize": "150 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2024/BCH-304, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-3-bch-304-2023-bch-304-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-304-END-2023.pdf",
+                      "fileName": "BCH-304-END-2023.pdf",
+                      "fileSize": "144 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2023/BCH-304-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-304-ac",
+                "title": "Performance Management (BCH-304-(AC))",
+                "code": "BCH-304-(AC)",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-3-bch-304-ac-2025-bch-304-ac-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-304 (AC) END 2025.pdf",
+                      "fileName": "BCH-304 (AC) END 2025.pdf",
+                      "fileSize": "651 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2025/BCH-304 (AC) END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-305",
+                "title": "Investing in Stock Market (BCH-305)",
+                "code": "BCH-305",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-3-bch-305-2025-bch-305-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-305 END 2025.pdf",
+                      "fileName": "BCH-305 END 2025.pdf",
+                      "fileSize": "538 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2025/BCH-305 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-305-acc",
+                "title": "Financial Management (BCH-305-(ACC))",
+                "code": "BCH-305-(ACC)",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-3-bch-305-acc-2023-bch-305-acc-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-305-(ACC)END-2023.pdf",
+                      "fileName": "BCH-305-(ACC)END-2023.pdf",
+                      "fileSize": "253 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2023/BCH-305-(ACC)END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-305-f1",
+                "title": "Financial Management (BCH-305-(F1))",
+                "code": "BCH-305-(F1)",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-3-bch-305-f1-2023-bch-305-f1-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-305-(F1)END-2023.pdf",
+                      "fileName": "BCH-305-(F1)END-2023.pdf",
+                      "fileSize": "150 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2023/BCH-305-(F1)END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-305-hr1",
+                "title": "Organizational Behaviour (BCH-305-(HR1))",
+                "code": "BCH-305-(HR1)",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-3-bch-305-hr1-2023-bch-305-hr1-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-305-(HR1)END-2023.pdf",
+                      "fileName": "BCH-305-(HR1)END-2023.pdf",
+                      "fileSize": "209 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2023/BCH-305-(HR1)END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-306",
+                "title": "Personal Tax Planning and Management (BCH-306)",
+                "code": "BCH-306",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-3-bch-306-2024-bch-306-mid-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 Mid Term",
+                      "subtitle": "BCH-306, MID, 2024.pdf",
+                      "fileName": "BCH-306, MID, 2024.pdf",
+                      "fileSize": "124 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2024/BCH-306, MID, 2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-306-vac",
+                "title": "Personal Tax Planning and Management (BCH-306-(VAC))",
+                "code": "BCH-306-(VAC)",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-3-bch-306-vac-2023-bch-306-vac-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-306-(VAC)END-2023.pdf",
+                      "fileName": "BCH-306-(VAC)END-2023.pdf",
+                      "fileSize": "405 KB",
+                      "pdfUrl": "/papers/bcom/sem-3/2023/BCH-306-(VAC)END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "mng-3",
+                "title": "Indian Knowledge Systems (MNG-3)",
+                "code": "MNG-3",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-3-mng-3-2025-mng-3-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "MNG-3 END 2025.pdf",
+                      "fileName": "MNG-3 END 2025.pdf",
+                      "fileSize": "3.4 MB",
+                      "pdfUrl": "/papers/bcom/sem-3/2025/MNG-3 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "year-3",
+        "title": "Year 3",
+        "subtitle": "3rd Year PYQs",
+        "semesters": [
+          {
+            "id": "sem-5",
+            "title": "Semester 5",
+            "subtitle": "5th Semester subjects",
+            "subjects": [
+              {
+                "id": "bch-acca-303-bba-acca-302",
+                "title": "Performance Management (BCH(ACCA)-303-BBA(ACCA)302)",
+                "code": "BCH(ACCA)-303-BBA(ACCA)302",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-5-bch-acca-303-bba-acca-302-2024-bch-acca-303-bba-acca-302-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BCH(ACCA)-303- BBA(ACCA)302, END, 2024.pdf",
+                      "fileName": "BCH(ACCA)-303- BBA(ACCA)302, END, 2024.pdf",
+                      "fileSize": "214 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2024/BCH(ACCA)-303- BBA(ACCA)302, END, 2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-acca-503-bba-acca-502",
+                "title": "Business Analysis (BCH(ACCA)-503-BBA(ACCA)502)",
+                "code": "BCH(ACCA)-503-BBA(ACCA)502",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-5-bch-acca-503-bba-acca-502-2024-bch-acca-503-bba-acca-502-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BCH(ACCA)-503- BBA(ACCA)502, END, 2024.pdf",
+                      "fileName": "BCH(ACCA)-503- BBA(ACCA)502, END, 2024.pdf",
+                      "fileSize": "136 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2024/BCH(ACCA)-503- BBA(ACCA)502, END, 2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-501",
+                "title": "Income Tax Law and Practices (BCH-501)",
+                "code": "BCH-501",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-5-bch-501-2025-bch-501-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-501 END 2025.pdf",
+                      "fileName": "BCH-501 END 2025.pdf",
+                      "fileSize": "1.2 MB",
+                      "pdfUrl": "/papers/bcom/sem-5/2025/BCH-501 END 2025.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-5-bch-501-2024-bch-501-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BCH-501, END, 2024.pdf",
+                      "fileName": "BCH-501, END, 2024.pdf",
+                      "fileSize": "366 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2024/BCH-501, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-5-bch-501-2023-bch-501-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-501-END-2023.pdf",
+                      "fileName": "BCH-501-END-2023.pdf",
+                      "fileSize": "160 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2023/BCH-501-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-502",
+                "title": "International Business (BCH-502)",
+                "code": "BCH-502",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-5-bch-502-2025-bch-502-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-502 END 2025.pdf",
+                      "fileName": "BCH-502 END 2025.pdf",
+                      "fileSize": "402 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2025/BCH-502 END 2025.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-5-bch-502-2024-bch-502-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BCH-502, END, 2024.pdf",
+                      "fileName": "BCH-502, END, 2024.pdf",
+                      "fileSize": "126 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2024/BCH-502, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-5-bch-502-2023-bch-502-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-502-END-2023.pdf",
+                      "fileName": "BCH-502-END-2023.pdf",
+                      "fileSize": "214 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2023/BCH-502-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-502-acc",
+                "title": "Governance, Risks and Ethics (BCH-502-ACC)",
+                "code": "BCH-502-ACC",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-5-bch-502-acc-2024-bch-502-acc-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BCH-502 ACC, END, 2024.pdf",
+                      "fileName": "BCH-502 ACC, END, 2024.pdf",
+                      "fileSize": "144 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2024/BCH-502 ACC, END, 2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-502-acca",
+                "title": "Governance, Risks and Ethics (BCH-502-ACCA)",
+                "code": "BCH-502-ACCA",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-5-bch-502-acca-2025-bch-502-acca-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-502 ACCA END 2025.pdf",
+                      "fileName": "BCH-502 ACCA END 2025.pdf",
+                      "fileSize": "492 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2025/BCH-502 ACCA END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-503",
+                "title": "Management Accounting (BCH-503)",
+                "code": "BCH-503",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-5-bch-503-2025-bch-503-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-503 END 2025.pdf",
+                      "fileName": "BCH-503 END 2025.pdf",
+                      "fileSize": "1.3 MB",
+                      "pdfUrl": "/papers/bcom/sem-5/2025/BCH-503 END 2025.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-5-bch-503-2024-bch-503-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BCH-503, END, 2024.pdf",
+                      "fileName": "BCH-503, END, 2024.pdf",
+                      "fileSize": "422 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2024/BCH-503, END, 2024.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-5-bch-503-2023-bch503-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH503-END-2023.pdf",
+                      "fileName": "BCH503-END-2023.pdf",
+                      "fileSize": "104 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2023/BCH503-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-503-acca",
+                "title": "Business Analysis (BCH-503-ACCA)",
+                "code": "BCH-503-ACCA",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-5-bch-503-acca-2025-bch-503-acca-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-503 ACCA END 2025.pdf",
+                      "fileName": "BCH-503 ACCA END 2025.pdf",
+                      "fileSize": "655 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2025/BCH-503 ACCA END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-504-h1",
+                "title": "Organizational Behaviour (BCH-504(H1))",
+                "code": "BCH-504(H1)",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-5-bch-504-h1-2023-bch-504-h1-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-504(H1)END-2023.pdf",
+                      "fileName": "BCH-504(H1)END-2023.pdf",
+                      "fileSize": "155 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2023/BCH-504(H1)END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-504-f1",
+                "title": "Management Accounting (BCH-504-(F1))",
+                "code": "BCH-504-(F1)",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-5-bch-504-f1-2023-bch-504-f1-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "BCH-504-(F1)-END-2023.pdf",
+                      "fileName": "BCH-504-(F1)-END-2023.pdf",
+                      "fileSize": "511 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2023/BCH-504-(F1)-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-504-f7",
+                "title": "Investment Analysis & Portfolio Management (BCH-504-(F7))",
+                "code": "BCH-504-(F7)",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-5-bch-504-f7-2025-bch-504-f7-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-504 (F7) END 2025.pdf",
+                      "fileName": "BCH-504 (F7) END 2025.pdf",
+                      "fileSize": "696 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2025/BCH-504 (F7) END 2025.pdf"
+                    },
+                    {
+                      "id": "bcom-sem-5-bch-504-f7-2024-bch-504-f7-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BCH-504 (F7), END, 2024.pdf",
+                      "fileName": "BCH-504 (F7), END, 2024.pdf",
+                      "fileSize": "249 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2024/BCH-504 (F7), END, 2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-504-hr6",
+                "title": "Organizational Change & Development (BCH-504-(HR6))",
+                "code": "BCH-504-(HR6)",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-5-bch-504-hr6-2024-bch-504-hr6-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "BCH-504 (HR6), END, 2024.pdf",
+                      "fileName": "BCH-504 (HR6), END, 2024.pdf",
+                      "fileSize": "191 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2024/BCH-504 (HR6), END, 2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-505",
+                "title": "Sustainable Development (BCH-505)",
+                "code": "BCH-505",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-5-bch-505-2025-bch-505-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "BCH-505 END 2025.pdf",
+                      "fileName": "BCH-505 END 2025.pdf",
+                      "fileSize": "509 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2025/BCH-505 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "bch-505-h2",
+                "title": "Human Resource Development (BCH-505-(H2))",
+                "code": "BCH-505-(H2)",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bcom-sem-5-bch-505-h2-2023-bch-505-h2-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 Exam Paper",
+                      "subtitle": "BCH-505-(H2)-2023.pdf",
+                      "fileName": "BCH-505-(H2)-2023.pdf",
+                      "fileSize": "207 KB",
+                      "pdfUrl": "/papers/bcom/sem-5/2023/BCH-505-(H2)-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

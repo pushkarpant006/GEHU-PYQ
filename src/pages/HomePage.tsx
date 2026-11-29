@@ -10,7 +10,7 @@ export function HomePage() {
     <>
       <section className="hero-block">
         <span className="micro-label">GRAPHIC ERA / PYQ LIBRARY</span>
-        <h1 className="page-title">Your next paper starts here.</h1>
+        <h1 className="page-title">Find past papers. Spot repeated topics.</h1>
         <p className="page-subtitle">
           Previous-year question papers and topic analysis, neatly filed by course and semester.
         </p>
@@ -38,14 +38,6 @@ export function HomePage() {
             />
           ))}
         </div>
-      </section>
-
-      <section className="dashed-banner" aria-label="Archive information">
-        <h3 className="dashed-banner-title">Actual university question papers ready to view.</h3>
-        <p className="dashed-banner-text">
-          Showing only courses currently available in the archive. Tap any paper to read it directly
-          inside Graphic Era PYQ Library.
-        </p>
       </section>
     </>
   );

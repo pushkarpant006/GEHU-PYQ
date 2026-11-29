@@ -1,19 +1,24 @@
 # Dependencies
 node_modules
+server/node_modules
 
 # Build output
 dist
 dist-ssr
+server/dist
 *.local
 
 # Environment files
 .env
 .env.*
 !.env.example
+server/.env
+!server/.env.example
 
 # Large local archives
 pyq all.zip
 left pyq.zip
+left pyq (1).zip
 
 # Editor & OS files
 .vscode/*

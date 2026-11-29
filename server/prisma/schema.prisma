@@ -1,0 +1,41 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Feedback {
+  id        Int      @id @default(autoincrement())
+  name      String?
+  email     String?
+  category  String   @default("general")
+  message   String
+  rating    Int?
+  createdAt DateTime @default(now())
+}
+
+model PaperSubmission {
+  id           Int      @id @default(autoincrement())
+  uploaderName String?
+  course       String
+  semester     String
+  subject      String?
+  examYear     Int?
+  notes        String?
+  fileName     String
+  mimeType     String
+  fileSize     Int
+  fileData     Bytes
+  status       String   @default("pending")
+  createdAt    DateTime @default(now())
+}
+
+model AdminUser {
+  id           Int      @id @default(autoincrement())
+  username     String   @unique
+  passwordHash String
+  createdAt    DateTime @default(now())
+}

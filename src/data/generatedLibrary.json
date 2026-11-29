@@ -926,7 +926,7 @@
                 "id": "tcs-514",
                 "title": "Computer Networks-I (TCS-514)",
                 "code": "TCS-514",
-                "subtitle": "1 question paper",
+                "subtitle": "3 question papers",
                 "papers": {
                   "theory": [
                     {
@@ -937,6 +937,24 @@
                       "fileName": "TCS-514 END 2025.pdf",
                       "fileSize": "864 KB",
                       "pdfUrl": "/papers/btech/sem-5/2025/TCS-514 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-5-tcs-514-tcs604-2023-tcs-604-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term (TCS-604)",
+                      "subtitle": "TCS-604-END-2023.pdf",
+                      "fileName": "TCS-604-END-2023.pdf",
+                      "fileSize": "103 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2023/TCS-604-END-2023.pdf"
+                    },
+                    {
+                      "id": "btech-sem-5-tcs-514-tcs604-2022-tcs-604-end-2022-pdf",
+                      "year": 2022,
+                      "title": "2022 \u00b7 End Term (TCS-604)",
+                      "subtitle": "TCS-604-END-2022.pdf",
+                      "fileName": "TCS-604-END-2022.pdf",
+                      "fileSize": "127 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2022/TCS-604-END-2022.pdf"
                     }
                   ],
                   "practical": []
@@ -1175,33 +1193,6 @@
                       "fileName": "XCS-500-501-JAN-2023.pdf",
                       "fileSize": "2.7 MB",
                       "pdfUrl": "/papers/btech/sem-5/2023/XCS-500-501-JAN-2023.pdf"
-                    }
-                  ],
-                  "practical": []
-                }
-              }
-            ]
-          },
-          {
-            "id": "sem-6",
-            "title": "Semester 6",
-            "subtitle": "6th Semester subjects",
-            "subjects": [
-              {
-                "id": "tcs-604",
-                "title": "Computer Network-I (TCS-604)",
-                "code": "TCS-604",
-                "subtitle": "1 question paper",
-                "papers": {
-                  "theory": [
-                    {
-                      "id": "btech-sem-6-tcs-604-2023-tcs-604-end-2023-pdf",
-                      "year": 2023,
-                      "title": "2023 \u00b7 End Term",
-                      "subtitle": "TCS-604-END-2023.pdf",
-                      "fileName": "TCS-604-END-2023.pdf",
-                      "fileSize": "103 KB",
-                      "pdfUrl": "/papers/btech/sem-6/2023/TCS-604-END-2023.pdf"
                     }
                   ],
                   "practical": []
@@ -2421,6 +2412,51 @@
                 }
               }
             ]
+          },
+          {
+            "id": "sem-2",
+            "title": "Semester 2",
+            "subtitle": "2nd Semester subjects",
+            "subjects": [
+              {
+                "id": "tbc-201",
+                "title": "Data Structures & File Organization (TBC-201)",
+                "code": "TBC-201",
+                "subtitle": "3 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-2-tbc-201-2024-tbc-201-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TBC-201-END-2024.pdf",
+                      "fileName": "TBC-201-END-2024.pdf",
+                      "fileSize": "535 KB",
+                      "pdfUrl": "/papers/bca/sem-2/2024/TBC-201-END-2024.pdf"
+                    },
+                    {
+                      "id": "bca-sem-2-tbc-201-2023-tbc-201-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TBC-201-END-2023.pdf",
+                      "fileName": "TBC-201-END-2023.pdf",
+                      "fileSize": "67 KB",
+                      "pdfUrl": "/papers/bca/sem-2/2023/TBC-201-END-2023.pdf"
+                    },
+                    {
+                      "id": "bca-sem-2-tbc-201-2022-tbc-201-end-2022-pdf",
+                      "year": 2022,
+                      "title": "2022 \u00b7 End Term",
+                      "subtitle": "TBC-201-END-2022.pdf",
+                      "fileName": "TBC-201-END-2022.pdf",
+                      "fileSize": "59 KB",
+                      "pdfUrl": "/papers/bca/sem-2/2022/TBC-201-END-2022.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
           }
         ]
       },
@@ -2438,7 +2474,7 @@
                 "id": "tbc-301",
                 "title": "Introduction to Data Structures (TBC-301)",
                 "code": "TBC-301",
-                "subtitle": "3 question papers",
+                "subtitle": "1 question paper",
                 "papers": {
                   "theory": [
                     {
@@ -2449,7 +2485,18 @@
                       "fileName": "TBC-301 END 2025.pdf",
                       "fileSize": "591 KB",
                       "pdfUrl": "/papers/bca/sem-3/2025/TBC-301 END 2025.pdf"
-                    },
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-301-web-dev",
+                "title": "Web Application Development (TBC-301)",
+                "code": "TBC-301",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
                     {
                       "id": "bca-sem-3-tbc-301-2024-tbc-301-end-2024-pdf",
                       "year": 2024,
@@ -2458,7 +2505,18 @@
                       "fileName": "TBC-301-END-2024.pdf",
                       "fileSize": "79 KB",
                       "pdfUrl": "/papers/bca/sem-3/2024/TBC-301-END-2024.pdf"
-                    },
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-301-dcn",
+                "title": "Data Communication and Computer Networks (TBC-301)",
+                "code": "TBC-301",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
                     {
                       "id": "bca-sem-3-tbc-301-2023-tbc-301-end-2023-pdf",
                       "year": 2023,
@@ -2667,6 +2725,42 @@
                 }
               }
             ]
+          },
+          {
+            "id": "sem-4",
+            "title": "Semester 4",
+            "subtitle": "4th Semester subjects",
+            "subjects": [
+              {
+                "id": "tbc-405-1",
+                "title": "Big Data Analytics (TBC-405(1))",
+                "code": "TBC-405(1)",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-4-tbc-405-1-2025-tbc-405-1-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBC-405(1) END 2025.pdf",
+                      "fileName": "TBC-405(1) END 2025.pdf",
+                      "fileSize": "135 KB",
+                      "pdfUrl": "/papers/bca/sem-4/2025/TBC-405(1) END 2025.pdf"
+                    },
+                    {
+                      "id": "bca-sem-4-tbc-405-1-2025-tbc-405-1-mid-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 Mid Term",
+                      "subtitle": "TBC-405(1) MID 2025.pdf",
+                      "fileName": "TBC-405(1) MID 2025.pdf",
+                      "fileSize": "106 KB",
+                      "pdfUrl": "/papers/bca/sem-4/2025/TBC-405(1) MID 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
           }
         ]
       },
@@ -2818,7 +2912,7 @@
                 "id": "tbc-504",
                 "title": "Cryptography (TBC-504)",
                 "code": "TBC-504",
-                "subtitle": "2 question papers",
+                "subtitle": "3 question papers",
                 "papers": {
                   "theory": [
                     {
@@ -2838,6 +2932,55 @@
                       "fileName": "TBC-504-END-2023.pdf",
                       "fileSize": "207 KB",
                       "pdfUrl": "/papers/bca/sem-5/2023/TBC-504-END-2023.pdf"
+                    },
+                    {
+                      "id": "bca-sem-5-tbc-504-2022-tbc-503-cryptography-2022-pdf",
+                      "year": 2022,
+                      "title": "2022 \u00b7 End Term (TBC-503)",
+                      "subtitle": "TBC-503-CRYPTOGRAPHY-2022.pdf",
+                      "fileName": "TBC-503-CRYPTOGRAPHY-2022.pdf",
+                      "fileSize": "155 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2022/TBC-503-CRYPTOGRAPHY-2022.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-505-iot",
+                "title": "Internet of Things (IoT) (TBC-505)",
+                "code": "TBC-505",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-5-tbc-505-iot-2023-tbc-505-jan-2023-iot-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term (Jan)",
+                      "subtitle": "TBC-505-JAN-2023 (IoT).pdf",
+                      "fileName": "TBC-505-JAN-2023 (IoT).pdf",
+                      "fileSize": "195 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2023/TBC-505-JAN-2023 (IoT).pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-505-dotnet",
+                "title": "Introduction to Dot Net Programming (TBC-505)",
+                "code": "TBC-505",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-5-tbc-505-dotnet-2025-tbc-505-end-2025-dot-net-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBC-505 END 2025 (Dot Net).pdf",
+                      "fileName": "TBC-505 END 2025 (Dot Net).pdf",
+                      "fileSize": "51 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2025/TBC-505 END 2025 (Dot Net).pdf"
                     }
                   ],
                   "practical": []
@@ -2847,7 +2990,7 @@
                 "id": "tbc-505",
                 "title": "Object-Oriented Analysis and Design (TBC-505)",
                 "code": "TBC-505",
-                "subtitle": "3 question papers",
+                "subtitle": "1 question paper",
                 "papers": {
                   "theory": [
                     {
@@ -2858,7 +3001,47 @@
                       "fileName": "TBC-505 END 2025.pdf",
                       "fileSize": "407 KB",
                       "pdfUrl": "/papers/bca/sem-5/2025/TBC-505 END 2025.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-505-cloud",
+                "title": "Fundamentals of Cloud Computing (TBC-505(2))",
+                "code": "TBC-505(2)",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-5-tbc-505-cloud-2024-tbc-505-end-2024-cloud-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TBC-505 END 2024 (Cloud).pdf",
+                      "fileName": "TBC-505 END 2024 (Cloud).pdf",
+                      "fileSize": "130 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2024/TBC-505 END 2024 (Cloud).pdf"
                     },
+                    {
+                      "id": "bca-sem-5-tbc-505-cloud-2023-tbc-505-2-end-2023-cloud-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TBC-505(2) END 2023 (Cloud).pdf",
+                      "fileName": "TBC-505(2) END 2023 (Cloud).pdf",
+                      "fileSize": "354 KB",
+                      "pdfUrl": "/papers/bca/sem-5/2023/TBC-505(2) END 2023 (Cloud).pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-505-soft",
+                "title": "Soft Computing (TBC-505(3))",
+                "code": "TBC-505(3)",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
                     {
                       "id": "bca-sem-5-tbc-505-2024-tbc-505-end-2024-pdf",
                       "year": 2024,
@@ -2934,6 +3117,71 @@
                       "fileName": "XBC-501-(A)-END-2024.pdf",
                       "fileSize": "457 KB",
                       "pdfUrl": "/papers/bca/sem-5/2024/XBC-501-(A)-END-2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
+          },
+          {
+            "id": "sem-6",
+            "title": "Semester 6",
+            "subtitle": "6th Semester subjects",
+            "subjects": [
+              {
+                "id": "tbc-603",
+                "title": "Fundamentals of Machine Learning (TBC-603)",
+                "code": "TBC-603",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-6-tbc-603-2025-tbc-603-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TBC-603 END 2025.pdf",
+                      "fileName": "TBC-603 END 2025.pdf",
+                      "fileSize": "135 KB",
+                      "pdfUrl": "/papers/bca/sem-6/2025/TBC-603 END 2025.pdf"
+                    },
+                    {
+                      "id": "bca-sem-6-tbc-603-2024-tbc-603-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TBC-603-END-2024.pdf",
+                      "fileName": "TBC-603-END-2024.pdf",
+                      "fileSize": "156 KB",
+                      "pdfUrl": "/papers/bca/sem-6/2024/TBC-603-END-2024.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
+                "id": "tbc-604",
+                "title": "Data Warehousing and Data Mining (TBC-604)",
+                "code": "TBC-604",
+                "subtitle": "2 question papers",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "bca-sem-6-tbc-604-2025-tbc-604-1-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term (TBC-604(1))",
+                      "subtitle": "TBC-604(1) END 2025.pdf",
+                      "fileName": "TBC-604(1) END 2025.pdf",
+                      "fileSize": "162 KB",
+                      "pdfUrl": "/papers/bca/sem-6/2025/TBC-604(1) END 2025.pdf"
+                    },
+                    {
+                      "id": "bca-sem-6-tbc-604-2023-tbc-604-3-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term (TBC-604(3))",
+                      "subtitle": "TBC-604(3)-END-2023.pdf",
+                      "fileName": "TBC-604(3)-END-2023.pdf",
+                      "fileSize": "113 KB",
+                      "pdfUrl": "/papers/bca/sem-6/2023/TBC-604(3)-END-2023.pdf"
                     }
                   ],
                   "practical": []

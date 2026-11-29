@@ -9,7 +9,7 @@
     "summary": "Engineering Chemistry repeats the exact same 5-unit structure across all 3 years: bonding/MOT, water softening & hardness/lime-soda numericals, polymers, fuels/biogas/bomb calorimeter numericals, and electrochemistry/corrosion.",
     "topics": [
       {
-        "topic": "Water Treatment, Hardness/Lime-Soda Numericals & Boiler Troubles",
+        "topic": "Water Hardness Numericals (Temporary/Permanent & Lime-Soda)",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -17,19 +17,18 @@
           2024,
           2023
         ],
-        "questionCount": 9,
+        "questionCount": 3,
         "subtopics": [
-          "Temporary/permanent hardness and lime-soda requirement numericals",
-          "Ion exchange and zeolite water-softening processes with reactions",
-          "Boiler troubles (scale and sludge formation), reverse osmosis, and Calgon conditioning"
+          "Calculating temporary and permanent hardness in ppm from salt concentrations",
+          "Calculating lime and soda quantities required to soften water"
         ],
         "sampleQuestions": [
-          "Discuss the ion exchange process for water softening with the help of proper chemical reactions.",
-          "What are the disadvantages of hard water in terms of boiler troubles? Discuss scale and sludge formation and removal methods."
+          "Calculate the temporary and permanent hardness of a water sample containing Ca(HCO3)2, Mg(HCO3)2, MgSO4, CaSO4, and CaCl2.",
+          "Calculate the amount of lime and soda required for softening 10 lakh liters of a given water sample."
         ]
       },
       {
-        "topic": "Polymers, Properties & Industrial Applications",
+        "topic": "Water Softening (Ion Exchange, Zeolite, RO) & Boiler Troubles",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -37,19 +36,38 @@
           2024,
           2023
         ],
-        "questionCount": 9,
+        "questionCount": 6,
         "subtopics": [
-          "Thermoplastic vs. thermosetting polymers",
-          "Conducting polymers and biodegradable polymers",
+          "Ion exchange process with cation/anion resin reactions",
+          "Scale and sludge formation in boilers and removal methods",
+          "Reverse Osmosis (RO) and Calgon conditioning"
+        ],
+        "sampleQuestions": [
+          "Discuss the ion exchange process for water softening with proper chemical reactions.",
+          "What are the disadvantages of hard water in terms of boiler troubles? Discuss scale and sludge formation."
+        ]
+      },
+      {
+        "topic": "Thermoplastic vs Thermosetting Polymers & Bakelite / Nylon / PVC / PET",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 5,
+        "subtopics": [
+          "Thermoplastic vs thermosetting polymers",
           "Preparation, properties, and uses of Bakelite, PVC, Nylon-6,6, and PET"
         ],
         "sampleQuestions": [
-          "Differentiate between thermoplastic and thermosetting polymers. Explain the preparation, properties, and uses of Bakelite.",
-          "Write detailed notes on conducting polymers with applications and biodegradable polymers."
+          "Differentiate between thermoplastic and thermosetting polymers and explain the preparation, properties, and uses of Bakelite.",
+          "Write the preparation, properties, and uses of PVC, Nylon 6,6, and PET."
         ]
       },
       {
-        "topic": "Fuels, Biogas & Bomb Calorimeter Numericals",
+        "topic": "Conducting Polymers & Biodegradable Polymers",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -57,19 +75,18 @@
           2024,
           2023
         ],
-        "questionCount": 9,
+        "questionCount": 4,
         "subtopics": [
-          "GCV (HCV) and NCV (LCV) bomb calorimeter numericals",
-          "Biogas components and working of a biogas plant with diagram",
-          "Classification and characteristics of a good fuel"
+          "Types, mechanism, and applications of conducting polymers",
+          "Biodegradable polymers and environmental applications"
         ],
         "sampleQuestions": [
-          "Define GCV and NCV of a fuel and calculate HCV and LCV from bomb calorimeter experimental data.",
-          "Explain the working of a biogas plant with a neat and clean diagram and list major biogas components."
+          "Explain conducting polymers with their types and applications.",
+          "Write a short note on biodegradable polymers."
         ]
       },
       {
-        "topic": "Chemical Bonding, Hydrogen Bonding & Molecular Orbital Theory",
+        "topic": "Bomb Calorimeter Numericals (GCV/HCV & NCV/LCV)",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -77,19 +94,55 @@
           2024,
           2023
         ],
-        "questionCount": 8,
+        "questionCount": 3,
         "subtopics": [
-          "Hydrogen bonding types, conditions, and why acetone is more volatile than alcohol",
-          "MOT diagrams, bond order, and magnetic nature (HF, NO, N2 species)",
-          "Metallic bonding, band theory of metals, and nanomaterials"
+          "Defining Gross (High) and Net (Low) Calorific Value",
+          "Bomb calorimeter numericals using water equivalent, temperature rise, and H%"
+        ],
+        "sampleQuestions": [
+          "Define GCV and NCV of a fuel and calculate HCV and LCV from bomb calorimeter experimental data."
+        ]
+      },
+      {
+        "topic": "Biogas Plant & Characteristics/Classification of Fuels",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 6,
+        "subtopics": [
+          "Biogas components and biogas plant construction/working diagram",
+          "Classification and characteristics of an ideal/good fuel"
+        ],
+        "sampleQuestions": [
+          "What is biogas? Explain the working of a biogas plant with a neat and clean diagram.",
+          "What is a fuel? Discuss the classification and characteristics of a good fuel."
+        ]
+      },
+      {
+        "topic": "Hydrogen Bonding, Volatility & Molecular Orbital Theory (MOT)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 6,
+        "subtopics": [
+          "Conditions and types of hydrogen bonding; why acetone is more volatile than alcohol",
+          "MOT diagrams, bond order, and magnetic nature of HF, NO, and N2 species"
         ],
         "sampleQuestions": [
           "Discuss hydrogen bonding with its types and explain why acetone is more volatile than alcohol.",
-          "Draw the MOT diagram of the NO/HF molecule and arrange N2, N2+, N2-, and N2^2- in order of stability."
+          "Draw the MOT diagram of NO / HF and arrange N2, N2+, N2-, and N2^2- in order of stability."
         ]
       },
       {
-        "topic": "Electrochemistry, Nernst Equation & Corrosion",
+        "topic": "Metallic Bonding, Band Theory & Nanomaterials",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -97,15 +150,49 @@
           2024,
           2023
         ],
-        "questionCount": 9,
+        "questionCount": 4,
         "subtopics": [
-          "Electrode potential, concentration cells, and fuel cells",
-          "Cell potential (EMF) numerical calculations using Nernst equation",
-          "Electrochemical theory and mechanism of corrosion"
+          "Metallic bonding and band theory of metals",
+          "Nanomaterials properties and applications"
         ],
         "sampleQuestions": [
-          "Calculate the cell potential of Cr(s)/Cr3+(0.1M)//Fe2+(0.01M)/Fe(s) given standard electrode potentials.",
-          "Define corrosion and explain its mechanism with the help of the electrochemical theory of corrosion."
+          "Write a detailed note on nanomaterials with their applications and the band theory of metals."
+        ]
+      },
+      {
+        "topic": "Electrode Potential, Nernst Equation EMF Numericals & Fuel/Concentration Cells",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 6,
+        "subtopics": [
+          "Electrode potential, concentration cells, and fuel cells",
+          "Calculating cell potential (EMF) at 25°C using Nernst equation"
+        ],
+        "sampleQuestions": [
+          "Calculate the cell potential of Cr(s)/Cr3+(0.1M)//Fe2+(0.01M)/Fe(s) at 25°C.",
+          "Write notes on electrode potential, concentration cells, and fuel cells."
+        ]
+      },
+      {
+        "topic": "Electrochemical Theory of Corrosion",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Mechanism of wet/electrochemical corrosion (anodic & cathodic reactions)"
+        ],
+        "sampleQuestions": [
+          "Define the term corrosion and explain its mechanism with the help of the electrochemical theory of corrosion."
         ]
       }
     ]
@@ -381,64 +468,55 @@
     "summary": "Basic Electronics consistently allocates one full unit each to digital logic (number systems, Boolean algebra, K-maps), semiconductor/diode physics, rectifiers and filters, BJT characteristics and biasing, and op-amp circuits.",
     "topics": [
       {
-        "topic": "Number Systems, Boolean Algebra & K-Map Minimization",
+        "topic": "Number Systems & Base Conversions",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2025,
           2024
         ],
-        "questionCount": 8,
+        "questionCount": 2,
         "subtopics": [
-          "Base conversion equations and canonical SOP/minterm/maxterm forms",
-          "Boolean algebraic simplification and truth tables from logic circuits",
-          "Karnaugh map minimization and universal gate (NAND-only / NOR-only) realization"
+          "Solving unknown radix/base equations across decimal/octal/custom bases"
         ],
         "sampleQuestions": [
-          "Minimize the given Boolean function using a K-map and realize the simplified expression using NAND gates only and NOR gates only.",
-          "Convert the given Boolean function into canonical SOP form and determine its minterms and maxterms."
+          "Solve radix equations such as (211)_x = (152)_8 or find unknown bases X and Y."
         ]
       },
       {
-        "topic": "Semiconductor Physics & PN Junction Diodes",
+        "topic": "Boolean Algebra Simplification & Canonical SOP Forms",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2025,
           2024
         ],
-        "questionCount": 6,
+        "questionCount": 4,
         "subtopics": [
-          "Energy band diagrams, mobility, drift velocity, conductivity, and mass-action law",
-          "Intrinsic/extrinsic carrier concentration and diode current numericals",
-          "Avalanche vs. Zener breakdown mechanisms and built-in potential"
+          "Deriving outputs from logic diagrams, Boolean identity proofs, and canonical SOP conversion"
         ],
         "sampleQuestions": [
-          "Explain the formation of energy bands in a solid crystal and differentiate conductors, semiconductors, and insulators.",
-          "Explain Avalanche breakdown and Zener breakdown mechanisms and mention the differences between them."
+          "Derive Boolean expression from the given circuit and convert to canonical SOP form."
         ]
       },
       {
-        "topic": "Rectifiers & Power Supply Filters",
+        "topic": "K-Map Minimization & Universal Gates (NAND-only / NOR-only)",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2025,
           2024
         ],
-        "questionCount": 6,
+        "questionCount": 2,
         "subtopics": [
-          "Half-wave, center-tap full-wave, and bridge rectifier circuits and waveforms",
-          "Derivations and numericals for peak/average/RMS current, ripple factor, and efficiency",
-          "Need for filters and working of capacitor filter"
+          "4-variable K-map simplification and two-level NAND / NOR realization"
         ],
         "sampleQuestions": [
-          "Derive expressions for the ripple factor and rectifier efficiency of a full-wave rectifier.",
-          "With a circuit diagram and waveforms, explain the working of a bridge rectifier and derive its average load current."
+          "Minimize the given Boolean function using K-map and realize using NAND-only and NOR-only gates."
         ]
       },
       {
-        "topic": "Bipolar Junction Transistors (BJT) & Biasing",
+        "topic": "Semiconductor Carrier Density, Conductivity & PN Junction Numericals",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
@@ -447,32 +525,58 @@
         ],
         "questionCount": 5,
         "subtopics": [
-          "Common-base input/output characteristics and current gain",
-          "Relationship between alpha, beta, ICBO, and ICEO",
-          "Transistor current and DC biasing circuit numericals"
+          "Mass action law, intrinsic/doped conductivity, drift velocity, diode current equation, and built-in potential"
         ],
         "sampleQuestions": [
-          "Draw the common-base transistor circuit and explain its input and output characteristics.",
-          "Derive the relationship between alpha and beta of a transistor, and calculate IC, IB, and ICEO from given emitter current and alpha."
+          "Calculate conductivity / carrier density / diode current / built-in potential in doped Si or Ge."
         ]
       },
       {
-        "topic": "Operational Amplifiers (Op-Amp) & Linear Applications",
+        "topic": "Half-Wave & Full-Wave / Bridge Rectifiers (Efficiency, Ripple & Transformer Numericals)",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2025,
           2024
         ],
-        "questionCount": 5,
+        "questionCount": 4,
         "subtopics": [
-          "Characteristics of an ideal op-amp",
-          "Inverting and non-inverting amplifier derivations and gain calculations",
-          "Summing/adder amplifier design and multi-input circuit analysis"
+          "Peak/avg/RMS load current, ripple factor, rectifier efficiency derivations and step-down transformer numericals"
         ],
         "sampleQuestions": [
-          "Draw and explain inverting and non-inverting amplifier circuits using an op-amp and derive expressions for their closed-loop gain.",
-          "Derive the output voltage of a summing amplifier and design an op-amp adder circuit for a weighted input sum."
+          "Compute peak/avg/RMS current and efficiency of Bridge/Center-tap/Half-wave rectifier circuits."
+        ]
+      },
+      {
+        "topic": "Bipolar Junction Transistors: Common-Base Characteristics & Alpha/Beta Relations",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2025,
+          2024
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "CB input/output characteristics, relation between alpha, beta, ICBO, ICEO, and transistor current calculations"
+        ],
+        "sampleQuestions": [
+          "Explain Common-Base input/output characteristics, derive alpha-beta relation, and solve Ic/Ib problems."
+        ]
+      },
+      {
+        "topic": "Op-Amp Inverting, Non-Inverting & Summing Amplifier Circuits",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2025,
+          2024
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Ideal op-amp characteristics, closed-loop gain derivations, and weighted adder/circuit Vo numericals"
+        ],
+        "sampleQuestions": [
+          "Draw inverting/non-inverting/summing amplifier circuits, derive closed-loop gain, and find output voltage Vo."
         ]
       }
     ]
@@ -912,7 +1016,7 @@
     "summary": "Professional Communication consistently tests English grammar (tenses, subject-verb agreement, passive voice, Indianisms, error spotting), vocabulary (synonyms/antonyms), and workplace communication (communication process, reading, presentation, and formal report writing).",
     "topics": [
       {
-        "topic": "Tenses, Verb Usage & Grammar Error Spotting",
+        "topic": "Tense Identification & Writing Sentences/Stories in Specific Tenses",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -920,19 +1024,18 @@
           2024,
           2023
         ],
-        "questionCount": 11,
+        "questionCount": 4,
         "subtopics": [
-          "Identifying tenses and filling correct verb forms in sentences",
-          "Error spotting based on parts of speech, prepositions, and tense usage",
-          "Subject-verb agreement and active-to-passive voice conversion"
+          "Identifying exact tense names in statements",
+          "Story writing or sentence construction using specified tenses"
         ],
         "sampleQuestions": [
-          "Find out the common error on the basis of parts of speech/tenses and correct each sentence.",
-          "Fill in the blanks with the correct form of the verb given in brackets."
+          "Identify and write the exact name of the tense in each given sentence.",
+          "Write a short story using Past Indefinite, Past Continuous, Past Perfect, and Past Perfect Continuous."
         ]
       },
       {
-        "topic": "Reading Skills, Essays & Book Reviews",
+        "topic": "Verb Conjugation Fill-in-the-Blanks (Tenses & Conditionals)",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -940,70 +1043,113 @@
           2024,
           2023
         ],
-        "questionCount": 7,
+        "questionCount": 3,
         "subtopics": [
-          "Types of reading (skimming, scanning, intensive, extensive)",
-          "Book review and thematic essays (including 'What is Science')"
+          "Filling bracketed verbs in past/present/future continuous and perfect forms"
         ],
         "sampleQuestions": [
-          "Define reading skills and explain the different types of reading with examples.",
-          "Write a review on any book of your choice or write an essay on 'What is Science' by Meghnad Saha."
+          "Choose and fill in the correct form of the verb given in brackets in the sentences."
         ]
       },
       {
-        "topic": "Presentation Skills & Formal Report Writing",
+        "topic": "Subject-Verb Agreement & Common Error Spotting/Correction",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
           2025,
-          2024,
-          2023
-        ],
-        "questionCount": 9,
-        "subtopics": [
-          "Guidelines for effective presentations and PowerPoint dos and don'ts",
-          "Structure and characteristics of a formal report and drafting event reports"
-        ],
-        "sampleQuestions": [
-          "Discuss the key guidelines of presentation skills and major dos and don'ts while preparing PowerPoint slides.",
-          "Define report writing, describe the structure of a formal report, and draft a report on a college event."
-        ]
-      },
-      {
-        "topic": "Vocabulary, Synonyms, Antonyms & Indianisms",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 3 papers",
-        "years": [
           2024,
           2023
         ],
         "questionCount": 5,
         "subtopics": [
-          "Synonyms and antonyms of advanced academic/business vocabulary",
-          "Rectifying common Indianisms into standard English"
+          "Subject-verb agreement rules (neither/nor, number of, collective/paired nouns)",
+          "Spotting and rewriting tense and parts-of-speech errors"
         ],
         "sampleQuestions": [
-          "Rewrite the given sentences omitting the errors of Indianism (e.g., 'I gave my history exam yesterday').",
-          "Write an antonym and synonym for each of the given vocabulary words."
+          "Choose the correct verb based on subject-verb agreement and spot/rewrite tense errors."
         ]
       },
       {
-        "topic": "Communication Process & Creative/Thematic Writing",
+        "topic": "Active to Passive Voice Transformation",
         "priority": "High",
-        "frequencyLabel": "Asked in 3 of 3 papers",
+        "frequencyLabel": "Asked in 2 of 3 papers",
         "years": [
           2025,
-          2024,
-          2023
+          2024
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Converting assertive, interrogative, modal, and imperative sentences into passive voice"
+        ],
+        "sampleQuestions": [
+          "Change the given ten sentences into passive voice."
+        ]
+      },
+      {
+        "topic": "Presentation Skills & PowerPoint Do's and Don'ts",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2025,
+          2024
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Key guidelines and types of effective presentations",
+          "Major do's and don'ts while preparing PowerPoint slides"
+        ],
+        "sampleQuestions": [
+          "Define PowerPoint presentation and describe major do's and don'ts while making slides."
+        ]
+      },
+      {
+        "topic": "Formal Report Writing (Structure, Elements & Drafting Event Reports)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2025,
+          2024
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Characteristics and structure of a formal report",
+          "Drafting event/festival reports for institutional heads"
+        ],
+        "sampleQuestions": [
+          "Define report writing with structure, and draft a formal cultural festival report for your HOD/management."
+        ]
+      },
+      {
+        "topic": "Reading Skills & Types of Reading",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2025,
+          2024
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Objectives of enhancing reading skills and types of reading with examples"
+        ],
+        "sampleQuestions": [
+          "Define reading skills and explain the types of reading with examples."
+        ]
+      },
+      {
+        "topic": "Essays, Anecdotes, Thematic Writing & Book Reviews",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2025,
+          2024
         ],
         "questionCount": 6,
         "subtopics": [
-          "Definition and step-by-step process of communication",
-          "Thematic paragraphs and personal anecdotes"
+          "Personal anecdote narrative writing",
+          "Thematic paragraphs ('What is Science', 'There is no I in Teamwork', 'Gifting Culture') and book reviews"
         ],
         "sampleQuestions": [
-          "What do you mean by communication? Discuss the process of communication in detail.",
-          "Compose a 200-250 word paragraph on a given theme or narrate a personal anecdote."
+          "Write a review on any book of your choice / Describe a personal anecdote from school or college."
         ]
       }
     ]
@@ -1412,7 +1558,7 @@
     "summary": "Data Structures with C focuses heavily across all three years on tree structures (BST, AVL, B/B+, threaded/expression trees), graph algorithms (BFS, Dijkstra, Kruskal's MST), C linked-list coding, sorting, and hashing.",
     "topics": [
       {
-        "topic": "Trees: BST, AVL, B/B+ Trees, Threaded & Expression Trees",
+        "topic": "Binary Search Trees (BST Creation, Deletion & Node Counting in C)",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -1420,77 +1566,17 @@
           2024,
           2023
         ],
-        "questionCount": 12,
+        "questionCount": 4,
         "subtopics": [
-          "BST creation, node deletion, and C functions to count/traverse nodes",
-          "AVL tree construction, rotations, and threaded binary trees",
-          "Multi-way search trees (B-tree / B+ tree construction) and expression trees"
+          "Creating a BST and deleting nodes",
+          "Writing C functions to count nodes with left-child only or shared parent"
         ],
         "sampleQuestions": [
-          "What is a Binary Search Tree? Write a C function to create a BST and count nodes having a left child only.",
-          "Draw an AVL tree and a B-tree of order 3 for the given key insertion sequences."
+          "Write a C function to delete a node from a BST / count nodes having left child only or same parent."
         ]
       },
       {
-        "topic": "Graph Algorithms: Traversal, Dijkstra's & Minimum Spanning Tree",
-        "priority": "High",
-        "frequencyLabel": "Asked in 3 of 3 papers",
-        "years": [
-          2025,
-          2024,
-          2023
-        ],
-        "questionCount": 10,
-        "subtopics": [
-          "Graph representations (adjacency/linked) and BFS minimum-hop traversal",
-          "Dijkstra's single-source shortest path tracing",
-          "Minimum Spanning Tree using Kruskal's/Prim's algorithm"
-        ],
-        "sampleQuestions": [
-          "Find the minimal spanning tree from the given weighted graph using Kruskal's algorithm (show all steps).",
-          "Using Dijkstra's algorithm, find the shortest distance from source vertex A to all remaining vertices."
-        ]
-      },
-      {
-        "topic": "Singly & Circular Linked List C Functions",
-        "priority": "High",
-        "frequencyLabel": "Asked in 3 of 3 papers",
-        "years": [
-          2025,
-          2024,
-          2023
-        ],
-        "questionCount": 8,
-        "subtopics": [
-          "Searching, deleting nodes, and removing duplicates in singly linked lists",
-          "Rearranging even/odd nodes, merging sorted lists, and circular linked list counting/splitting"
-        ],
-        "sampleQuestions": [
-          "Write a C function to search for a number in a singly linked list and delete that node if found, or remove duplicate nodes.",
-          "Write a C function to count total nodes in a circular linked list or merge two sorted singly linked lists."
-        ]
-      },
-      {
-        "topic": "Sorting, Heaps & File Organization",
-        "priority": "High",
-        "frequencyLabel": "Asked in 3 of 3 papers",
-        "years": [
-          2025,
-          2024,
-          2023
-        ],
-        "questionCount": 5,
-        "subtopics": [
-          "Selection sort on strings, Merge Sort tracing, and Min-Heap creation in C",
-          "Sequential and index-sequential file organization"
-        ],
-        "sampleQuestions": [
-          "Explain sorting and its types, and write a C function to sort strings using Selection Sort or trace Merge Sort.",
-          "Explain sequential file organization and index-sequential file organization with examples."
-        ]
-      },
-      {
-        "topic": "Hashing & Collision Resolution (Linear Probing)",
+        "topic": "AVL (Height-Balanced) Trees & Rotations",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -1500,29 +1586,209 @@
         ],
         "questionCount": 3,
         "subtopics": [
-          "Hash collision explanation with example",
-          "Inserting keys into a fixed-size hash table using linear probing"
+          "Advantages of AVL trees and LL/RR/LR/RL insertions"
         ],
         "sampleQuestions": [
-          "Explain hash collision with an example and insert the given keys into a hash table of size 10/12 using linear probing."
+          "Write advantages of an AVL tree and construct/insert keys into a height-balanced AVL tree."
         ]
       },
       {
-        "topic": "Huffman Coding & Stack Expression Evaluation",
+        "topic": "B-Trees & Balanced Multi-Way Search Trees (Order 3 / Order 4)",
         "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Constructing B-trees of order 3 or 4 by sequential key insertion"
+        ],
+        "sampleQuestions": [
+          "Explain multi-way search trees / B+ trees and construct a B-tree of order 3 or 4 for the given keys."
+        ]
+      },
+      {
+        "topic": "Graph Traversal (BFS) for Minimum-Hop Paths",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Identifying BFS and tracing step-by-step shortest-hop paths between vertices"
+        ],
+        "sampleQuestions": [
+          "Name and apply the graph traversal technique to find a path with minimum nodes between two vertices."
+        ]
+      },
+      {
+        "topic": "Dijkstra's Single-Source Shortest Path Algorithm",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Tracing shortest path tables from source vertex A to all vertices"
+        ],
+        "sampleQuestions": [
+          "Apply Dijkstra's algorithm on the given weighted graph to find shortest paths from source vertex A."
+        ]
+      },
+      {
+        "topic": "Minimum Spanning Tree (Kruskal's & Prim's Algorithms)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Spanning tree definition and minimum cost cable/network MST construction"
+        ],
+        "sampleQuestions": [
+          "Find the Minimal Spanning Tree from the given weighted graph showing all steps."
+        ]
+      },
+      {
+        "topic": "Singly Linked List Operations in C (Insert, Delete, Search, Merge, Rearrange)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 7,
+        "subtopics": [
+          "Deleting even-info or duplicate nodes; printing Nth node from end",
+          "Merging sorted linked lists and even-odd node rearrangement"
+        ],
+        "sampleQuestions": [
+          "Write a C function to rearrange even/odd positioned nodes, merge two sorted lists, or delete even-info nodes."
+        ]
+      },
+      {
+        "topic": "Hashing & Collision Resolution (Linear Probing Numericals)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Hash collisions and remainder division with linear probing in tables of size 10 or 12"
+        ],
+        "sampleQuestions": [
+          "Explain hash collision with an example and insert the given keys into a hash table using linear probing."
+        ]
+      },
+      {
+        "topic": "Circular Linked List Operations in C (Count Nodes & Split Halves)",
+        "priority": "Core",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2025,
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Counting nodes in a circular linked list and splitting into two circular halves"
+        ],
+        "sampleQuestions": [
+          "Write a C function to split a circular linked list into two halves / count nodes in a circular list."
+        ]
+      },
+      {
+        "topic": "Expression Trees (Construction from Infix/Postfix)",
+        "priority": "Core",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Constructing binary expression trees for algebraic expressions"
+        ],
+        "sampleQuestions": [
+          "Draw an expression tree for the given arithmetic expression."
+        ]
+      },
+      {
+        "topic": "Huffman Coding & Minimum Weighted Path Length",
+        "priority": "Core",
         "frequencyLabel": "Asked in 2 of 3 papers",
         "years": [
           2025,
           2024
         ],
-        "questionCount": 4,
+        "questionCount": 2,
         "subtopics": [
-          "Huffman tree construction and binary prefix coding",
-          "Infix-to-postfix conversion and postfix evaluation using stacks"
+          "Building Huffman trees from character frequencies and generating variable-length codes"
         ],
         "sampleQuestions": [
-          "Apply Huffman's algorithm to compress a character sequence and compute minimum weighted path length.",
-          "Convert an infix expression to postfix form and evaluate a postfix expression using a stack."
+          "Apply Huffman's algorithm to compress the given string and generate binary codes."
+        ]
+      },
+      {
+        "topic": "Stack Expression Conversion & Postfix Evaluation",
+        "priority": "Core",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2025,
+          2024
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Infix-to-postfix conversion and stack-based postfix evaluation trace"
+        ],
+        "sampleQuestions": [
+          "Evaluate the postfix expression / Convert the infix expression to postfix using stack (show all steps)."
+        ]
+      },
+      {
+        "topic": "Merge Sort Trace (Step-by-Step)",
+        "priority": "Core",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2025,
+          2024
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Tracing recursive split and merge phases on integer arrays"
+        ],
+        "sampleQuestions": [
+          "Apply Merge Sort on the given list showing all intermediate steps."
+        ]
+      },
+      {
+        "topic": "Sequential & Index-Sequential File Organization",
+        "priority": "Core",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Comparison and examples of sequential vs indexed sequential file organization"
+        ],
+        "sampleQuestions": [
+          "Explain sequential file organization and index sequential file organization with examples."
         ]
       }
     ]
@@ -2583,87 +2849,93 @@
     "summary": "Career Skills (Set A and Set B from Dec 2023) is a 100-mark aptitude MCQ exam split equally between Verbal Ability (prepositions, cloze passages) and Logical Reasoning (seating/matching puzzles, series, coding-decoding, direction sense, blood relations).",
     "topics": [
       {
-        "topic": "Prepositions & Idiomatic Phrase Usage",
+        "topic": "Analytical Seating & Grouping Logic Puzzles",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2023
         ],
-        "questionCount": 25,
+        "questionCount": 18,
         "subtopics": [
-          "Selecting grammatically appropriate prepositions in sentence context",
-          "Prepositional phrases and fixed idioms (e.g., in accordance with, bent on, knack of)"
+          "Circular seating arrangements, rank/floor ordering, and team selection conditions"
         ],
         "sampleQuestions": [
-          "Choose the sentence with the correct preposition usage (e.g., 'in accordance with', 'distrust of', 'pursuant to')."
+          "Solve multi-condition circular seating arrangement and doctor/lawyer/teacher profession puzzles."
         ]
       },
       {
-        "topic": "Reading Cloze Passage Completion",
-        "priority": "High",
-        "frequencyLabel": "Asked in 1 of 2 papers",
-        "years": [
-          2023
-        ],
-        "questionCount": 15,
-        "subtopics": [
-          "Contextual preposition and phrasal verb selection in a narrative passage",
-          "Discourse coherence and idiomatic collocations"
-        ],
-        "sampleQuestions": [
-          "Fill in numbered blanks in a short narrative passage with the best-fitting prepositions and linking phrases."
-        ]
-      },
-      {
-        "topic": "Analytical & Logical Constraint Puzzles",
+        "topic": "Blood Relations & Coded Family Trees",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2023
         ],
-        "questionCount": 9,
+        "questionCount": 12,
         "subtopics": [
-          "Multi-attribute matching and ranking puzzles",
-          "Linear seating arrangement puzzles (facing east, neighbors)"
+          "Photo/statement pointers and symbol-coded relationship expressions (A @ B)"
         ],
         "sampleQuestions": [
-          "Solve multi-constraint matching puzzles assigning professions, shirt colors, TV models, or height/age ranks from clues.",
-          "Determine seating positions among five friends sitting in a row facing east based on neighbor constraints."
+          "Determine exact family relationships from statement-based and symbol-coded blood relation sets."
         ]
       },
       {
-        "topic": "Number Series, Coding-Decoding & Symbol Substitution",
+        "topic": "Coding-Decoding & Mathematical Symbol Substitution",
         "priority": "High",
-        "frequencyLabel": "Asked in 1 of 2 papers",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2023
+        ],
+        "questionCount": 10,
+        "subtopics": [
+          "Letter shifting, direct digit substitution, word-chain substitution, and operator swaps"
+        ],
+        "sampleQuestions": [
+          "Decode word/number ciphers (BLACK/MANAGEMENT/SCHOOL) and operator substitution expressions."
+        ]
+      },
+      {
+        "topic": "Number & Alpha-Numeric Series",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2023
+        ],
+        "questionCount": 10,
+        "subtopics": [
+          "Alternating series, second-order differences, and prime/power sequences"
+        ],
+        "sampleQuestions": [
+          "Find missing terms in number series such as 20, 19, 17, ?, 10, 5 or alternating interleaved series."
+        ]
+      },
+      {
+        "topic": "Direction Sense & Sunrise/Shadow Problems",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2023
         ],
         "questionCount": 8,
         "subtopics": [
-          "Number sequence completion",
-          "Letter-shift and rearrangement ciphers (e.g., SCHOOL, MANAGEMENT)",
-          "Arithmetic operator substitution and word-renaming riddles"
+          "North-East rotation analogies, shadow direction at sunrise, and final displacement/direction tracking"
         ],
         "sampleQuestions": [
-          "Find the missing term in a number series such as 3, 6, 15, __, 123, 366.",
-          "Decode a target word given a letter-mapping rule, or evaluate an expression after substituting arithmetic symbols."
+          "Determine final direction after turns and facing direction from morning shadow questions."
         ]
       },
       {
-        "topic": "Direction Sense & Blood Relations",
+        "topic": "Verbal Grammar & Sentence Error Spotting",
         "priority": "High",
-        "frequencyLabel": "Asked in 1 of 2 papers",
+        "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2023
         ],
-        "questionCount": 3,
+        "questionCount": 10,
         "subtopics": [
-          "Shadow-based morning direction puzzles and direction-renaming rotations",
-          "Family tree / pointing-to-a-person blood relation deductions"
+          "Preposition errors ('angry on', 'yielded for'), verb agreement, and sentence improvement"
         ],
         "sampleQuestions": [
-          "One morning after sunrise, a person faces a pole whose shadow falls to his right; determine which direction he is facing.",
-          "Pointing to a person, a man states a family relationship; determine how the woman is related to the person."
+          "Spot the grammatical/prepositional error part in the four-segment sentence."
         ]
       }
     ]
@@ -2678,7 +2950,7 @@
     "summary": "Operating Systems consistently combines OS architecture concepts (booting, system calls, fork() tracing, privileged instructions) with numerical problems on CPU scheduling, synchronization, deadlocks/RAG, paging/page replacement, and disk scheduling.",
     "topics": [
       {
-        "topic": "OS Internals, System Calls, fork() & Privileged Instructions",
+        "topic": "OS Classification, System Calls, fork() & Booting Sequence",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -2686,59 +2958,17 @@
           2024,
           2023
         ],
-        "questionCount": 10,
+        "questionCount": 6,
         "subtopics": [
-          "System call lifecycle, booting sequence, and privileged vs non-privileged instructions",
-          "Tracing fork() process creation trees and output",
-          "Batch/Real-Time OS, interrupts, and IPC models"
+          "OS categories (Batch vs Real-time), system call lifecycle, and privileged instructions",
+          "Counting child processes created by nested fork() calls"
         ],
         "sampleQuestions": [
-          "What is the purpose of system calls? Trace a given C program containing multiple fork() calls to find child processes and output.",
-          "Discuss the booting process sequence and identify which instructions must be privileged."
+          "Explain functional categories of OS / Differentiate Batch vs Real-Time OS; Trace nested fork() child processes."
         ]
       },
       {
-        "topic": "CPU Scheduling Algorithms & Process States",
-        "priority": "High",
-        "frequencyLabel": "Asked in 3 of 3 papers",
-        "years": [
-          2025,
-          2024,
-          2023
-        ],
-        "questionCount": 8,
-        "subtopics": [
-          "Preemptive vs non-preemptive priority scheduling turnaround time calculations",
-          "FCFS, SRTF, and overlapped I/O CPU idle-time numericals",
-          "Process state diagrams and starvation"
-        ],
-        "sampleQuestions": [
-          "Compare turnaround times of processes using preemptive and non-preemptive priority scheduling.",
-          "Draw Gantt charts and compute average turnaround time using FCFS and SRTF scheduling."
-        ]
-      },
-      {
-        "topic": "Memory Management, Paging, Allocation & Page Replacement",
-        "priority": "High",
-        "frequencyLabel": "Asked in 3 of 3 papers",
-        "years": [
-          2025,
-          2024,
-          2023
-        ],
-        "questionCount": 9,
-        "subtopics": [
-          "FIFO, LRU, and Optimal page replacement page-fault calculations",
-          "First Fit / Best Fit / Worst Fit allocation and internal vs external fragmentation",
-          "Segmented paging, TLB effective access time, and thrashing"
-        ],
-        "sampleQuestions": [
-          "Calculate the number of page faults for the given page reference string using LRU and Optimal replacement.",
-          "Trace First Fit and Best Fit memory allocation policies and explain internal vs external fragmentation."
-        ]
-      },
-      {
-        "topic": "Process Synchronization (Peterson's & Semaphores)",
+        "topic": "Process States, Transition Diagrams, IPC & Context Switching",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -2748,16 +2978,51 @@
         ],
         "questionCount": 4,
         "subtopics": [
-          "Critical section requirements and limitations of Peterson's solution",
-          "Producer-consumer semaphore bug detection and concurrent trace problems"
+          "Process vs program and 3-state/5-state transition diagrams",
+          "Interrupt handling, context switching overhead, and IPC models"
         ],
         "sampleQuestions": [
-          "What are the necessary conditions for a critical section solution? Identify and fix a bug in a given producer-consumer semaphore solution.",
-          "Demonstrate Peterson's algorithm for two processes and trace semaphore-synchronized output."
+          "Differentiate process vs program and explain process state transitions (and impossible transitions)."
         ]
       },
       {
-        "topic": "Deadlocks, Resource Allocation Graphs & Banker's Algorithm",
+        "topic": "CPU Scheduling Algorithms (FCFS, SRTF, Preemptive Priority & Dynamic Priority)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 6,
+        "subtopics": [
+          "Gantt chart & turnaround time numericals (FCFS, SRTF, Preemptive/Non-Preemptive Priority)",
+          "Long-term vs short-term schedulers, starvation, and dynamic priority parameters"
+        ],
+        "sampleQuestions": [
+          "Draw Gantt chart and compute average turnaround time for FCFS, SRTF, and Priority scheduling."
+        ]
+      },
+      {
+        "topic": "Process Synchronization (Critical Section, Peterson's & Semaphores)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Peterson's solution requirements and limitations",
+          "Producer-Consumer deadlock bugs and multi-process binary semaphore traces"
+        ],
+        "sampleQuestions": [
+          "Demonstrate Peterson's algorithm / Debug the semaphore Producer-Consumer code / Trace binary semaphore output."
+        ]
+      },
+      {
+        "topic": "Deadlocks, Resource Allocation Graphs (RAG) & Banker's Algorithm",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -2767,16 +3032,15 @@
         ],
         "questionCount": 5,
         "subtopics": [
-          "Resource Allocation Graph deadlock detection and safe-sequence finding",
-          "Deadlock/starvation analysis under custom resource preemption policies and Banker's safety check"
+          "Four necessary Coffman conditions and cycle detection in RAG",
+          "Banker's algorithm safety sequence and unsafe-state verification"
         ],
         "sampleQuestions": [
-          "Analyze the given Resource Allocation Graph to check whether the system is in a deadlock state or find a safe sequence.",
-          "Using Banker's algorithm, determine whether system snapshots are safe or unsafe."
+          "Determine safe sequence using Banker's algorithm / Analyze RAG for deadlock conditions."
         ]
       },
       {
-        "topic": "Disk Scheduling & File Allocation Schemes",
+        "topic": "Paging, Segmentation, TLB & Fragmentation Numericals",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -2784,14 +3048,81 @@
           2024,
           2023
         ],
-        "questionCount": 9,
+        "questionCount": 5,
         "subtopics": [
-          "FCFS, SSTF, SCAN, LOOK, and C-SCAN disk head movement numericals",
-          "Contiguous, linked, indexed, and multilevel file allocation schemes and FAT calculations"
+          "Single-level paging, segmented paging, virtual-to-physical address breakdown, and TLB EMAT",
+          "Internal vs external fragmentation calculations"
         ],
         "sampleQuestions": [
-          "Show disk head movement and calculate total head movements using FCFS, SSTF, and C-SCAN scheduling.",
-          "Discuss contiguous, linked, indexed, and multilevel indexing file allocation schemes."
+          "Compute TLB access time / page table entry size / external and internal fragmentation in fixed/paged partitions."
+        ]
+      },
+      {
+        "topic": "Disk Scheduling Algorithms (FCFS, SSTF, SCAN, LOOK, C-SCAN)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Calculating total head movement in cylinders across 150 / 200 / 5000 cylinder disks"
+        ],
+        "sampleQuestions": [
+          "Calculate total disk head movement using FCFS, SSTF, SCAN, LOOK, and C-SCAN algorithms."
+        ]
+      },
+      {
+        "topic": "File Concept, File Allocation Schemes (Contiguous, Linked, Indexed & FAT)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Sequential access failure in corrupted linked blocks",
+          "Directory overhead comparisons and FAT table size / max file size calculations"
+        ],
+        "sampleQuestions": [
+          "Discuss Contiguous, Linked, and Indexed file allocation schemes / Compute FAT entries, size, and max file size."
+        ]
+      },
+      {
+        "topic": "Memory Allocation Strategies (First Fit, Best Fit, Worst Fit)",
+        "priority": "Core",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2025,
+          2024
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Allocating processes into variable-sized memory partitions under First/Best/Worst Fit"
+        ],
+        "sampleQuestions": [
+          "Allocate given process/segment sizes into memory holes using First Fit, Best Fit, and Worst Fit."
+        ]
+      },
+      {
+        "topic": "Page Replacement Algorithms (FIFO, LRU, Optimal) & Thrashing",
+        "priority": "Core",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2025,
+          2024
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Counting page faults and hit ratios across 3 or 4 frames",
+          "Causes and scenarios of virtual memory thrashing"
+        ],
+        "sampleQuestions": [
+          "Calculate page faults and hit ratio for the page reference string using FIFO, LRU, and Optimal."
         ]
       }
     ]
@@ -3308,99 +3639,229 @@
     ]
   },
   "btech/sem-5/tcs-514/theory": {
-    "papersAnalyzed": 1,
+    "papersAnalyzed": 3,
     "yearsAnalyzed": [
-      2025
+      2025,
+      2023,
+      2022
     ],
-    "summary": "Computer Networks-I uses rigorous numerical problems and protocol analysis across switching and link delays, HTTP/DNS/BitTorrent performance, reliable transport (UDP, Go-Back-N, Selective Repeat), TCP congestion control, and CIDR/IPv4/IPv6.",
+    "summary": "Computer Networks-I (TCS-514, formerly TCS-604; 2025, 2023 & 2022) shows near-identical exam structure across all 3 papers: TCP/IP vs OSI stack, Circuit vs Packet Switching, Transmission & Propagation Delay numericals, DNS iterative/recursive resolution, HTTP (persistent/non-persistent timing, cookies, proxy, conditional GET), Connection-Oriented vs Connectionless Transport & UDP/TCP headers, TCP 3-Way Handshake, Sliding Window protocols (Stop-and-Wait, Go-Back-N, Selective Repeat) & utilization, IPv4 Header vs IPv6, and IPv4 Subnetting/CIDR.",
     "topics": [
       {
-        "topic": "Transport Layer Services & Sliding-Window Protocols",
+        "topic": "TCP/IP Protocol Stack & OSI Model Comparison",
         "priority": "High",
-        "frequencyLabel": "Core topic (1 paper)",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
-          2025
+          2025,
+          2023,
+          2022
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Layers and specific functions of the TCP/IP Internet protocol stack",
+          "Comparing TCP/IP with the OSI reference model and reasons for wider TCP/IP adoption"
+        ],
+        "sampleQuestions": [
+          "Explain the layered architecture of the Internet protocol stack, layer functions, and compare it with OSI.",
+          "Explain TCP/IP protocol stack with diagram and proper functionality of each layer."
+        ]
+      },
+      {
+        "topic": "Circuit Switching vs Packet Switching",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2023,
+          2022
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Circuit switching vs Packet switching working with diagrams",
+          "Datagram vs virtual circuit packet switching comparison"
+        ],
+        "sampleQuestions": [
+          "Discuss Circuit switching and Packet switching with diagrams and give at least 5 differences."
+        ]
+      },
+      {
+        "topic": "Transmission Delay, Propagation Delay & End-to-End Delay Numericals",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2023,
+          2022
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Multi-link transmission delay and total end-to-end delay numericals",
+          "Finding link distance m where propagation delay equals transmission time"
+        ],
+        "sampleQuestions": [
+          "Compute transmission delay on 3 links (5/10/20 Mbps) and total end-to-end delay for a 2,000-byte packet.",
+          "Express d_prop (m/s) and d_trans (L/R), and find distance m so that d_prop equals d_trans."
+        ]
+      },
+      {
+        "topic": "Domain Name System (DNS) Resolution & Caching",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2023,
+          2022
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Iterative vs Recursive DNS query resolving with diagrams",
+          "Root, TLD, and authoritative DNS hierarchy and DNS caching"
+        ],
+        "sampleQuestions": [
+          "Describe Iterative and Recursive DNS resolving mechanisms with a diagram and DNS caching concept."
+        ]
+      },
+      {
+        "topic": "HTTP Architecture, Timing (Persistent/Non-Persistent), Cookies & Proxy Caching",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2023,
+          2022
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Non-persistent vs Persistent HTTP (with/without pipelining) RTT download timing numericals",
+          "Stateful HTTP cookies, web caching proxy servers, and conditional GET"
+        ],
+        "sampleQuestions": [
+          "Calculate time to download HTML + 6 images using non-persistent vs persistent HTTP (with/without pipelining).",
+          "Explain the working of HTTP cookies, proxy server, and conditional GET with examples and diagrams."
+        ]
+      },
+      {
+        "topic": "Transport Layer Services, UDP Checksum & TCP Segment Header",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2023,
+          2022
+        ],
+        "questionCount": 6,
+        "subtopics": [
+          "Connection-oriented vs connectionless services (reliability, ordering, congestion control, overhead)",
+          "UDP segment structure & checksum purpose; TCP segment header fields and diagram"
+        ],
+        "sampleQuestions": [
+          "Differentiate connection-oriented and connectionless Transport Layer services and explain UDP/TCP headers."
+        ]
+      },
+      {
+        "topic": "TCP Connection Management (3-Way Handshake & Teardown)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2023,
+          2022
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "SYN / SYN-ACK / ACK 3-way handshake sequence and acknowledgement number trace",
+          "4-step TCP connection termination"
+        ],
+        "sampleQuestions": [
+          "Explain TCP Connection Establishment (3-way handshake) and 4-step termination with sequence and ACK numbers."
+        ]
+      },
+      {
+        "topic": "Reliable Data Transfer (Stop-and-Wait, Go-Back-N, Selective Repeat) & Link Utilization",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2023,
+          2022
+        ],
+        "questionCount": 7,
+        "subtopics": [
+          "Go-Back-N retransmission count numericals and Selective Repeat sequence-number bits for target utilization",
+          "Stop-and-Wait vs pipelined link utilization, bandwidth-delay product, and 8-bit checksum"
+        ],
+        "sampleQuestions": [
+          "For Selective Repeat with 1 KB frames on 1.5 Mbps link and 50 ms one-way latency at 60% utilization, find minimum sequence bits.",
+          "Explain Stop-and-Wait, Go-Back-N, and Selective Repeat ARQ; compute bandwidth-delay product and link utilization."
+        ]
+      },
+      {
+        "topic": "IPv4 Datagram Header, IPv6 Comparison & Transition Mechanisms",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2023,
+          2022
         ],
         "questionCount": 4,
         "subtopics": [
-          "Connection-oriented vs. connectionless transport services",
-          "UDP segment structure and checksum error handling",
-          "Go-Back-N retransmission counting and Selective Repeat utilization/sequence bits"
+          "IPv4 datagram header structure and field roles",
+          "IPv4 vs IPv6 header differences, CIDR benefits, and IPv4-to-IPv6 transition steps"
         ],
         "sampleQuestions": [
-          "Calculate the minimum bits required for the sequence number field in Selective Repeat to achieve 60% link utilization.",
-          "Describe the UDP segment structure and explain why UDP includes a checksum despite being connectionless."
+          "Explain the IPv4 header with a suitable diagram, compare with IPv6, and state IPv4-to-IPv6 transition steps."
         ]
       },
       {
-        "topic": "Network Architecture, Switching & Delay Numericals",
+        "topic": "IPv4 Subnetting, CIDR & Network/Broadcast Address Numericals",
         "priority": "High",
-        "frequencyLabel": "Core topic (1 paper)",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
-          2025
+          2025,
+          2023,
+          2022
         ],
-        "questionCount": 3,
+        "questionCount": 4,
         "subtopics": [
-          "Circuit switching vs. packet switching",
-          "Internet protocol stack vs. OSI reference model",
-          "Multi-link transmission and end-to-end delay calculations"
+          "CIDR /20 & /28 subnet network ID, broadcast ID, usable host count, and range calculations",
+          "Dividing Class C blocks (e.g., 192.168.10.0 / 200.1.2.0) into 4 subnets"
         ],
         "sampleQuestions": [
-          "Compute per-link transmission delay, total transmission delay, and end-to-end delay across three links with different bandwidths.",
-          "Compare circuit switching and packet switching with diagrams and explain why TCP/IP gained wider adoption than OSI."
+          "For IPv4 172.16.35.200/20, find network address, broadcast address, usable host count, and host range.",
+          "Divide the given network IP address into 4 subnets and find subnet ID, host range, and broadcast addresses."
         ]
       },
       {
-        "topic": "Application Layer: DNS, HTTP Timing & BitTorrent P2P",
-        "priority": "High",
-        "frequencyLabel": "Core topic (1 paper)",
-        "years": [
-          2025
-        ],
-        "questionCount": 3,
-        "subtopics": [
-          "Iterative vs. recursive DNS resolution and DNS caching",
-          "RTT download time for non-persistent and persistent/pipelined HTTP",
-          "Minimum P2P file distribution time calculation"
-        ],
-        "sampleQuestions": [
-          "Calculate total RTTs required to fetch a base HTML page and 6 images using non-persistent HTTP and persistent HTTP (with/without pipelining).",
-          "Compute the minimum distribution time for sharing a 400 MB file among 20 peers in BitTorrent."
-        ]
-      },
-      {
-        "topic": "Network Layer: IPv4/IPv6, CIDR Subnetting & Migration",
-        "priority": "High",
-        "frequencyLabel": "Core topic (1 paper)",
-        "years": [
-          2025
-        ],
-        "questionCount": 3,
-        "subtopics": [
-          "IPv4 header fields vs. IPv6 header",
-          "CIDR subnet calculations (network, broadcast, usable host count and range)",
-          "Limitations of classful addressing and IPv4-to-IPv6 transition"
-        ],
-        "sampleQuestions": [
-          "For IPv4 address 172.16.35.200/20, determine the network address, broadcast address, number of usable hosts, and host range.",
-          "Explain the IPv4 header structure and compare it briefly with the IPv6 header."
-        ]
-      },
-      {
-        "topic": "TCP Connection Management & Congestion Control",
+        "topic": "Electronic Mail Access Protocols (SMTP, POP3, IMAP)",
         "priority": "Core",
-        "frequencyLabel": "Core topic (1 paper)",
+        "frequencyLabel": "Asked in 2 of 3 papers",
         "years": [
-          2025
+          2023,
+          2022
         ],
         "questionCount": 2,
         "subtopics": [
-          "Three-way handshake and four-step teardown with sequence/ACK examples",
-          "Slow Start, Congestion Avoidance, and Congestion Detection stages"
+          "Mail user agents, push vs pull mail protocols (SMTP, POP3, IMAP)"
         ],
         "sampleQuestions": [
-          "Explain TCP connection establishment and four-step teardown with an example of sequence and acknowledgement numbers.",
-          "Describe TCP Slow Start, Congestion Avoidance, and Congestion Detection and how each modifies the congestion window."
+          "What are the different mail access protocols? Explain the working of any two."
+        ]
+      },
+      {
+        "topic": "Network Services: DHCP, NAT, ICMP & IPsec",
+        "priority": "Core",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2023,
+          2022
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "DHCP address assignment, Network Address Translation (NAT), ICMP diagnostics, and IPv4 IPsec"
+        ],
+        "sampleQuestions": [
+          "Explain the working functionality of DHCP, NAT, ICMP, and IP Security in IPv4."
         ]
       }
     ]
@@ -4191,63 +4652,39 @@
     "summary": "CBNST papers systematically test five units of numerical and statistical methods: root-finding and Gauss-Seidel linear solvers, finite-difference interpolation and splines, numerical integration/ODE/PDE solvers, least-squares curve fitting, and correlation/regression.",
     "topics": [
       {
-        "topic": "Finite Differences, Interpolation & Cubic Splines",
+        "topic": "Root Finding Methods (Bisection, Fixed-Point Iteration & Newton-Raphson)",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2024,
           2023
         ],
-        "questionCount": 8,
+        "questionCount": 4,
         "subtopics": [
-          "Forward/backward difference tables and operator identities (E, Delta, Nabla, D)",
-          "Newton's divided difference formula (values and derivatives) and Lagrange interpolation",
-          "Cubic spline interpolation"
+          "Newton-Raphson root approximation, Fixed-point iteration, and Bisection numericals"
         ],
         "sampleQuestions": [
-          "Using Newton's divided difference formula, find f(15) or f'(10) and f''(10) from a given non-uniform table.",
-          "Prove finite-difference operator identities and construct a Lagrange interpolating polynomial or cubic spline."
+          "Find real roots using Newton-Raphson, Bisection, or Fixed-Point Iteration method."
         ]
       },
       {
-        "topic": "Root Finding & Iterative Linear System Solvers",
+        "topic": "Gauss-Seidel Iterative Linear System Solver",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2024,
           2023
         ],
-        "questionCount": 6,
+        "questionCount": 2,
         "subtopics": [
-          "Bisection, fixed-point iteration, and Newton-Raphson methods",
-          "Gauss-Seidel iterative method for 3x3 linear systems"
+          "Solving diagonally dominant 3x3 linear systems over 4 iterations"
         ],
         "sampleQuestions": [
-          "Find a real root of a transcendental equation using fixed-point iteration or Newton-Raphson method.",
-          "Solve the given diagonally dominant system of linear equations using the Gauss-Seidel method."
+          "Solve the given 3-variable linear system using Gauss-Seidel iterative method."
         ]
       },
       {
-        "topic": "Correlation & Linear / Multiple Regression Analysis",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2024,
-          2023
-        ],
-        "questionCount": 6,
-        "subtopics": [
-          "Correlation coefficient interpretation and numerical calculation",
-          "Calculating regression lines (x on y, y on x) and predicting values",
-          "Multiple linear regression plane fitting"
-        ],
-        "sampleQuestions": [
-          "Calculate the coefficient of correlation and obtain the two lines of regression to estimate y for a given x.",
-          "Explain the range [-1, 1] of the correlation coefficient with examples of positive, negative, and zero correlation."
-        ]
-      },
-      {
-        "topic": "Numerical Integration & Differential Equation Solvers",
+        "topic": "Finite Difference Tables & Newton's Divided Difference Interpolation",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
@@ -4256,31 +4693,74 @@
         ],
         "questionCount": 5,
         "subtopics": [
-          "Trapezoidal, Simpson's 1/3, and Simpson's 3/8 rules",
-          "Fourth-order Runge-Kutta (RK4) and Euler's modified method for ODEs",
-          "Finite difference method for BVPs and 1D heat equation"
+          "Forward/backward difference operators and unequal-interval Newton divided difference / Lagrange"
         ],
         "sampleQuestions": [
-          "Solve a first-order initial-value problem using Runge-Kutta 4th order or Euler's modified method.",
-          "Use the finite difference method to solve a boundary-value ODE or the 1D heat equation."
+          "Use Newton's divided difference formula or backward difference table to interpolate f(x) and derivatives."
         ]
       },
       {
-        "topic": "Curve Fitting by Method of Least Squares",
+        "topic": "Numerical Differential Equation & PDE Solvers (RK-4, Euler Modified, Finite Difference)",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2024,
           2023
         ],
-        "questionCount": 5,
+        "questionCount": 4,
         "subtopics": [
-          "Fitting straight lines (y = ax + b)",
-          "Fitting second-degree parabolas (y = ax^2 + bx + c)",
-          "Fitting exponential curves (y = ab^x)"
+          "Runge-Kutta 4th order, Euler's Modified method, and Finite Difference BVP / Heat PDE"
         ],
         "sampleQuestions": [
-          "Using the method of least squares, fit a straight line, a second-degree parabola, and an exponential curve y = ab^x to given data tables."
+          "Solve dy/dx IVPs using RK-4 / Euler's Modified method and BVP/Heat equations via finite difference."
+        ]
+      },
+      {
+        "topic": "Curve Fitting by Least Squares (Straight Line & Second-Degree Parabola)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Fitting y = ax + b, y = ab^x, and second-degree parabolas using normal equations"
+        ],
+        "sampleQuestions": [
+          "Fit a straight line and a second-degree parabola to the given dataset using least squares."
+        ]
+      },
+      {
+        "topic": "Karl Pearson Correlation Coefficient",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Meaning/range [-1, 1] and numerical calculation of correlation coefficient r"
+        ],
+        "sampleQuestions": [
+          "Calculate the coefficient of correlation between X and Y for the given sample observations."
+        ]
+      },
+      {
+        "topic": "Linear & Multiple Linear Regression Lines",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Obtaining two regression lines (Y on X and X on Y), slope/intercept, and predicting values"
+        ],
+        "sampleQuestions": [
+          "Obtain the regression line(s) from summary/raw data and predict Y for a given X."
         ]
       }
     ]
@@ -4293,7 +4773,52 @@
     "summary": "Both 2023 Career Skills (XCS-500/501) 100-MCQ papers heavily test quantitative aptitude (profit/loss/discount, simple & compound interest, percentages, averages, ages, divisibility/remainders) alongside verbal reasoning and sentence correction.",
     "topics": [
       {
-        "topic": "Profit, Loss, Mark-up & Discount Calculations",
+        "topic": "Profit, Loss, Dishonest Dealer, Mark-Up & Discounts",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2023
+        ],
+        "questionCount": 12,
+        "subtopics": [
+          "Mark-up with false weights, successive discounts, Buy-X-Get-Y-Free offers, and CP/SP ratio problems"
+        ],
+        "sampleQuestions": [
+          "A shopkeeper sells at a mark-up of 25% with false weight 800g for 1000g; find overall profit %."
+        ]
+      },
+      {
+        "topic": "Simple Interest & Compound Interest (CI-SI Difference)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2023
+        ],
+        "questionCount": 7,
+        "subtopics": [
+          "2-year CI - SI difference formula, rate doubling/tripling years, and varying yearly CI rates"
+        ],
+        "sampleQuestions": [
+          "Find the difference between CI and SI for 2 years; In how many years does a CI sum become 16 times itself?"
+        ]
+      },
+      {
+        "topic": "Percentages, Ratios & Income/Expenditure Problems",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2023
+        ],
+        "questionCount": 8,
+        "subtopics": [
+          "Successive % change, price-consumption balancing, income/savings ratios, and percentage error"
+        ],
+        "sampleQuestions": [
+          "A's marks are 9.09% more than B; by what % is B's less than A?"
+        ]
+      },
+      {
+        "topic": "Averages & Problem on Ages",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
@@ -4301,83 +4826,40 @@
         ],
         "questionCount": 10,
         "subtopics": [
-          "Dishonest shopkeeper weight vs mark-up profit percentage",
-          "Equating CP of M items to SP of N items and successive/buy-get-free discounts",
-          "Comparing profit margins across selling prices"
+          "Weighted class averages, member replacement/exclusion averages, and past/future age ratios"
         ],
         "sampleQuestions": [
-          "A shopkeeper sells goods at a 25% mark-up and uses an 800g weight instead of 1000g; find overall profit or loss percentage.",
-          "The cost price of 20 articles equals the selling price of 18 articles; find the gain percentage."
+          "Average marks change after replacement/removal; Father-son age ratio after 8 years."
         ]
       },
       {
-        "topic": "Simple Interest & Compound Interest",
+        "topic": "Number System, Remainders, Trailing Zeroes & Divisibility Rules",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2023
         ],
-        "questionCount": 9,
+        "questionCount": 12,
         "subtopics": [
-          "2-year CI minus SI difference problems",
-          "Doubling/multiplying money over years under SI and CI",
-          "Rate of interest from consecutive-year CI amounts"
+          "HCF/LCM word problems, remainder theorem products, number of factors, and divisibility by 4/5/9"
         ],
         "sampleQuestions": [
-          "Find the difference between compound interest and simple interest on Rs. 5,000 at 8% p.a. for 2 years.",
-          "If a sum becomes 4 times in 7 years at CI, in how many years will it become 16 times itself?"
+          "Find trailing zeroes / number of factors / remainder of product divided by 12 or 15."
         ]
       },
       {
-        "topic": "Averages, Ratios, Percentages & Ages",
+        "topic": "Verbal Ability: Sentence Correction, Conditionals & Critical Reasoning",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2023
         ],
-        "questionCount": 11,
+        "questionCount": 15,
         "subtopics": [
-          "Weighted averages, replacement in groups, and income/expenditure/savings percentage shifts",
-          "Past/present/future age ratio equations",
-          "Two-set Venn diagram percentage problems"
+          "Strengthen/weaken argument passages, subject-verb agreement spotting, parallelism, and if-conditionals"
         ],
         "sampleQuestions": [
-          "A man spends 80% of his income; his income rises by 20% and expenditure by 10%. Find the percentage increase in savings.",
-          "Eight years ago a father's age was three times his son's; today it is 2.5 times. Find their age ratio after 8 years."
-        ]
-      },
-      {
-        "topic": "Number Systems, Divisibility & Remainders",
-        "priority": "Medium",
-        "frequencyLabel": "Asked in 1 of 2 papers",
-        "years": [
-          2023
-        ],
-        "questionCount": 4,
-        "subtopics": [
-          "Smallest N-digit numbers satisfying dual remainder conditions",
-          "Counting numbers divisible by A or B in a range and digit-interchange properties"
-        ],
-        "sampleQuestions": [
-          "How many numbers from 1 to 250 are divisible by either 4 or 5?",
-          "Find the smallest 4-digit number giving remainders 3 and 7 when divided by 5 and 9."
-        ]
-      },
-      {
-        "topic": "Verbal Ability, Critical Reasoning & Grammar",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2023
-        ],
-        "questionCount": 5,
-        "subtopics": [
-          "Subject-verb agreement and sentence improvement MCQs",
-          "Evaluating arguments, boldface roles, and logical fallacies"
-        ],
-        "sampleQuestions": [
-          "Choose the grammatically correct sentence improvement regarding subject-verb agreement and parallelism.",
-          "Identify how a second speaker's evidence reinforces or exposes a fallacy in an argument."
+          "Identify error in subject-verb agreement / Find statement that most weakens the argument."
         ]
       }
     ]
@@ -7067,45 +7549,71 @@
     "summary": "Strong alignment across both years on Indian labour legislation, social security enactments (EPF, ESI, Gratuity, Maternity), Trade Unions Act 1926, collective bargaining, and workers' participation.",
     "topics": [
       {
-        "topic": "Collective Bargaining, Industrial Disputes, Grievance & Workers' Participation",
+        "topic": "Industrial Relations Concepts, Determinants & Labour Law Evolution",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2024,
           2023
         ],
-        "questionCount": 7,
+        "questionCount": 4,
         "subtopics": [
-          "Collective bargaining process and role in industrial dispute resolution",
-          "Preventive and settlement machinery for industrial disputes",
-          "Grievance redressal procedures and Workers' Participation in Management"
+          "Definitions/determinants of IR and Indian constitutional / historical labour law background"
         ],
         "sampleQuestions": [
-          "Discuss the importance of collective bargaining and its process in resolving industrial disputes.",
-          "Analyze the concept of Workers' Participation in Management and its relevance to industrial harmony."
+          "Define Industrial Relations and discuss its determinants and Indian labour law development."
         ]
       },
       {
-        "topic": "Industrial Relations Concepts, Indian Labour Law & Role of ILO",
+        "topic": "International Labour Organization (ILO) Role in Indian Legislation",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2024,
           2023
         ],
-        "questionCount": 6,
+        "questionCount": 2,
         "subtopics": [
-          "Concept, scope, and determinants of Industrial Relations",
-          "Evolution of Indian labour laws and Constitutional provisions",
-          "Functions and significance of the ILO in shaping Indian legislation"
+          "Functions of ILO and influence on Indian industrial standards"
         ],
         "sampleQuestions": [
-          "Define Industrial Relations and discuss its concept and determinants.",
           "Explain the significance and functions of the ILO in shaping Indian labour legislation."
         ]
       },
       {
-        "topic": "Social Security & Employee Welfare Acts (EPF, ESI, Gratuity, Maternity, Workmen's Compensation)",
+        "topic": "Factories Act, 1948 (Safety, Health & Welfare Provisions)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Key statutory provisions on worker health, safety, and working conditions"
+        ],
+        "sampleQuestions": [
+          "Analyze/illustrate the key safety and health provisions of the Factories Act, 1948."
+        ]
+      },
+      {
+        "topic": "Wage & Bonus Legislations (Payment of Wages, Minimum Wages, Bonus Act 1965)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Payment of Bonus Act salient features and Minimum Wages / Payment of Wages cases"
+        ],
+        "sampleQuestions": [
+          "Compare Minimum Wages Act 1948 and Payment of Bonus Act 1965 / Appraise Bonus Act features."
+        ]
+      },
+      {
+        "topic": "EPF & Miscellaneous Provisions Act, 1952 & Social Security (ESI / Gratuity / Maternity)",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
@@ -7114,13 +7622,10 @@
         ],
         "questionCount": 6,
         "subtopics": [
-          "Employee's Provident Fund (1952) and Employees' State Insurance (1948)",
-          "Maternity Benefit Act (1961) and Payment of Gratuity",
-          "Workmen's Compensation Act (1923) objectives and effectiveness"
+          "EPF Act 1952 applicability/features alongside ESI, Gratuity, Maternity Benefit, and Workmen's Compensation"
         ],
         "sampleQuestions": [
-          "Analyze the social security benefits provided under the Employees' State Insurance Act, 1948, and the Employees' Provident Fund Act, 1952.",
-          "Evaluate the role of the Maternity Benefit Act, 1961 in protecting women employees."
+          "Compare applicability and evaluate provisions of EPF Act 1952 alongside ESI, Gratuity, or Compensation Acts."
         ]
       },
       {
@@ -7133,32 +7638,42 @@
         ],
         "questionCount": 6,
         "subtopics": [
-          "Procedure for registration of a Trade Union",
-          "Rights and responsibilities of registered Trade Unions",
-          "Penalties and compliance procedures under the Act"
+          "Registration procedure, statutory rights/immunities, and penalties under the 1926 Act"
         ],
         "sampleQuestions": [
-          "Explain the process of registration of trade unions under the Trade Unions Act, 1926.",
-          "Assess the rights, responsibilities, and penalties outlined for registered trade unions under the Trade Unions Act, 1926."
+          "Explain the registration process, rights/responsibilities, and penalties under Trade Unions Act, 1926."
         ]
       },
       {
-        "topic": "Factories Act, 1948 & Wage/Bonus Legislations (Payment of Wages, Minimum Wages, Bonus)",
+        "topic": "Collective Bargaining Process",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2024,
           2023
         ],
-        "questionCount": 5,
+        "questionCount": 2,
         "subtopics": [
-          "Health, safety, and welfare provisions of the Factories Act, 1948",
-          "Payment of Wages Act, 1936 application to delayed wages",
-          "Minimum Wages Act, 1948 vs. Payment of Bonus Act, 1965"
+          "Steps and role of collective bargaining in dispute resolution"
         ],
         "sampleQuestions": [
-          "Illustrate the main provisions of safety and health under the Factories Act, 1948.",
-          "Compare and contrast the Minimum Wages Act, 1948 and the Payment of Bonus Act, 1965."
+          "Write the process and importance of collective bargaining in resolving industrial disputes."
+        ]
+      },
+      {
+        "topic": "Grievance Redressal Procedure & Workers' Participation in Management (WPM)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Structured grievance handling and objectives/relevance of WPM for industrial harmony"
+        ],
+        "sampleQuestions": [
+          "Explain grievance redressal procedures and analyze objectives of Workers' Participation in Management."
         ]
       }
     ]
@@ -8236,106 +8751,7 @@
     "summary": "Core C programming concepts repeat heavily across all three years, with strong emphasis on loops and operators, functions and recursion, arrays/matrices, storage classes, structures, and file handling.",
     "topics": [
       {
-        "topic": "Functions, Parameter Passing & Recursion",
-        "priority": "High",
-        "frequencyLabel": "Asked in 3 of 3 papers",
-        "years": [
-          2025,
-          2024,
-          2023
-        ],
-        "questionCount": 9,
-        "subtopics": [
-          "Function declaration, prototype, definition, and calling",
-          "Call by value vs call by reference with pointer examples",
-          "Passing arrays to functions and recursive factorial programs"
-        ],
-        "sampleQuestions": [
-          "Explain call by value and call by reference using pointers with a suitable C example.",
-          "Explain the concept of recursion and write a C program to find the factorial of a number using recursion."
-        ]
-      },
-      {
-        "topic": "Control Statements, Loops & Pattern Programs",
-        "priority": "High",
-        "frequencyLabel": "Asked in 3 of 3 papers",
-        "years": [
-          2025,
-          2024,
-          2023
-        ],
-        "questionCount": 9,
-        "subtopics": [
-          "Entry-controlled vs exit-controlled loops (for, while, do-while)",
-          "Conditional branching (if-else, switch, ternary operator) and break/continue",
-          "Series sum, leap year, number reversal, and star/pattern printing programs"
-        ],
-        "sampleQuestions": [
-          "Explain different types of loops in C and differentiate between entry-controlled and exit-controlled loops.",
-          "Write a C program to find the sum of the series 1^2 + 2^2 + 3^2 + ... + n^2 or print a given pattern."
-        ]
-      },
-      {
-        "topic": "C Fundamentals, Operators & Preprocessor Directives",
-        "priority": "High",
-        "frequencyLabel": "Asked in 3 of 3 papers",
-        "years": [
-          2025,
-          2024,
-          2023
-        ],
-        "questionCount": 9,
-        "subtopics": [
-          "Structured programming approach, syntax vs logical errors, and compiler vs interpreter",
-          "Operator precedence, associativity, bitwise operators, and type conversion",
-          "Preprocessor directives (#define, #include, macros, conditional compilation)"
-        ],
-        "sampleQuestions": [
-          "What do you mean by operator precedence and associativity? Also explain the use of bitwise operators.",
-          "Write short notes on preprocessor directives: macros, file inclusion (#include), and conditional compilation."
-        ]
-      },
-      {
-        "topic": "Arrays, Sorting & Matrix Operations",
-        "priority": "High",
-        "frequencyLabel": "Asked in 3 of 3 papers",
-        "years": [
-          2025,
-          2024,
-          2023
-        ],
-        "questionCount": 6,
-        "subtopics": [
-          "1D/2D array declaration, advantages, and limitations",
-          "Matrix addition and multiplication programs",
-          "Sorting algorithms (Bubble Sort and Insertion Sort)"
-        ],
-        "sampleQuestions": [
-          "What is an array in C? Explain its advantages and limitations, and write a program to find the sum of array elements.",
-          "Write a C program to perform addition/multiplication of 3x3 matrices or implement insertion/bubble sort."
-        ]
-      },
-      {
-        "topic": "Structures, Unions, Strings & File Handling",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 3 papers",
-        "years": [
-          2024,
-          2023
-        ],
-        "questionCount": 7,
-        "subtopics": [
-          "Difference between structure and union, and array of structures for student records",
-          "String library functions (strcat, strcmp, strcpy, gets/puts)",
-          "File operations and C program to copy contents of one file to another"
-        ],
-        "sampleQuestions": [
-          "Explain Structure vs Union in C and write a program using an array of structures to store student records.",
-          "List various file operations in C and write a program to copy the contents of one file to another."
-        ]
-      },
-      {
-        "topic": "Storage Classes & Dynamic Memory Allocation",
+        "topic": "C Fundamentals, Operators, Precedence & Type Conversion",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -8345,12 +8761,175 @@
         ],
         "questionCount": 5,
         "subtopics": [
-          "Storage classes in C (auto, static, extern, register): storage, scope, default value, and lifetime",
-          "Dynamic memory allocation (malloc, calloc, realloc, free)"
+          "Operators (bitwise, ternary), precedence/associativity, and implicit vs explicit type conversion"
         ],
         "sampleQuestions": [
-          "Write in detail about storage classes in C mentioning place of storage, default value, scope, and lifetime.",
-          "Discuss the differences between malloc, calloc, realloc, and free with examples."
+          "Explain different types of operators / operator precedence and implicit vs explicit type conversion in C."
+        ]
+      },
+      {
+        "topic": "Preprocessor Directives & Macros (#define, #include)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Role of #define, #include, conditional compilation, and macro programs"
+        ],
+        "sampleQuestions": [
+          "What are preprocessor directives in C? Write a program using macros to find square and cube."
+        ]
+      },
+      {
+        "topic": "Control Flow, Loops, Series & Pattern Programs",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 7,
+        "subtopics": [
+          "for, while, do-while loops, switch statements, break/continue, series sum, reverse number, patterns"
+        ],
+        "sampleQuestions": [
+          "Differentiate entry-controlled vs exit-controlled loops; Write C programs using while/do-while/switch."
+        ]
+      },
+      {
+        "topic": "User-Defined Functions & Parameter Passing (Call by Value vs Reference)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 6,
+        "subtopics": [
+          "Function declaration/prototype/definition and Call by Value vs Call by Address/Reference programs"
+        ],
+        "sampleQuestions": [
+          "Differentiate Call by Value and Call by Reference with a complete C program."
+        ]
+      },
+      {
+        "topic": "Storage Classes in C (auto, extern, static, register)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Scope, lifetime, storage location, default values, and demonstration programs"
+        ],
+        "sampleQuestions": [
+          "Explain the four storage classes in C with scope, lifetime, default value, and a sample program."
+        ]
+      },
+      {
+        "topic": "1D Arrays, Array-to-Function Passing & Sorting (Bubble/Insertion)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Array declaration, sum via function, Bubble Sort, and Insertion Sort programs"
+        ],
+        "sampleQuestions": [
+          "Explain 1D arrays and write a C program for Bubble Sort / Insertion Sort / passing array to function."
+        ]
+      },
+      {
+        "topic": "2D Arrays & Matrix Operations (Addition & Multiplication)",
+        "priority": "Core",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Matrix addition (3x3) and matrix multiplication programs"
+        ],
+        "sampleQuestions": [
+          "Write a C program to perform multiplication of two matrices / addition of 3x3 matrices."
+        ]
+      },
+      {
+        "topic": "Strings & Standard String Library Functions",
+        "priority": "Core",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "strcat(), strcmp(), strcpy(), gets()/puts() usage and examples"
+        ],
+        "sampleQuestions": [
+          "Explain five string manipulation library functions in C with syntax and examples."
+        ]
+      },
+      {
+        "topic": "Structures & Unions (Array of Structures Program)",
+        "priority": "Core",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Structure vs Union and Student records program with averages/marks"
+        ],
+        "sampleQuestions": [
+          "Differentiate structure and union, and write a Student record program using an array of structures."
+        ]
+      },
+      {
+        "topic": "Recursion in C (Factorial Program)",
+        "priority": "Core",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Concept of recursive functions and factorial computation"
+        ],
+        "sampleQuestions": [
+          "Explain recursion by writing a C program to find the factorial of a number."
+        ]
+      },
+      {
+        "topic": "File Handling in C (File Operations & File Copy Program)",
+        "priority": "Core",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Standard file I/O functions and copying contents between files"
+        ],
+        "sampleQuestions": [
+          "List various file handling functions in C and write a program to copy contents of one file to another."
         ]
       }
     ]
@@ -9052,141 +9631,112 @@
     ]
   },
   "bca/sem-3/tbc-301/theory": {
-    "papersAnalyzed": 3,
+    "papersAnalyzed": 1,
     "yearsAnalyzed": [
-      2025,
-      2024,
-      2023
+      2025
     ],
-    "summary": "Note: TBC-301 underwent curriculum changes across years—2025 tested Data Structures (stacks, queues, linked lists, trees, sorting, hashing), 2024 tested Web Technologies (HTML/CSS/JS/PHP), and 2023 tested Data Communication & Computer Networks.",
+    "summary": "Introduction to Data Structures (TBC-301, 2025) covers stacks & postfix/infix conversion, singly & doubly linked lists, dynamic memory allocation, circular/priority/deque queues, binary trees/BSTs, bubble sort, Huffman coding, and hashing.",
     "topics": [
       {
-        "topic": "OSI/TCP-IP Models & Data Link Layer (Networks)",
+        "topic": "Stacks, Applications & Expression Conversion/Evaluation",
         "priority": "High",
-        "frequencyLabel": "Asked in 1 of 3 papers",
-        "years": [
-          2023
-        ],
-        "questionCount": 9,
-        "subtopics": [
-          "ISO-OSI vs Internet Model and Physical/Data Link layer functions",
-          "Error detection/correction (CRC calculation and Checksum)",
-          "Stop-and-Wait flow control and bit-stuffing framing",
-          "Manchester encoding, circuit vs packet switching, cables"
-        ],
-        "sampleQuestions": [
-          "A sender transmits dataword 10011010101 using CRC with polynomial divisor 1011. Calculate the CRC bits and transmitted codeword.",
-          "Explain the Stop-and-Wait protocol for flow control in the Data Link Layer with its operation, advantages, and limitations."
-        ]
-      },
-      {
-        "topic": "Stacks, Queues & Linked Lists (Data Structures)",
-        "priority": "High",
-        "frequencyLabel": "Asked in 1 of 3 papers",
+        "frequencyLabel": "Core topic (1 paper)",
         "years": [
           2025
         ],
-        "questionCount": 8,
+        "questionCount": 4,
         "subtopics": [
-          "Stack/queue applications, Circular Queue, Deque, and Priority Queue",
-          "Infix-to-postfix conversion and postfix evaluation",
-          "Singly and doubly linked list C functions and limitations",
-          "Dynamic memory allocation (malloc, calloc, free, realloc)"
+          "Applications of stack and queue in computer science",
+          "Infix-to-postfix conversion and postfix expression evaluation using stack",
+          "Push operation implementation using linked list"
         ],
         "sampleQuestions": [
-          "Write a C function to count all nodes having even information in a singly linked list pointed to by PTR.",
-          "Evaluate the given postfix expression using a stack and show all steps."
+          "Convert the infix expression (A+B*C)-D/E-F^G into postfix expression using a stack.",
+          "Write a C function to implement the Push operation of a stack using a linked list."
         ]
       },
       {
-        "topic": "Trees, Sorting, Arrays & Hashing (Data Structures)",
+        "topic": "Singly & Doubly Linked Lists (C Functions)",
         "priority": "High",
-        "frequencyLabel": "Asked in 1 of 3 papers",
+        "frequencyLabel": "Core topic (1 paper)",
         "years": [
           2025
-        ],
-        "questionCount": 6,
-        "subtopics": [
-          "Binary tree reconstruction from traversals and BST leaf counting",
-          "Huffman's coding tree construction",
-          "Bubble sort step-by-step trace and 1D array frequency count",
-          "Collision resolution (linear probing, quadratic probing, chaining)"
-        ],
-        "sampleQuestions": [
-          "Draw a binary tree using its in-order and pre-order traversals, and write a C function to count total leaf nodes in a BST.",
-          "Explain Huffman's algorithm and draw Huffman's tree for the given weights."
-        ]
-      },
-      {
-        "topic": "HTML/XHTML, CSS Styling & Box Model (Web Tech)",
-        "priority": "High",
-        "frequencyLabel": "Asked in 1 of 3 papers",
-        "years": [
-          2024
-        ],
-        "questionCount": 6,
-        "subtopics": [
-          "HTML vs XHTML, tables, and web protocols (HTTP, MIME, WWW)",
-          "CSS levels, selectors, pseudo-classes, and pseudo-elements",
-          "CSS Box Model with diagram and code"
-        ],
-        "sampleQuestions": [
-          "Describe the importance of the box model in CSS with a proper diagram and write a program to demonstrate all box model properties.",
-          "Differentiate between pseudo-classes and pseudo-elements in CSS with a program."
-        ]
-      },
-      {
-        "topic": "PHP Programming, Sessions & MySQL (Web Tech)",
-        "priority": "High",
-        "frequencyLabel": "Asked in 1 of 3 papers",
-        "years": [
-          2024
-        ],
-        "questionCount": 6,
-        "subtopics": [
-          "PHP strings, array types, and control programs",
-          "GET vs POST form submission and Cookies vs Sessions",
-          "PHP-MySQL database connection, insert, and retrieval"
-        ],
-        "sampleQuestions": [
-          "Differentiate between GET and POST methods in form submission and between cookies and sessions in PHP.",
-          "Write a PHP script to connect to a MySQL database, insert a record into a table, and retrieve all records."
-        ]
-      },
-      {
-        "topic": "IPv4 Addressing, Network Devices & Application Protocols (Networks)",
-        "priority": "High",
-        "frequencyLabel": "Asked in 1 of 3 papers",
-        "years": [
-          2023
-        ],
-        "questionCount": 6,
-        "subtopics": [
-          "IPv4 frame format and classful IP addressing",
-          "Hub, Switch, Bridge, Gateway, and Router",
-          "TCP vs UDP, DNS hierarchy, and Electronic Mail architecture"
-        ],
-        "sampleQuestions": [
-          "Compare and contrast TCP and UDP. In what scenarios is UDP preferred over TCP?",
-          "Explain the Domain Name System (DNS) hierarchy and the process involved in resolving a domain name."
-        ]
-      },
-      {
-        "topic": "JavaScript DOM, Events & Form Validation (Web Tech)",
-        "priority": "High",
-        "frequencyLabel": "Asked in 1 of 3 papers",
-        "years": [
-          2024
         ],
         "questionCount": 3,
         "subtopics": [
-          "Document Object Model (DOM) tree structure",
-          "Event handling on click events",
-          "Client-side form validation (name, alphanumeric password, phone)"
+          "Counting nodes with even info in a singly linked list",
+          "Deleting first node from a doubly linked list",
+          "Limitations of singly and doubly linked lists"
         ],
         "sampleQuestions": [
-          "Describe the Document Object Model (DOM) in JavaScript and demonstrate how JavaScript accesses and modifies HTML elements.",
-          "Explain client-side validation in JavaScript with an example validating name, alphanumeric password, and phone number."
+          "Write a C function to count all nodes having even information in a singly linked list pointed to by PTR.",
+          "Write a C function to delete the first node of a doubly linked list."
+        ]
+      },
+      {
+        "topic": "Binary Trees, Traversals, BSTs & Huffman Coding",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2025
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Reconstructing a binary tree from inorder and preorder traversals",
+          "Creating a BST and counting total leaf nodes in C",
+          "Drawing a Huffman tree from symbol weights"
+        ],
+        "sampleQuestions": [
+          "Draw a binary tree from inorder (D,B,E,A,F,C,G) and preorder (A,B,D,E,C,F,G) traversals.",
+          "Explain Huffman's algorithm and draw a Huffman tree for the given data items and weights."
+        ]
+      },
+      {
+        "topic": "Queues (Circular, Deque, Priority Queue)",
+        "priority": "Core",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2025
+        ],
+        "questionCount": 1,
+        "subtopics": [
+          "Circular queue, doubly ended queue (deque), and priority queue comparisons"
+        ],
+        "sampleQuestions": [
+          "Explain Circular Queue, Doubly Ended Queue, and Priority Queue."
+        ]
+      },
+      {
+        "topic": "Dynamic Memory Allocation, Arrays & Bubble Sort",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2025
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "malloc(), calloc(), free(), and realloc() with examples",
+          "1D array element frequency counting without a temporary array",
+          "Step-by-step Bubble Sort trace"
+        ],
+        "sampleQuestions": [
+          "Explain malloc(), calloc(), free(), and realloc() with examples.",
+          "Apply Bubble Sort on the given data showing all intermediate steps."
+        ]
+      },
+      {
+        "topic": "Hashing & Collision Resolution",
+        "priority": "Core",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2025
+        ],
+        "questionCount": 1,
+        "subtopics": [
+          "Linear probing, quadratic probing, and synonym chaining"
+        ],
+        "sampleQuestions": [
+          "Explain Linear Probing, Quadratic Probing, and Synonym Chaining."
         ]
       }
     ]
@@ -10515,229 +11065,241 @@
     ]
   },
   "bca/sem-5/tbc-504/theory": {
-    "papersAnalyzed": 2,
+    "papersAnalyzed": 3,
     "yearsAnalyzed": [
       2024,
-      2023
+      2023,
+      2022
     ],
-    "summary": "Both papers follow the standard cryptography syllabus: security goals and classical ciphers, symmetric block ciphers (DES, Blowfish, IDEA), number-theoretic public-key schemes (RSA, ElGamal), and hash/signature algorithms.",
+    "summary": "Cryptography across 2022-2024 consistently tests all core pillars: security taxonomy & classical ciphers, symmetric block ciphers (DES, IDEA, Blowfish, Feistel, RC5), number theory & asymmetric algorithms (RSA, ElGamal, Diffie-Hellman), and hashes/signatures (MD5, SHA-512, MAC, DSA).",
     "topics": [
       {
-        "topic": "Security Goals, Attacks & Classical Ciphers",
+        "topic": "Security Goals, Attacks & Cryptanalysis Fundamentals",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
           2024,
-          2023
-        ],
-        "questionCount": 7,
-        "subtopics": [
-          "Data security goals and features",
-          "Cryptographic/cryptanalysis attacks (including Man-in-the-Middle vs Meet-in-the-Middle)",
-          "Substitution vs transposition ciphers, Hill cipher, and Vigenere cipher"
-        ],
-        "sampleQuestions": [
-          "Discuss various types of cryptographic and cryptanalysis attacks with examples.",
-          "Differentiate between substitution and transposition ciphers, and encrypt/decrypt messages using Hill or Vigenere cipher."
-        ]
-      },
-      {
-        "topic": "DES, Feistel Design & Block Cipher Modes",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2024,
-          2023
-        ],
-        "questionCount": 5,
-        "subtopics": [
-          "DES structure, functioning, and expansion permutation",
-          "Feistel cipher principles and 3-round trace",
-          "Confusion/diffusion, stream ciphers, and block cipher modes of operation"
-        ],
-        "sampleQuestions": [
-          "Explain the structure and functioning of the Data Encryption Standard (DES), including expansion permutation.",
-          "Describe the principles of Feistel design and implement a simple 3-round Feistel cipher with XOR round function."
-        ]
-      },
-      {
-        "topic": "Blowfish, IDEA & Key Distribution",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2024,
-          2023
-        ],
-        "questionCount": 5,
-        "subtopics": [
-          "Blowfish encryption algorithm and block diagram",
-          "IDEA single-round transformation and subkey generation",
-          "Symmetric key distribution using asymmetric cryptography"
-        ],
-        "sampleQuestions": [
-          "Write and explain the Blowfish encryption algorithm with a suitable block diagram.",
-          "Explain a single round transformation of the IDEA algorithm and how subkeys are generated with a proper diagram."
-        ]
-      },
-      {
-        "topic": "Hash Functions, MAC & Digital Signatures",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2024,
-          2023
-        ],
-        "questionCount": 5,
-        "subtopics": [
-          "Cryptographic hash requirements, MD5, and SHA-512 steps",
-          "Message Authentication Code (MAC) generation",
-          "Digital Signature Standard (DSS) and Digital Signature Algorithm (DSA)"
-        ],
-        "sampleQuestions": [
-          "Explain the MD5 message digest algorithm (or SHA-512 steps) and the requirements of cryptographic hash functions.",
-          "Discuss the working of the Digital Signature Algorithm (DSA) and its importance in secure transactions."
-        ]
-      },
-      {
-        "topic": "Asymmetric Cryptography: RSA & ElGamal",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2024,
-          2023
-        ],
-        "questionCount": 4,
-        "subtopics": [
-          "RSA encryption/decryption numerical calculations",
-          "ElGamal cryptosystem components, encryption numerical, and security"
-        ],
-        "sampleQuestions": [
-          "Describe the RSA algorithm and calculate the decryption key d and ciphertext/plaintext values for given parameters.",
-          "Calculate C1 and C2 using the ElGamal encryption algorithm for given parameters and explain its components."
-        ]
-      },
-      {
-        "topic": "Number Theory (CRT, Euler's & Fermat's Theorems)",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2024,
-          2023
+          2023,
+          2022
         ],
         "questionCount": 3,
         "subtopics": [
-          "Symmetric vs asymmetric cryptosystems",
-          "Euler's theorem and totient function verification",
-          "Fermat's theorem and Chinese Remainder Theorem (CRT)"
+          "CIA triad, active vs passive security attacks, and substitution vs transposition"
         ],
         "sampleQuestions": [
-          "Explain Euler's theorem with the Euler totient function and verify it for given parameters.",
-          "State the Chinese Remainder Theorem and solve for X from the given system of congruences."
+          "Differentiate active and passive security attacks and explain confidentiality, integrity, and availability."
+        ]
+      },
+      {
+        "topic": "Classical Ciphers Numericals (Playfair, Caesar, Hill, Vigenere, Vernam)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2024,
+          2023,
+          2022
+        ],
+        "questionCount": 6,
+        "subtopics": [
+          "Playfair encryption grids, Hill cipher matrix, Vigenere, and Caesar cipher numericals"
+        ],
+        "sampleQuestions": [
+          "Encrypt the plaintext using Playfair cipher / Hill cipher / Vigenere cipher with the given key."
+        ]
+      },
+      {
+        "topic": "DES, Feistel Cipher Structure & Block Cipher Modes",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2024,
+          2023,
+          2022
+        ],
+        "questionCount": 5,
+        "subtopics": [
+          "Feistel cipher design parameters, DES working/S-boxes, and ECB/CBC/CFB/OFB modes"
+        ],
+        "sampleQuestions": [
+          "Explain the Feistel cipher structure, DES single round / block modes (ECB, CBC, CFB, OFB)."
+        ]
+      },
+      {
+        "topic": "Symmetric Block Ciphers (IDEA, Blowfish, RC5) & Key Distribution",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2024,
+          2023,
+          2022
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "IDEA, Blowfish, RC5 subkeys/rounds, and symmetric key distribution protocols"
+        ],
+        "sampleQuestions": [
+          "Explain IDEA / Blowfish / RC5 encryption and symmetric key distribution schemes."
+        ]
+      },
+      {
+        "topic": "Cryptographic Hash Functions (MD5, SHA-512) & MAC",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2024,
+          2023,
+          2022
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Requirements of hash functions, MD5 / SHA-512 compression steps, and HMAC"
+        ],
+        "sampleQuestions": [
+          "Explain MD5 Message Digest / SHA-512 working and requirements of cryptographic hash functions."
+        ]
+      },
+      {
+        "topic": "Digital Signatures & DSS/DSA",
+        "priority": "Core",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2023,
+          2022
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Direct/arbitrated digital signatures and Digital Signature Algorithm (DSA)"
+        ],
+        "sampleQuestions": [
+          "Explain Digital Signatures and the working of the Digital Signature Algorithm (DSA)."
+        ]
+      },
+      {
+        "topic": "RSA Algorithm (Encryption & Decryption Numericals)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2024,
+          2023,
+          2022
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Choosing primes p, q, totient phi(n), public/private keys (e, d), and modular exponentiation"
+        ],
+        "sampleQuestions": [
+          "Using RSA with given primes P and Q, public key e, and message M, compute ciphertext and decrypt."
+        ]
+      },
+      {
+        "topic": "Diffie-Hellman Key Exchange & ElGamal Cryptosystem",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2024,
+          2023,
+          2022
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Diffie-Hellman YA/YB/shared secret calculations and ElGamal encryption"
+        ],
+        "sampleQuestions": [
+          "Compute shared secret key using Diffie-Hellman key exchange for given q, alpha, XA, and XB."
+        ]
+      },
+      {
+        "topic": "Number Theory: Fermat's, Euler's & Chinese Remainder Theorem",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2024,
+          2023,
+          2022
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Modular arithmetic proofs and solving simultaneous congruences via CRT"
+        ],
+        "sampleQuestions": [
+          "State and illustrate Fermat's Little Theorem / Euler's Theorem and solve congruences via CRT."
         ]
       }
     ]
   },
   "bca/sem-5/tbc-505/theory": {
-    "papersAnalyzed": 3,
+    "papersAnalyzed": 1,
     "yearsAnalyzed": [
-      2025,
-      2024,
-      2023
+      2025
     ],
-    "summary": "TBC-505 tested Soft Computing (neural networks, fuzzy logic/FIS, genetic algorithms) in 2023 and 2024, and transitioned to Object-Oriented Analysis and Design (UML class/state/use-case modeling, refactoring, testing) in 2025.",
+    "summary": "Object-Oriented Analysis and Design (TBC-505, Nov 2025) covers OOP principles, Class/State/Interaction models, Class vs Object diagrams, Link vs Association, Use Case diagrams (Vending Machine), Domain State modeling, Phone Line state diagram, ATM class diagram, design-to-code mapping, refactoring, and testing.",
     "topics": [
       {
-        "topic": "Fuzzy Sets, Membership Functions, Relations & FIS (Soft Computing)",
+        "topic": "OOP Principles, Class Model, State Model & Interaction Model",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 3 papers",
-        "years": [
-          2024,
-          2023
-        ],
-        "questionCount": 12,
-        "subtopics": [
-          "Classical vs fuzzy sets, properties, and fuzzy set operations numericals",
-          "Membership function types, features, and linguistic variables",
-          "Fuzzy relations and Fuzzy Inference System (FIS) architecture"
-        ],
-        "sampleQuestions": [
-          "Explain the architecture and working principle of a Fuzzy Inference System (FIS) using a block diagram.",
-          "Define membership functions and perform union, intersection, complement, algebraic sum/product, and bounded sum/difference on given fuzzy sets."
-        ]
-      },
-      {
-        "topic": "Artificial Neural Networks, BPN, SOM & Associative Memory",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 3 papers",
-        "years": [
-          2024,
-          2023
-        ],
-        "questionCount": 10,
-        "subtopics": [
-          "Back Propagation Network (BPN) forward/backward pass and MLP numerical",
-          "Kohonen Self-Organizing Map (SOM) clustering weight update numerical",
-          "McCulloch-Pitts / Hebb / Perceptron / Delta rules, Hopfield & BAM"
-        ],
-        "sampleQuestions": [
-          "Explain the architecture and forward/backward passes of a Back Propagation Network (BPN) with mathematical expressions.",
-          "Construct a Kohonen Self-Organizing Map (SOM) to cluster the given input vectors and compute updated weights."
-        ]
-      },
-      {
-        "topic": "Genetic Algorithms & Soft Computing Basics",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 3 papers",
-        "years": [
-          2024,
-          2023
-        ],
-        "questionCount": 8,
-        "subtopics": [
-          "Soft computing vs hard computing and applications",
-          "Traditional algorithms vs Genetic Algorithms and GA flowchart",
-          "Selection, crossover, mutation operators, and binary encoding fitness numerical"
-        ],
-        "sampleQuestions": [
-          "Compare traditional algorithms and Genetic Algorithms, and explain the operations of a simple GA with a neat flowchart.",
-          "Explain selection, crossover, and mutation in Genetic Algorithms and discuss their applications."
-        ]
-      },
-      {
-        "topic": "State Modeling, Use Cases, Refactoring & Testing (OOAD - 2025)",
-        "priority": "High",
-        "frequencyLabel": "Asked in 1 of 3 papers",
+        "frequencyLabel": "Core topic (1 paper)",
         "years": [
           2025
         ],
-        "questionCount": 8,
+        "questionCount": 3,
         "subtopics": [
-          "Events, states, domain state modeling, and phone line state diagram",
-          "Use case diagram/explanation for a Vending Machine",
-          "SDLC stages, mapping design to code, and refactoring techniques",
-          "Unit testing, Integration testing, and System testing"
+          "OOP principles and properties",
+          "Class model, State model, and Interaction model",
+          "Benefits and challenges of OOAD"
         ],
         "sampleQuestions": [
-          "What is a use case? Explain a use case for a Vending Machine, and draw a state diagram for a Phone line.",
-          "Analyze the importance of refactoring software code and explain any four refactoring techniques."
+          "Describe the principles of Object-Oriented Programming and explain Class, State, and Interaction models."
         ]
       },
       {
-        "topic": "OO Modeling, Class/Object Diagrams & Associations (OOAD - 2025)",
+        "topic": "Class Diagrams, Object Diagrams & Associations",
         "priority": "High",
-        "frequencyLabel": "Asked in 1 of 3 papers",
+        "frequencyLabel": "Core topic (1 paper)",
         "years": [
           2025
         ],
-        "questionCount": 7,
+        "questionCount": 3,
         "subtopics": [
-          "OOP principles/properties and Class, State, and Interaction models",
-          "Class diagram vs Object diagram and ATM system class diagram",
-          "Link vs Association, types of associations, and OOAD benefits/challenges"
+          "Class diagram vs Object diagram",
+          "Link vs Association and types of association",
+          "Drawing a class diagram for an ATM system"
         ],
         "sampleQuestions": [
-          "Differentiate between link and association, explain types of associations with diagrams, and draw a class diagram for an ATM system.",
-          "Explain Class model, State model, and Interaction model, and compare Class diagram with Object diagram."
+          "Differentiate between link and association with diagrams and draw a class diagram for an ATM system."
+        ]
+      },
+      {
+        "topic": "Use Case Modeling, State Diagrams & Domain State Model",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2025
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Use case diagram for a Vending Machine",
+          "Events, States, and Domain State modeling steps",
+          "State diagram of a Phone Line"
+        ],
+        "sampleQuestions": [
+          "Draw the state diagram of a Phone line and explain a use case for a Vending machine."
+        ]
+      },
+      {
+        "topic": "Design-to-Code Mapping, Refactoring & Software Testing",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2025
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Mapping an OO design into code",
+          "Four code refactoring techniques",
+          "Unit, Integration, and System testing; SDLC stages"
+        ],
+        "sampleQuestions": [
+          "Explain the process of Mapping a Design into Code and any four refactoring techniques."
         ]
       }
     ]
@@ -11727,7 +12289,7 @@
     "summary": "Fundamentals of Computer follows a uniform five-unit structure across all three years, with equal weightage given to computer architecture, system software/OS, information systems & databases, networking/internet, and MS Office applications.",
     "topics": [
       {
-        "topic": "Computer Architecture, Characteristics, and Classification",
+        "topic": "Block Diagram of a Computer, Characteristics & Basic Operations",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -11735,20 +12297,16 @@
           2024,
           2023
         ],
-        "questionCount": 9,
+        "questionCount": 5,
         "subtopics": [
-          "Block diagram and basic operations of a computer",
-          "Characteristics and limitations of computer systems",
-          "Classification/types of computers with examples",
-          "Concept of data representation"
+          "ALU, CU, Input/Output, Memory block diagram and speed/accuracy characteristics"
         ],
         "sampleQuestions": [
-          "Explain the block structure of a computer with a neat diagram.",
-          "Describe the main characteristics, limitations, and classification of computer systems with suitable examples."
+          "Explain the block structure of a computer with a neat diagram and describe basic operations/characteristics."
         ]
       },
       {
-        "topic": "Hardware, Software, Operating Systems, and Translators",
+        "topic": "Classification / Types of Computers",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -11756,19 +12314,16 @@
           2024,
           2023
         ],
-        "questionCount": 9,
+        "questionCount": 3,
         "subtopics": [
-          "Hardware, software, firmware, and liveware",
-          "Functions, types, and importance of an Operating System",
-          "Compilers, interpreters, and assemblers"
+          "Micro, mini, mainframe, supercomputers, analog/digital/hybrid"
         ],
         "sampleQuestions": [
-          "Describe the differences between hardware, software, firmware, and liveware.",
-          "What is an operating system? Discuss its types and main functions in managing hardware resources."
+          "Explain the classification/different types of computers with suitable examples."
         ]
       },
       {
-        "topic": "Information Systems and Database Evolution",
+        "topic": "Hardware, Software, Firmware & Liveware",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -11776,19 +12331,16 @@
           2024,
           2023
         ],
-        "questionCount": 9,
+        "questionCount": 5,
         "subtopics": [
-          "Meaning, components, and need for an Information System",
-          "Traditional file systems vs. modern database systems",
-          "Evolution of database technology and data relevance"
+          "Distinguishing hardware, software, firmware, and liveware; compilers/interpreters/assemblers"
         ],
         "sampleQuestions": [
-          "Differentiate between traditional file systems and modern database systems with examples.",
-          "Explain the meaning, components, and need for an efficient Information System."
+          "Differentiate between hardware, software, firmware, and liveware (plus compilers/interpreters)."
         ]
       },
       {
-        "topic": "Computer Networking, Internet, and Communication Devices",
+        "topic": "Operating System Role, Types & Functions",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -11796,19 +12348,67 @@
           2024,
           2023
         ],
-        "questionCount": 9,
+        "questionCount": 3,
         "subtopics": [
-          "Importance of networking in modern business",
-          "LAN, MAN, and WAN comparison with examples",
-          "Modems, routers, internet components, and uses"
+          "Resource management functions and OS classification"
         ],
         "sampleQuestions": [
-          "Differentiate between LAN, MAN, and WAN with suitable examples.",
-          "Describe the role of communication devices such as modems and routers in networking and internet connectivity."
+          "What is an operating system? Discuss its role, types, and functions in managing hardware resources."
         ]
       },
       {
-        "topic": "MS Office Suite (Word, Excel, PowerPoint)",
+        "topic": "Information Systems (Meaning, Need, Components & Data Relevance)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 7,
+        "subtopics": [
+          "Why efficient IS is needed, IS components, and file system vs modern database evolution"
+        ],
+        "sampleQuestions": [
+          "Explain the meaning, need, and components of an Information System and compare file systems vs DBMS."
+        ]
+      },
+      {
+        "topic": "Computer Networking Importance & LAN/MAN/WAN",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Business importance of networking and LAN vs MAN vs WAN differences"
+        ],
+        "sampleQuestions": [
+          "Explain importance of networking and differentiate between LAN, MAN, and WAN with examples."
+        ]
+      },
+      {
+        "topic": "Modems, Routers & Internet Communication Components",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Modem types/advantages/disadvantages, routers, and components to connect to the Internet"
+        ],
+        "sampleQuestions": [
+          "Describe the role and types of modems and routers in internet communication."
+        ]
+      },
+      {
+        "topic": "MS Office Productivity Suite (MS Word, MS Excel, MS PowerPoint)",
         "priority": "High",
         "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
@@ -11818,13 +12418,10 @@
         ],
         "questionCount": 9,
         "subtopics": [
-          "MS Word document creation, formatting, headers/footers, and mail merge",
-          "MS Excel functions, formatting, sorting, filtering, and AutoFill",
-          "MS PowerPoint slides, animations, and multimedia presentations"
+          "MS Word formatting/mail merge, MS Excel functions/sorting/filtering, PowerPoint animations/multimedia"
         ],
         "sampleQuestions": [
-          "Explain the steps involved in creating and formatting a document in MS Word, including inserting headers, footers, and mail merge.",
-          "Describe the basic functions, sorting, filtering, and formatting tools available in MS Excel."
+          "Explain features and formatting workflows in MS Word, MS Excel (formulas/sorting), and MS PowerPoint."
         ]
       }
     ]
@@ -12869,83 +13466,23 @@
     "summary": "Industry Analysis consistently tests macro-to-micro analytical skills across both years: industry classification and market sizing, company fundamental tracking and credit ratings, Indian sector trends (auto/pharma) and fiscal policy, and CSR/ESG integration.",
     "topics": [
       {
-        "topic": "Company Analysis, Credit Ratings, and Analyst Reports",
+        "topic": "Industry Analysis Fundamentals, Market Sizing & Trend Analysis",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2024,
           2023
         ],
-        "questionCount": 11,
+        "questionCount": 3,
         "subtopics": [
-          "Role of company analysis, information sources, and competitive advantage/pricing power",
-          "Significance of credit ratings and dividend yield",
-          "Steps for tracking an individual company short- and long-term",
-          "Analyst report preparation procedure"
+          "Defining industry analysis, market sizing, secular trends, KPIs, and analyst information sources"
         ],
         "sampleQuestions": [
-          "Write down the steps involved in tracking an individual company in the short and long term and explain each in detail.",
-          "What is meant by an analyst report? Explain the procedural steps in preparing an analytical report and the importance of credit ratings."
+          "Explain market sizing and trend analysis with examples."
         ]
       },
       {
-        "topic": "Indian Sectoral Developments and Fiscal Policy Impact",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2024,
-          2023
-        ],
-        "questionCount": 7,
-        "subtopics": [
-          "Recent developments in the Indian economy and industry",
-          "Sector-specific analysis (Automobile and Pharmaceutical industries)",
-          "Impact of recent fiscal policy provisions on Indian industry"
-        ],
-        "sampleQuestions": [
-          "Discuss the recent developments in the Indian automobile or pharmaceutical industry with facts and figures.",
-          "Discuss the latest provisions of fiscal policy and explain their effect on Indian industry."
-        ]
-      },
-      {
-        "topic": "Industry Fundamentals, Market Sizing, and Cyclicality",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2024,
-          2023
-        ],
-        "questionCount": 6,
-        "subtopics": [
-          "Industry analysis sources, market sizing, trend analysis, and secular trends",
-          "Industry drivers and Key Performance Indicators (KPIs)",
-          "Classification of industries based on cyclical nature"
-        ],
-        "sampleQuestions": [
-          "Explain market sizing, trend analysis, and secular trends with the help of examples.",
-          "Classify the categories of industries on the basis of their cyclical nature."
-        ]
-      },
-      {
-        "topic": "Macro Issues and Government Industrial Initiatives",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2024,
-          2023
-        ],
-        "questionCount": 4,
-        "subtopics": [
-          "Global and national issues affecting Indian industries",
-          "Key government initiatives to promote Indian industry"
-        ],
-        "sampleQuestions": [
-          "Comment on the recent global and national issues affecting Indian industries.",
-          "Outline the key initiatives taken by the government to promote Indian industry."
-        ]
-      },
-      {
-        "topic": "CSR, Sustainability, and ESG Framework",
+        "topic": "Cyclical Nature of Industries",
         "priority": "High",
         "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
@@ -12954,11 +13491,90 @@
         ],
         "questionCount": 2,
         "subtopics": [
-          "Importance of Corporate Social Responsibility (CSR)",
-          "Integrating sustainability and ESG factors into core strategy"
+          "Categorizing industries by cyclical vs defensive demand"
         ],
         "sampleQuestions": [
-          "What is CSR? Discuss the importance of integrating sustainability and ESG factors into a company's core strategy."
+          "Classify the categories of industry on the basis of cyclical nature."
+        ]
+      },
+      {
+        "topic": "Company Analysis, Credit Ratings & Competitive / Pricing Power",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 6,
+        "subtopics": [
+          "Significance of credit ratings, fundamental research, competitive advantage/pricing power, and tracking steps"
+        ],
+        "sampleQuestions": [
+          "Discuss the significance of credit ratings and list steps involved in tracking an individual company."
+        ]
+      },
+      {
+        "topic": "Analyst Report & Analytical Reporting Steps",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Meaning of an analyst report and step-by-step reporting procedure"
+        ],
+        "sampleQuestions": [
+          "What is meant by an analyst report? Explain the analytical report procedure steps."
+        ]
+      },
+      {
+        "topic": "Indian Industrial Developments & Fiscal Policy Impact",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 6,
+        "subtopics": [
+          "Recent developments in Indian economy, automobile/pharma sectors, and latest fiscal policy impact"
+        ],
+        "sampleQuestions": [
+          "Illustrate recent developments in Indian industry/automobile/pharma sectors and fiscal policy impact."
+        ]
+      },
+      {
+        "topic": "Macro Global/National Issues & Government Industrial Initiatives",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Global/national challenges affecting Indian industry and key government promotion schemes"
+        ],
+        "sampleQuestions": [
+          "Discuss recent global and national issues affecting Indian industries and key government initiatives."
+        ]
+      },
+      {
+        "topic": "Corporate Social Responsibility (CSR) & ESG Sustainability",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "CSR significance and integrating ESG sustainability factors into strategy"
+        ],
+        "sampleQuestions": [
+          "What is CSR? Discuss its importance and integrating sustainability and ESG into strategy."
         ]
       }
     ]
@@ -15448,101 +16064,6 @@
       }
     ]
   },
-  "btech/sem-6/tcs-604/theory": {
-    "papersAnalyzed": 1,
-    "yearsAnalyzed": [
-      2023
-    ],
-    "summary": "Computer Network-I (Sem 6) covers TCP/IP layers and delay calculations, HTTP/cookies/DNS/mail protocols, TCP header & 3-way handshake, reliable data transfer (ARQ/checksum), IP datagrams, subnetting numericals, and DHCP/NAT/ICMP/IPsec.",
-    "topics": [
-      {
-        "topic": "IP Addressing, Subnetting & IP Datagram Header",
-        "priority": "High",
-        "frequencyLabel": "Core topic (1 paper)",
-        "years": [
-          2023
-        ],
-        "questionCount": 4,
-        "subtopics": [
-          "IPv4 datagram header format with field functionalities",
-          "CIDR subnetting, finding router/host interface IPs and subnetwork addresses",
-          "DHCP, NAT, ICMP, and IPsec in IPv4"
-        ],
-        "sampleQuestions": [
-          "Divide the network 200.1.2.0 into 4 subnets and find the subnetwork address for host 200.10.5.68/28.",
-          "Explain the IP datagram header format with a suitable diagram, plus DHCP, NAT, ICMP, and IP Security."
-        ]
-      },
-      {
-        "topic": "TCP Segment Header, Connection Setup & Transport Services",
-        "priority": "High",
-        "frequencyLabel": "Core topic (1 paper)",
-        "years": [
-          2023
-        ],
-        "questionCount": 3,
-        "subtopics": [
-          "Connection-oriented vs connectionless transport services",
-          "TCP header fields diagram and 3-way handshake connection establishment"
-        ],
-        "sampleQuestions": [
-          "Explain the working functionality of the TCP header segment with a suitable diagram.",
-          "Explain the connection establishment concept of TCP with a suitable diagram."
-        ]
-      },
-      {
-        "topic": "Reliable Data Transfer (ARQ) & Checksum Calculation",
-        "priority": "High",
-        "frequencyLabel": "Core topic (1 paper)",
-        "years": [
-          2023
-        ],
-        "questionCount": 2,
-        "subtopics": [
-          "Stop-and-Wait, Go-Back-N, and Selective Repeat protocols",
-          "8-bit binary checksum computation at sender and receiver for error detection"
-        ],
-        "sampleQuestions": [
-          "Compute the 8-bit checksum at sender and receiver side for four 8-bit frames to check whether the data is error-free.",
-          "Explain the working of Stop-and-Wait, Go-Back-N, and Selective Repeat protocols."
-        ]
-      },
-      {
-        "topic": "Application Layer: HTTP, Cookies, Proxy, DNS & Mail Protocols",
-        "priority": "High",
-        "frequencyLabel": "Core topic (1 paper)",
-        "years": [
-          2023
-        ],
-        "questionCount": 3,
-        "subtopics": [
-          "HTTP cookies, web proxy caching, and conditional GET",
-          "DNS hierarchy/resolution and mail access protocols (POP3, IMAP)"
-        ],
-        "sampleQuestions": [
-          "Explain the working of cookies, proxy server, and conditional GET with an example and diagram.",
-          "Explain the working functionality of DNS and compare mail access protocols."
-        ]
-      },
-      {
-        "topic": "Network Architecture, Switching & Delay Numericals",
-        "priority": "High",
-        "frequencyLabel": "Core topic (1 paper)",
-        "years": [
-          2023
-        ],
-        "questionCount": 3,
-        "subtopics": [
-          "TCP/IP protocol stack layers and circuit vs packet switching",
-          "Propagation delay vs transmission delay numericals"
-        ],
-        "sampleQuestions": [
-          "Explain the TCP/IP protocol stack with a diagram and compare circuit switching vs packet switching.",
-          "Express propagation delay and transmission time for a link and find distance m where d_prop equals d_trans."
-        ]
-      }
-    ]
-  },
   "btech/sem-7/tcs-771/theory": {
     "papersAnalyzed": 1,
     "yearsAnalyzed": [
@@ -15636,6 +16157,1110 @@
         "sampleQuestions": [
           "What is text classification? Provide examples of NLP applications and deep learning models used in NLP.",
           "Explain how higher-level abstractions help in understanding the meaning of texts."
+        ]
+      }
+    ]
+  },
+  "bca/sem-3/tbc-301-web-dev/theory": {
+    "papersAnalyzed": 1,
+    "yearsAnalyzed": [
+      2024
+    ],
+    "summary": "Web Application Development (TBC-301, 2024) covers the full web stack across five units: HTML/XHTML & HTTP, CSS selectors & box model, JavaScript DOM & form validation, PHP fundamentals, and PHP-MySQL with cookies/sessions.",
+    "topics": [
+      {
+        "topic": "HTML, XHTML, HTTP & Web Fundamentals",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2024
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "HTML vs XHTML and lists",
+          "MIME, WWW, Internet, and HTTP",
+          "HTML tables and table attributes"
+        ],
+        "sampleQuestions": [
+          "Define list in XHTML and differentiate between XHTML and HTML with an example.",
+          "Describe the importance of tables in HTML and create a table demonstrating all table attributes."
+        ]
+      },
+      {
+        "topic": "CSS Levels, Selectors, Pseudo-Classes & Box Model",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2024
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Inline, internal, and external CSS and selector types",
+          "Pseudo-classes vs pseudo-elements on <a> and <div>",
+          "CSS Box Model diagram and properties"
+        ],
+        "sampleQuestions": [
+          "Differentiate between pseudo-classes and pseudo-elements in CSS with a program on <a> and <div> elements.",
+          "Describe the importance of the CSS box model with a proper diagram and code."
+        ]
+      },
+      {
+        "topic": "JavaScript DOM, Event Handling & Form Validation",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2024
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "DOM tree structure and accessing/modifying HTML elements",
+          "Click event handling in JavaScript",
+          "Client-side form validation (name, alphanumeric password, valid phone)"
+        ],
+        "sampleQuestions": [
+          "Describe the Document Object Model (DOM) in JavaScript with a tree diagram and example.",
+          "Explain client-side validation in JavaScript with code validating name, alphanumeric password, and phone number."
+        ]
+      },
+      {
+        "topic": "PHP Strings, Arrays & Control Flow",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2024
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "PHP string methods with examples",
+          "Types of arrays in PHP (indexed, associative, multidimensional)",
+          "Basic PHP logic programs"
+        ],
+        "sampleQuestions": [
+          "Describe the use of arrays in PHP and explain the types of arrays with examples.",
+          "Define string in PHP and write a program demonstrating string methods."
+        ]
+      },
+      {
+        "topic": "PHP Forms (GET/POST), Cookies, Sessions & MySQL",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2024
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "GET vs POST in form submission",
+          "Cookies vs Sessions in PHP",
+          "Connecting PHP to MySQL to insert and retrieve records"
+        ],
+        "sampleQuestions": [
+          "Differentiate between cookies and session with an example in PHP.",
+          "Write a PHP script to connect to a MySQL database, insert a record, and retrieve all records."
+        ]
+      }
+    ]
+  },
+  "bca/sem-3/tbc-301-dcn/theory": {
+    "papersAnalyzed": 1,
+    "yearsAnalyzed": [
+      2023
+    ],
+    "summary": "Data Communication and Computer Networks (TBC-301, 2023) tests OSI vs Internet models, encoding & switching, error detection (CRC, checksum), Data Link flow control (Stop-and-Wait, bit-stuffing), IPv4 & devices, TCP vs UDP, DNS, and Email.",
+    "topics": [
+      {
+        "topic": "OSI Model, Internet Model & Data Communication Modes",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Data communication modes and network types",
+          "ISO-OSI vs TCP/IP Internet Model comparison",
+          "Physical Layer functions, Manchester/Differential Manchester encoding, switching, and transmission media"
+        ],
+        "sampleQuestions": [
+          "Explain the architecture of the Internet Model and give a detailed comparison with the ISO-OSI model.",
+          "Differentiate between Manchester and Differential Manchester encoding, and circuit vs packet switching."
+        ]
+      },
+      {
+        "topic": "Error Detection (CRC & Checksum) & Data Link Layer",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 5,
+        "subtopics": [
+          "CRC codeword calculation using polynomial divisor",
+          "Checksum computation at sender and receiver",
+          "Stop-and-Wait flow control and bit-stuffing framing"
+        ],
+        "sampleQuestions": [
+          "Calculate CRC bits and transmitted codeword for dataword 10011010101 using divisor 1011.",
+          "Explain the Stop-and-Wait protocol in the Data Link Layer and bit-stuffing framing with an example."
+        ]
+      },
+      {
+        "topic": "IPv4 Frame Format, Classful Addressing & Networking Devices",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "IPv4 header fields and classful IP addressing",
+          "Hub, Switch, Bridge, Gateway, and Router"
+        ],
+        "sampleQuestions": [
+          "Describe the structure of an IPv4 frame format and explain classful IP addressing.",
+          "Explain Hub, Switch, Bridge, Gateway, and Router."
+        ]
+      },
+      {
+        "topic": "Transport & Application Layers (TCP/UDP, DNS, Email)",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "TCP vs UDP comparison and when UDP is preferred",
+          "DNS hierarchy and domain name resolution",
+          "Electronic mail architecture and protocols"
+        ],
+        "sampleQuestions": [
+          "Compare and contrast TCP and UDP, and explain scenarios where UDP is preferred over TCP.",
+          "Explain the Domain Name System (DNS) hierarchy and how a domain name is resolved."
+        ]
+      }
+    ]
+  },
+  "bca/sem-2/tbc-201/theory": {
+    "papersAnalyzed": 3,
+    "yearsAnalyzed": [
+      2024,
+      2023,
+      2022
+    ],
+    "summary": "Data Structures & File Organization (TBC-201) consistently tests arrays & address calculation, recursion, stack/infix-to-postfix & linked stack, queues (circular/priority/deque), singly/doubly/circular linked lists, sorting & searching, binary trees/BSTs, and file organization.",
+    "topics": [
+      {
+        "topic": "Stacks, Polish Notation & Infix-to-Postfix Conversion",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2024,
+          2023,
+          2022
+        ],
+        "questionCount": 6,
+        "subtopics": [
+          "Linked representation of stack (PUSH/POP in C)",
+          "Infix-to-postfix conversion algorithm and trace",
+          "Evaluating postfix expressions using tabular stack method"
+        ],
+        "sampleQuestions": [
+          "Write a C program to illustrate PUSH and POP operations over a stack using linked list representation.",
+          "Write an algorithm to convert an infix expression to postfix and evaluate a postfix expression using a stack."
+        ]
+      },
+      {
+        "topic": "Singly, Doubly & Circular Linked Lists",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2024,
+          2023,
+          2022
+        ],
+        "questionCount": 8,
+        "subtopics": [
+          "Advantages of linked lists over arrays and circular vs singly linked lists",
+          "Singly linked list search, prime-node counting, insertion at end, and polynomial addition",
+          "Doubly linked list deletion and applications"
+        ],
+        "sampleQuestions": [
+          "Write a C function/pseudo code to delete a node from a doubly linked list and explain its applications.",
+          "Write a C function to search an element in a linked list or add two polynomials using singly linked lists."
+        ]
+      },
+      {
+        "topic": "Sorting & Searching Algorithms",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2024,
+          2023,
+          2022
+        ],
+        "questionCount": 7,
+        "subtopics": [
+          "Bubble Sort and Insertion Sort algorithms and step-by-step traces",
+          "Quick Sort algorithm and trace",
+          "Linear Search vs Binary Search algorithm and trace"
+        ],
+        "sampleQuestions": [
+          "Simulate Bubble Sort / Insertion Sort / Quick Sort step by step on a given list of numbers.",
+          "How is Binary Search different from Linear Search? Trace Binary Search to find a target item in a sorted array."
+        ]
+      },
+      {
+        "topic": "Binary Trees, Traversals & Binary Search Trees",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2024,
+          2023,
+          2022
+        ],
+        "questionCount": 7,
+        "subtopics": [
+          "Inorder, Preorder, and Postorder traversal (recursive & non-recursive)",
+          "Reconstructing a binary tree from inorder and postorder traversals and expression trees",
+          "Constructing a BST and deleting a node"
+        ],
+        "sampleQuestions": [
+          "Given inorder and postorder traversals, construct the binary tree.",
+          "Construct a Binary Search Tree for the given keys and show deletion of a specified node."
+        ]
+      },
+      {
+        "topic": "Arrays, 2D Row/Column-Major Address & Sparse Matrix",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2024,
+          2023,
+          2022
+        ],
+        "questionCount": 6,
+        "subtopics": [
+          "Primitive vs non-primitive data structures and linear data structures",
+          "1D array deletion and 2D array row-major / column-major address calculation",
+          "Sparse matrix and dynamic memory allocation"
+        ],
+        "sampleQuestions": [
+          "Given a 2D array with base address 100 and element size 1 byte, find the address of an element using row-major and column-major order.",
+          "Define data structure and explain primitive vs non-primitive data structures."
+        ]
+      },
+      {
+        "topic": "Queues (Circular Queue, Priority Queue & Deque)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2024,
+          2023,
+          2022
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Circular queue insertion using array and circular linked list implementation",
+          "Applications of queues, priority queues, and double-ended queues (deque)"
+        ],
+        "sampleQuestions": [
+          "Write a C program to insert an element in a circular queue represented using an array (or circular linked list).",
+          "Write short notes on Priority Queue, Double Ended Queue, and applications of queues."
+        ]
+      },
+      {
+        "topic": "Algorithms, Recursion & Tower of Hanoi",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Characteristics of an algorithm and recursion vs iteration",
+          "Recursive algorithm for Tower of Hanoi with 3 disks"
+        ],
+        "sampleQuestions": [
+          "Define an algorithm and its characteristics. What is recursion, and how does it differ from iteration?",
+          "Illustrate the recursive algorithm to solve the Tower of Hanoi problem with 3 disks."
+        ]
+      },
+      {
+        "topic": "Hashing, Garbage Collection & File Organization",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2024,
+          2023,
+          2022
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Hash functions and collision resolution techniques",
+          "Different file organization concepts and garbage collection/compaction"
+        ],
+        "sampleQuestions": [
+          "Explain different types of file organization concepts with proper examples.",
+          "Write short notes on hash functions, collision resolution techniques, and garbage collection."
+        ]
+      }
+    ]
+  },
+  "bca/sem-4/tbc-405-1/theory": {
+    "papersAnalyzed": 2,
+    "yearsAnalyzed": [
+      2025
+    ],
+    "summary": "Big Data Analytics (TBC-405(1)) covers Big Data fundamentals/scaling/HDFS, supervised & unsupervised ML numericals (Naive Bayes, Decision Trees, K-Means), Association Rules, MapReduce, Stream Computing, and NoSQL/Graph/Object databases.",
+    "topics": [
+      {
+        "topic": "Big Data Fundamentals, Storage Scaling & HDFS/MapReduce",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2025
+        ],
+        "questionCount": 8,
+        "subtopics": [
+          "Characteristics, evolution, and sources of Big Data; structured vs unstructured data",
+          "Horizontal vs vertical scaling, High Performance Architecture, and HDFS components",
+          "Phases of Hadoop MapReduce (WordCount diagram)"
+        ],
+        "sampleQuestions": [
+          "Describe HDFS and its components, and explain why it is suitable for storing massive data.",
+          "Differentiate between Horizontal and Vertical Scaling and explain the phases of Hadoop MapReduce processing."
+        ]
+      },
+      {
+        "topic": "Classification Numericals: Naive Bayes & Decision Trees",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2025
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Naive Bayes classifier prediction on tabular categorical datasets",
+          "Constructing a Decision Tree from dataset and predicting class labels"
+        ],
+        "sampleQuestions": [
+          "Using the Naive Bayes classifier, predict the class label for the given test instance from the dataset table.",
+          "Create a Decision Tree from the given dataset and predict the outcome for a new input."
+        ]
+      },
+      {
+        "topic": "Supervised vs Unsupervised Learning & K-Means Clustering",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2025
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Supervised vs unsupervised learning and choosing models for applications",
+          "K-Means clustering numerical trace with given centroids"
+        ],
+        "sampleQuestions": [
+          "Differentiate between supervised and unsupervised learning.",
+          "Cluster the given data points into 3 clusters using the K-Means clustering algorithm."
+        ]
+      },
+      {
+        "topic": "Association Rule Mining (Support & Confidence)",
+        "priority": "Medium",
+        "frequencyLabel": "Asked in 1 of 2 papers",
+        "years": [
+          2025
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Finding frequent itemsets and association rules given support/confidence thresholds"
+        ],
+        "sampleQuestions": [
+          "Find the frequent itemsets and association rules for the given transaction dataset with 33% support and 55% confidence."
+        ]
+      },
+      {
+        "topic": "Stream Computing, NoSQL, Graph & Object Databases",
+        "priority": "Medium",
+        "frequencyLabel": "Asked in 1 of 2 papers",
+        "years": [
+          2025
+        ],
+        "questionCount": 6,
+        "subtopics": [
+          "Stream computing model components and real-time applications",
+          "NoSQL data models, schema-less vs no-schema, Graph Databases vs RDBMS, and Object Store model"
+        ],
+        "sampleQuestions": [
+          "Discuss the components and real-time applications of the Stream Computing Model.",
+          "Discuss NoSQL data models and differentiate between Graph Databases and Traditional Databases."
+        ]
+      }
+    ]
+  },
+  "bca/sem-5/tbc-505-dotnet/theory": {
+    "papersAnalyzed": 1,
+    "yearsAnalyzed": [
+      2025
+    ],
+    "summary": "Introduction to Dot Net Programming (TBC-505, Nov 2025) covers .NET Framework vs .NET Core & compilation, C# value/reference types, boxing/unboxing, strings & jagged arrays, OOP (abstract classes, interfaces, overloading), DLLs/exceptions, and ADO.NET CRUD.",
+    "topics": [
+      {
+        "topic": ".NET Framework vs .NET Core & Compilation Process",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2025
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          ".NET Framework vs .NET Core architecture and performance",
+          ".NET compilation and execution lifecycle diagram",
+          "Creating and referencing a C# DLL"
+        ],
+        "sampleQuestions": [
+          "Differentiate between .NET Framework and .NET Core in terms of architecture and performance.",
+          "Illustrate the process of compilation and execution in .NET using a suitable diagram."
+        ]
+      },
+      {
+        "topic": "C# Data Types, Boxing/Unboxing, Strings & Jagged Arrays",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2025
+        ],
+        "questionCount": 5,
+        "subtopics": [
+          "Value types vs reference types and Boxing/Unboxing in C#",
+          "StringBuilder vs String class and vowel counting in C#",
+          "Jagged arrays program to store and display student marks"
+        ],
+        "sampleQuestions": [
+          "Compare value types and reference types in C# and explain Boxing and Unboxing with a program.",
+          "Assess the benefits of StringBuilder over String and write a C# program using Jagged Arrays."
+        ]
+      },
+      {
+        "topic": "OOP & Exception Handling in C#",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2025
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Abstract classes vs interfaces in OOP with examples",
+          "Constructor overloading and method overloading",
+          "Exception handling and custom InvalidAgeException class"
+        ],
+        "sampleQuestions": [
+          "Explain the use of abstract classes and interfaces in OOP with examples.",
+          "Create a custom exception class named InvalidAgeException and throw it when age is below 18."
+        ]
+      },
+      {
+        "topic": "ADO.NET Architecture & SQL Server CRUD Operations",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2025
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "ADO.NET labeled architecture",
+          "Connected vs Disconnected architectures in ADO.NET",
+          "CRUD operations using SqlConnection and SqlCommand"
+        ],
+        "sampleQuestions": [
+          "Differentiate between Connected and Disconnected architectures in ADO.NET with examples.",
+          "Write a C# program to perform CRUD operations using SqlConnection and SqlCommand."
+        ]
+      }
+    ]
+  },
+  "bca/sem-5/tbc-505-cloud/theory": {
+    "papersAnalyzed": 2,
+    "yearsAnalyzed": [
+      2024,
+      2023
+    ],
+    "summary": "Fundamentals of Cloud Computing repeats almost every core topic across both 2024 and 2023: cloud benefits/characteristics, NIST reference architecture, IaaS/PaaS/SaaS & deployment models, DAS/RAID/NAS/SAN & GFS, hypervisors/virtualization, and AWS/GAE/cloud security.",
+    "topics": [
+      {
+        "topic": "Cloud Computing Characteristics, Benefits & Migrating Challenges",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "On-demand self-service, elasticity, cost/migration challenges, and real-world use cases"
+        ],
+        "sampleQuestions": [
+          "Discuss fundamental characteristics, benefits, and challenges of migrating IT infrastructure to cloud."
+        ]
+      },
+      {
+        "topic": "Grid Computing, Utility Computing & Parallel Computing Roots",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "How grid, cluster, and utility computing contributed to cloud evolution"
+        ],
+        "sampleQuestions": [
+          "Explain how grid and utility computing contributed to the evolution of modern cloud computing."
+        ]
+      },
+      {
+        "topic": "NIST Cloud Computing Reference Architecture",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Five major actors (Consumer, Provider, Auditor, Broker, Carrier) and architecture diagram"
+        ],
+        "sampleQuestions": [
+          "Draw a detailed diagram of the NIST cloud reference architecture and explain each component."
+        ]
+      },
+      {
+        "topic": "Service Models (IaaS, PaaS, SaaS) & Cloud Deployment Models",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "IaaS vs PaaS vs SaaS responsibilities; Public, Private, Hybrid, Community clouds"
+        ],
+        "sampleQuestions": [
+          "Compare IaaS, PaaS, and SaaS with examples, and contrast Public, Private, Hybrid, and Community clouds."
+        ]
+      },
+      {
+        "topic": "Cloud Storage Architectures (DAS, RAID, NAS, SAN)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Comparing scalability, latency, block vs file access across DAS, RAID, NAS, and SAN"
+        ],
+        "sampleQuestions": [
+          "Define DAS, RAID, NAS, and SAN architectures and compare their performance and scalability."
+        ]
+      },
+      {
+        "topic": "Google File System (GFS)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Master-chunkserver GFS architecture, 64 MB chunks, replication, and fault tolerance"
+        ],
+        "sampleQuestions": [
+          "Explain the architecture, design assumptions, and key features of the Google File System (GFS)."
+        ]
+      },
+      {
+        "topic": "Virtualization Architecture & Hypervisors (Type 1 vs Type 2)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Hardware-hypervisor-VM stack and bare-metal vs hosted hypervisors; OS/network/storage virtualization"
+        ],
+        "sampleQuestions": [
+          "Describe virtualization architecture with diagram and compare Type 1 vs Type 2 hypervisors."
+        ]
+      },
+      {
+        "topic": "Cloud Platforms (AWS EC2/S3/RDS & Google App Engine) & Security/IAM",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 6,
+        "subtopics": [
+          "GAE scalability architecture, AWS core services, and IAM / compliance best practices"
+        ],
+        "sampleQuestions": [
+          "Explain Google App Engine architecture, AWS EC2/S3/RDS use cases, and cloud IAM security recommendations."
+        ]
+      }
+    ]
+  },
+  "bca/sem-5/tbc-505-iot/theory": {
+    "papersAnalyzed": 1,
+    "yearsAnalyzed": [
+      2023
+    ],
+    "summary": "Internet of Things (TBC-505, Jan 2023) covers IoT functional blocks, physical/logical design, WebSocket APIs, M2M vs IoT, IP addressing & wireless access, cloud/IIoT, WSN/RFID/sensors, smart applications, IoT tools, and edge/fog computing.",
+    "topics": [
+      {
+        "topic": "IoT Architecture, Physical/Logical Design & WebSocket APIs",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "IoT functional blocks diagram",
+          "Physical design vs Logical design of IoT",
+          "IoT communication APIs and WebSocket APIs"
+        ],
+        "sampleQuestions": [
+          "Draw the functional block diagram of IoT and explain physical and logical design of IoT.",
+          "Describe IoT communication APIs and WebSocket APIs in detail."
+        ]
+      },
+      {
+        "topic": "M2M vs IoT, Gateways & IP Addressing",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "M2M vs IoT differences and device characteristics",
+          "Wireless medium access issues and gateway web connectivity",
+          "IP addressing in IoT"
+        ],
+        "sampleQuestions": [
+          "Differentiate between IoT and M2M and explain wireless medium access issues and gateway connectivity."
+        ]
+      },
+      {
+        "topic": "Cloud in IoT, IIoT, WSN, RFID & Sensors",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Role of Cloud Computing in IoT and IIoT vs IoT",
+          "WSN, Sensor Technology, RFID, and Automotive IoT"
+        ],
+        "sampleQuestions": [
+          "What is the role of Cloud Computing in IoT? Differentiate between IIoT and IoT.",
+          "Write short notes on WSN, Sensor Technology, RFID, and Automotive IoT."
+        ]
+      },
+      {
+        "topic": "IoT Applications, Challenges, Tools & Fog/Edge Computing",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 6,
+        "subtopics": [
+          "IoT challenges, smart surveillance, home automation, and industrial applications",
+          "IoT development tools, embedded sensor platforms, and Fog vs Edge computing"
+        ],
+        "sampleQuestions": [
+          "What is Edge Computing? Differentiate between Fog and Edge computing.",
+          "Explain IoT challenges and applications in smart surveillance, home automation, and industry."
+        ]
+      }
+    ]
+  },
+  "bca/sem-6/tbc-603/theory": {
+    "papersAnalyzed": 2,
+    "yearsAnalyzed": [
+      2025,
+      2024
+    ],
+    "summary": "Fundamentals of Machine Learning consistently tests ML definitions (supervised vs unsupervised), descriptive statistics (mean/median/mode/deviations), Python data types & CSV/Pandas preprocessing, K-Means clustering numericals, dimensionality reduction (PCA, High Correlation Filter), K-Fold cross-validation, and Linear Regression / ANN / k-NN.",
+    "topics": [
+      {
+        "topic": "ML Approaches (Supervised vs Unsupervised) & Descriptive Statistics",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2025,
+          2024
+        ],
+        "questionCount": 5,
+        "subtopics": [
+          "Machine learning vs traditional programming; supervised vs unsupervised learning",
+          "Mean, median, mode, range, and deviation calculations on datasets"
+        ],
+        "sampleQuestions": [
+          "What is Machine Learning? Discuss the difference between supervised and unsupervised machine learning.",
+          "Compute mean, median, mode, and deviations for the given numerical dataset."
+        ]
+      },
+      {
+        "topic": "Python Programming: Mutable/Immutable Types, Loops, Recursion & Matrices",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2025,
+          2024
+        ],
+        "questionCount": 7,
+        "subtopics": [
+          "Mutable vs immutable data types in Python",
+          "Built-in functions, operators/precedence, loops (palindrome numbers), and recursion (power)",
+          "Matrix inverse calculation / NumPy 2x2 matrix program"
+        ],
+        "sampleQuestions": [
+          "Explain mutable and immutable data types in Python with examples.",
+          "Write a Python program to display first n palindrome numbers or find power of a number using recursion."
+        ]
+      },
+      {
+        "topic": "Unsupervised Learning: K-Means & Hierarchical Clustering",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2025,
+          2024
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "K-Means clustering numerical trace (centroids and cluster assignments)",
+          "Hierarchical clustering (single-link dendrogram) and clustering types"
+        ],
+        "sampleQuestions": [
+          "Perform K-Means clustering with k=2 on the given 2D data points and calculate updated centroids.",
+          "Discuss hierarchical clustering and draw a dendrogram using the single-link technique."
+        ]
+      },
+      {
+        "topic": "Dimensionality Reduction (PCA, Low Variance & High Correlation Filter)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2025,
+          2024
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Principal Component Analysis (PCA)",
+          "Low Variance Filter and High Correlation Filter"
+        ],
+        "sampleQuestions": [
+          "What is Dimensionality Reduction? Discuss Low Variance Filter, High Correlation Filter, and PCA with examples."
+        ]
+      },
+      {
+        "topic": "Data Preprocessing, CSV/Pandas & Missing Value Handling",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2025,
+          2024
+        ],
+        "questionCount": 5,
+        "subtopics": [
+          "Loading CSV files in Python/Pandas, data normalization, and filling NaN values with mean",
+          "Pandas data types, missing data strategies, and data visualization"
+        ],
+        "sampleQuestions": [
+          "Write Python steps to load a CSV file and fill NaN values with mean (or perform data normalization).",
+          "Write various methods to deal with missing data in a dataset and explain Pandas data structures."
+        ]
+      },
+      {
+        "topic": "Regression, Classification (k-NN, Decision Trees, Naive Bayes, ANN) & K-Fold CV",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2025,
+          2024
+        ],
+        "questionCount": 6,
+        "subtopics": [
+          "Classification vs regression and Linear Regression best-fit line",
+          "K-Fold Cross Validation",
+          "k-NN classification numerical, Decision Trees, Naive Bayes, and Artificial Neural Networks"
+        ],
+        "sampleQuestions": [
+          "Compute the slope and y-intercept of the best-fitting linear regression line for the given dataset.",
+          "Explain K-Fold Cross Validation, Decision Trees, Naive Bayes, and k-NN classification."
+        ]
+      }
+    ]
+  },
+  "bca/sem-6/tbc-604/theory": {
+    "papersAnalyzed": 2,
+    "yearsAnalyzed": [
+      2025,
+      2023
+    ],
+    "summary": "Data Warehousing and Data Mining repeats nearly every core unit across 2025 and 2023: Data Warehouse architecture & multidimensional schemas, OLAP operations, KDD process & Apriori/Association Rule numericals, Decision Tree & clustering (agglomerative dendrograms), and Multimedia/Text/Web mining.",
+    "topics": [
+      {
+        "topic": "Data Warehouse Architecture, Schemas & Data Marts",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2025,
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Operational DB vs Data Warehouse, three-tier architecture, star/snowflake schemas, and data marts"
+        ],
+        "sampleQuestions": [
+          "Compare operational databases and data warehouses and explain three-tier DW architecture and data marts."
+        ]
+      },
+      {
+        "topic": "OLAP Operations & OLAP Architectures (MOLAP, ROLAP, HOLAP)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2025,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Roll-up, drill-down, slice, dice, pivot operations and ROLAP vs MOLAP comparison"
+        ],
+        "sampleQuestions": [
+          "Explain OLAP operations on multidimensional data cubes and differentiate ROLAP vs MOLAP."
+        ]
+      },
+      {
+        "topic": "KDD Process & Data Preprocessing (Cleaning, Integration, Reduction)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2025,
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Steps of Knowledge Discovery in Databases and handling missing values/noise/normalization"
+        ],
+        "sampleQuestions": [
+          "Describe steps of the KDD process and explain key data preprocessing techniques."
+        ]
+      },
+      {
+        "topic": "Association Rule Mining & Apriori Numericals",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2025,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Support, confidence, frequent itemsets generation, and strong rule extraction via Apriori"
+        ],
+        "sampleQuestions": [
+          "Find frequent itemsets and strong association rules using Apriori for given minimum support & confidence."
+        ]
+      },
+      {
+        "topic": "Classification (Decision Trees, k-NN) & Hierarchical Clustering",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2025,
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Decision tree induction vs k-NN classification and agglomerative hierarchical clustering"
+        ],
+        "sampleQuestions": [
+          "Compare classification and clustering and explain decision tree / k-NN / agglomerative clustering."
+        ]
+      },
+      {
+        "topic": "Multimedia, Text & Web Data Mining",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2025,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Web content/structure/usage mining, text mining, and multimedia data mining applications"
+        ],
+        "sampleQuestions": [
+          "Write detailed notes on Web Data Mining (content/structure/usage), Text Mining, and Multimedia Mining."
+        ]
+      }
+    ]
+  },
+  "bca/sem-5/tbc-505-soft/theory": {
+    "papersAnalyzed": 2,
+    "yearsAnalyzed": [
+      2024,
+      2023
+    ],
+    "summary": "Soft Computing (TBC-505(3), 2024 & 2023) consistently repeats soft vs hard computing, ANN models (McCulloch-Pitts/Hebb/activation functions), Back Propagation Network (BPN) training, Kohonen SOM & Hopfield/BAM associative memories, fuzzy set operations numericals, membership functions & fuzzy relations, Fuzzy Inference Systems (FIS), and Genetic Algorithms.",
+    "topics": [
+      {
+        "topic": "Soft Computing Fundamentals vs Hard Computing & Applications",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Soft computing vs hard computing with real-world applications"
+        ],
+        "sampleQuestions": [
+          "What is soft computing? Explain its necessity, real-world applications, and differences from hard computing."
+        ]
+      },
+      {
+        "topic": "Neural Network Fundamentals: McCulloch-Pitts, Hebb, Perceptron & Activation Functions",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "McCulloch-Pitts neuron / Hebb network logic realization (XOR / OR)",
+          "Activation functions, Perceptron vs Delta rule, and BNN vs ANN"
+        ],
+        "sampleQuestions": [
+          "Explain the McCulloch-Pitts Neuron Model (XOR) / Design a Hebb network to realize logical OR."
+        ]
+      },
+      {
+        "topic": "Back Propagation Network (BPN) Training & Numericals",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "BPN architecture, forward pass, backward pass, and learning rate weight updates"
+        ],
+        "sampleQuestions": [
+          "Explain Back Propagation Network (BPN) architecture, forward/backward pass, and weight adjustment numerical."
+        ]
+      },
+      {
+        "topic": "Kohonen Self-Organizing Maps (SOM), Hopfield Networks & BAM",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Kohonen SOM clustering numericals with Euclidean distance and learning rate",
+          "Bidirectional Associative Memory (BAM) and Hopfield network architectures"
+        ],
+        "sampleQuestions": [
+          "Construct/update a Kohonen SOM using Euclidean distance for the given input vectors and learning rate."
+        ]
+      },
+      {
+        "topic": "Fuzzy Sets, Properties & Fuzzy Set Operations Numericals",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 5,
+        "subtopics": [
+          "Classical sets vs fuzzy sets and fuzzy set properties",
+          "Union, intersection, complement, algebraic sum/product, bounded sum/difference numericals"
+        ],
+        "sampleQuestions": [
+          "Compute union, intersection, difference, and algebraic/bounded operations for two given fuzzy sets."
+        ]
+      },
+      {
+        "topic": "Membership Functions, Fuzzy Relations & Linguistic Variables",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Membership function types and features",
+          "Classical vs fuzzy relations, fuzzy relation operations, and linguistic variables"
+        ],
+        "sampleQuestions": [
+          "Discuss types and features of membership functions and operations on fuzzy relations."
+        ]
+      },
+      {
+        "topic": "Fuzzy Inference System (FIS) Architecture",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "FIS block diagram, working principle, and inference methods"
+        ],
+        "sampleQuestions": [
+          "Explain the architecture and working principle of a Fuzzy Inference System (FIS) with a block diagram."
+        ]
+      },
+      {
+        "topic": "Genetic Algorithms: Flowchart, Operators (Selection, Crossover, Mutation) & Optimization",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 6,
+        "subtopics": [
+          "GA vs traditional algorithms and GA flowchart",
+          "Selection, crossover, mutation, and real-world applications"
+        ],
+        "sampleQuestions": [
+          "Compare traditional algorithms and Genetic Algorithms and explain selection, crossover, and mutation with a flowchart."
         ]
       }
     ]

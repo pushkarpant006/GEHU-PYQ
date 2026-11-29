@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { Analytics } from '@vercel/analytics/react';
 import { AppShell } from './components/AppShell';
@@ -8,8 +9,16 @@ import { SemesterPage } from './pages/SemesterPage';
 import { SubjectPage } from './pages/SubjectPage';
 import { PaperListPage } from './pages/PaperListPage';
 import { AnalysisPage } from './pages/AnalysisPage';
+import { SubmitPage } from './pages/SubmitPage';
+import { AdminPage } from './pages/AdminPage';
+import { wakeUpBackend } from './services/apiService';
 
 export function App() {
+  useEffect(() => {
+    // Silent non-blocking wake-up ping so backend (Render) warms up in background
+    wakeUpBackend();
+  }, []);
+
   return (
     <BrowserRouter>
       <AppShell>
@@ -33,6 +42,10 @@ export function App() {
             path="/course/:courseId/year/:yearId/semester/:semesterId/subject/:subjectId/:paperType/analysis"
             element={<AnalysisPage />}
           />
+          <Route path="/contribute" element={<SubmitPage initialTab="upload" />} />
+          <Route path="/upload" element={<SubmitPage initialTab="upload" />} />
+          <Route path="/feedback" element={<SubmitPage initialTab="feedback" />} />
+          <Route path="/admin" element={<AdminPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </AppShell>

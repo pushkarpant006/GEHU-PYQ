@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { Download, Eye, FileText, FileX2, Sparkles } from 'lucide-react';
+import { ArrowRight, Download, Eye, FileText, FileX2, Sparkles } from 'lucide-react';
 import { PageNavHeader } from '../components/PageNavHeader';
 import { PdfPreviewModal } from '../components/PdfPreviewModal';
 import { getPapersForSubject, getSubjectById } from '../services/libraryService';
@@ -49,12 +49,6 @@ export function PaperListPage() {
         eyebrow={`${course.title} / ${year.title} / ${semester.title} / ${subject.title}`}
         title={categoryLabel}
         subtitle="Tap any paper below to read it directly inside Graphic Era PYQ Library."
-        rightAction={
-          <Link to={`${subjectPath}/${normalizedType}/analysis`} className="btn-analyzer">
-            <Sparkles size={16} />
-            <span>Analyze Papers</span>
-          </Link>
-        }
       />
 
       <section style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
@@ -64,6 +58,35 @@ export function PaperListPage() {
             {String(papers.length).padStart(2, '0')} PAPER{papers.length === 1 ? '' : 'S'}
           </span>
         </div>
+
+        {papers.length > 0 && (
+          <div className="analyzer-callout-card">
+            <div className="analyzer-callout-info">
+              <div className="folder-icon-tile" style={{ width: '44px', height: '44px' }}>
+                <Sparkles size={20} strokeWidth={2} />
+              </div>
+              <div style={{ minWidth: 0 }}>
+                <span className="micro-label">TOPIC ANALYZER</span>
+                <h3 className="analyzer-callout-title">
+                  Important Topics &amp; Repeated Questions
+                </h3>
+                <p className="analyzer-callout-desc">
+                  See high-priority topics, how often they repeat across years, and sample questions
+                  before you study.
+                </p>
+              </div>
+            </div>
+
+            <Link
+              to={`${subjectPath}/${normalizedType}/analysis`}
+              className="btn-analyzer analyzer-callout-btn"
+            >
+              <Sparkles size={16} />
+              <span>View Topic Analysis</span>
+              <ArrowRight size={15} />
+            </Link>
+          </div>
+        )}
 
         {papers.length === 0 ? (
           <div className="dashed-banner" style={{ alignItems: 'flex-start', padding: '24px 20px' }}>

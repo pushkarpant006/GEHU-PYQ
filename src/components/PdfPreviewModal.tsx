@@ -22,8 +22,10 @@ interface PdfPreviewModalProps {
 }
 
 export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModalProps) {
+  const scrollRef = useRef<HTMLDivElement | null>(null);
   const containerRef = useRef<HTMLDivElement | null>(null);
   const [numPages, setNumPages] = useState<number>(0);
+  const [renderedPages, setRenderedPages] = useState<number>(0);
   const [zoom, setZoom] = useState<number>(1);
   const [loading, setLoading] = useState<boolean>(false);
   const [renderError, setRenderError] = useState<string | null>(null);
@@ -46,24 +48,37 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
 
     let cancelled = false;
     let loadingTask: pdfjsLib.PDFDocumentLoadingTask | null = null;
+    let activeRenderTask: pdfjsLib.RenderTask | null = null;
     const container = containerRef.current;
-    if (!container) return;
+    const scrollEl = scrollRef.current;
+    if (!container || !scrollEl) return;
 
     const pdfSrc = encodeURI(paper.pdfUrl);
     setLoading(true);
     setRenderError(null);
     setNumPages(0);
+    setRenderedPages(0);
     container.innerHTML = '';
 
     async function renderPdf() {
       try {
-        loadingTask = pdfjsLib.getDocument({ url: pdfSrc });
+        loadingTask = pdfjsLib.getDocument({
+          url: pdfSrc,
+          wasmUrl: '/pdfjs/wasm/',
+          cMapUrl: '/pdfjs/cmaps/',
+          cMapPacked: true,
+          iccUrl: '/pdfjs/iccs/',
+          standardFontDataUrl: '/pdfjs/standard_fonts/',
+        });
+
         const pdfDoc = await loadingTask.promise;
-        if (cancelled || !container) return;
+        if (cancelled || !container || !scrollEl) return;
 
         setNumPages(pdfDoc.numPages);
-        const availableWidth = Math.max((container.clientWidth || 320) - 24, 260);
-        const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+        const availableWidth = Math.max((scrollEl.clientWidth || window.innerWidth) - 28, 260);
+        // Cap DPR on long multi-page PDFs so mobile Safari/Chrome don't hit canvas memory limits
+        const rawDpr = window.devicePixelRatio || 1;
+        const dpr = Math.min(rawDpr, pdfDoc.numPages > 8 ? 1.5 : 2);
 
         for (let pageNum = 1; pageNum <= pdfDoc.numPages; pageNum++) {
           if (cancelled) return;
@@ -79,14 +94,22 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
 
           const canvas = document.createElement('canvas');
           const context = canvas.getContext('2d');
-          if (!context) continue;
+          if (!context) {
+            page.cleanup();
+            continue;
+          }
 
+          const cssW = Math.floor(viewport.width);
+          const cssH = Math.floor(viewport.height);
           canvas.width = Math.floor(viewport.width * dpr);
           canvas.height = Math.floor(viewport.height * dpr);
-          canvas.style.width = `${Math.floor(viewport.width)}px`;
-          canvas.style.height = `${Math.floor(viewport.height)}px`;
+          canvas.style.width = `${cssW}px`;
+          canvas.style.height = `${cssH}px`;
 
           context.setTransform(dpr, 0, 0, dpr, 0, 0);
+          // Fill white background before rendering transparent/masked scans
+          context.fillStyle = '#ffffff';
+          context.fillRect(0, 0, cssW, cssH);
 
           const pageLabel = document.createElement('span');
           pageLabel.className = 'pdf-page-badge';
@@ -96,7 +119,14 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
           pageWrap.appendChild(pageLabel);
           container.appendChild(pageWrap);
 
-          await page.render({ canvasContext: context, canvas, viewport }).promise;
+          activeRenderTask = page.render({ canvasContext: context, canvas, viewport });
+          await activeRenderTask.promise;
+          activeRenderTask = null;
+          page.cleanup();
+
+          if (!cancelled) {
+            setRenderedPages(pageNum);
+          }
         }
       } catch (err) {
         if (!cancelled) {
@@ -114,6 +144,9 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
 
     return () => {
       cancelled = true;
+      if (activeRenderTask) {
+        activeRenderTask.cancel();
+      }
       if (loadingTask) {
         loadingTask.destroy().catch(() => {});
       }
@@ -205,7 +238,11 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
 
         <div className="pdf-toolbar">
           <span className="micro-label-muted">
-            {numPages > 0 ? `${numPages} PAGE${numPages === 1 ? '' : 'S'}` : 'LOADING PDF'}
+            {numPages > 0
+              ? loading && renderedPages < numPages
+                ? `RENDERING ${renderedPages}/${numPages}`
+                : `${numPages} PAGE${numPages === 1 ? '' : 'S'}`
+              : 'LOADING PDF'}
           </span>
 
           <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
@@ -244,11 +281,15 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
           </div>
         </div>
 
-        <div className="pdf-canvas-scroll">
+        <div ref={scrollRef} className="pdf-canvas-scroll">
           {loading && (
             <div className="pdf-loading-pill">
               <Loader2 size={16} className="pdf-spinner" />
-              <span>Rendering pages...</span>
+              <span>
+                {numPages > 0
+                  ? `Rendering page ${Math.min(renderedPages + 1, numPages)} of ${numPages}...`
+                  : 'Loading PDF...'}
+              </span>
             </div>
           )}
 

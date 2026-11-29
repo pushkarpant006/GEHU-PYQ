@@ -1,6 +1,19 @@
-import { useEffect } from 'react';
-import { Download, ExternalLink, FileText, X } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import {
+  Download,
+  ExternalLink,
+  FileText,
+  Loader2,
+  RotateCcw,
+  X,
+  ZoomIn,
+  ZoomOut,
+} from 'lucide-react';
+import * as pdfjsLib from 'pdfjs-dist';
+import pdfjsWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
 import type { PaperDocument } from '../types/library';
+
+pdfjsLib.GlobalWorkerOptions.workerSrc = pdfjsWorkerUrl;
 
 interface PdfPreviewModalProps {
   paper: PaperDocument | null;
@@ -9,6 +22,12 @@ interface PdfPreviewModalProps {
 }
 
 export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModalProps) {
+  const containerRef = useRef<HTMLDivElement | null>(null);
+  const [numPages, setNumPages] = useState<number>(0);
+  const [zoom, setZoom] = useState<number>(1);
+  const [loading, setLoading] = useState<boolean>(false);
+  const [renderError, setRenderError] = useState<string | null>(null);
+
   useEffect(() => {
     if (!paper) return;
     const onKeyDown = (e: KeyboardEvent) => {
@@ -17,6 +36,89 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [paper, onClose]);
+
+  useEffect(() => {
+    setZoom(1);
+  }, [paper?.id]);
+
+  useEffect(() => {
+    if (!paper) return;
+
+    let cancelled = false;
+    let loadingTask: pdfjsLib.PDFDocumentLoadingTask | null = null;
+    const container = containerRef.current;
+    if (!container) return;
+
+    const pdfSrc = encodeURI(paper.pdfUrl);
+    setLoading(true);
+    setRenderError(null);
+    setNumPages(0);
+    container.innerHTML = '';
+
+    async function renderPdf() {
+      try {
+        loadingTask = pdfjsLib.getDocument({ url: pdfSrc });
+        const pdfDoc = await loadingTask.promise;
+        if (cancelled || !container) return;
+
+        setNumPages(pdfDoc.numPages);
+        const availableWidth = Math.max((container.clientWidth || 320) - 24, 260);
+        const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+
+        for (let pageNum = 1; pageNum <= pdfDoc.numPages; pageNum++) {
+          if (cancelled) return;
+          const page = await pdfDoc.getPage(pageNum);
+          if (cancelled) return;
+
+          const baseViewport = page.getViewport({ scale: 1 });
+          const fitScale = (availableWidth / baseViewport.width) * zoom;
+          const viewport = page.getViewport({ scale: fitScale });
+
+          const pageWrap = document.createElement('div');
+          pageWrap.className = 'pdf-page-sheet';
+
+          const canvas = document.createElement('canvas');
+          const context = canvas.getContext('2d');
+          if (!context) continue;
+
+          canvas.width = Math.floor(viewport.width * dpr);
+          canvas.height = Math.floor(viewport.height * dpr);
+          canvas.style.width = `${Math.floor(viewport.width)}px`;
+          canvas.style.height = `${Math.floor(viewport.height)}px`;
+
+          context.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+          const pageLabel = document.createElement('span');
+          pageLabel.className = 'pdf-page-badge';
+          pageLabel.textContent = `Page ${pageNum} of ${pdfDoc.numPages}`;
+
+          pageWrap.appendChild(canvas);
+          pageWrap.appendChild(pageLabel);
+          container.appendChild(pageWrap);
+
+          await page.render({ canvasContext: context, canvas, viewport }).promise;
+        }
+      } catch (err) {
+        if (!cancelled) {
+          console.error('PDF render error:', err);
+          setRenderError('Could not render PDF pages inline. Use Open or Download above.');
+        }
+      } finally {
+        if (!cancelled) {
+          setLoading(false);
+        }
+      }
+    }
+
+    renderPdf();
+
+    return () => {
+      cancelled = true;
+      if (loadingTask) {
+        loadingTask.destroy().catch(() => {});
+      }
+    };
+  }, [paper, zoom]);
 
   if (!paper) return null;
 
@@ -60,6 +162,7 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
               </h2>
               <p style={{ fontSize: '12px', color: 'var(--ink-muted)' }}>
                 {paper.fileName} · {paper.fileSize}
+                {numPages > 0 ? ` · ${numPages} page${numPages === 1 ? '' : 's'}` : ''}
               </p>
             </div>
           </div>
@@ -100,18 +203,69 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
           </div>
         </div>
 
-        <div className="pdf-iframe-wrap">
-          <iframe
-            src={pdfSrc}
-            title={`${subjectTitle} — ${paper.title}`}
-            className="pdf-iframe"
-          />
+        <div className="pdf-toolbar">
+          <span className="micro-label-muted">
+            {numPages > 0 ? `${numPages} PAGE${numPages === 1 ? '' : 'S'}` : 'LOADING PDF'}
+          </span>
+
+          <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+            <button
+              type="button"
+              className="btn-outline pdf-zoom-btn"
+              onClick={() => setZoom((z) => Math.max(0.75, Number((z - 0.25).toFixed(2))))}
+              disabled={zoom <= 0.75}
+              aria-label="Zoom out"
+              title="Zoom out"
+            >
+              <ZoomOut size={15} />
+            </button>
+            <span className="pdf-zoom-readout">{Math.round(zoom * 100)}%</span>
+            <button
+              type="button"
+              className="btn-outline pdf-zoom-btn"
+              onClick={() => setZoom((z) => Math.min(2.25, Number((z + 0.25).toFixed(2))))}
+              disabled={zoom >= 2.25}
+              aria-label="Zoom in"
+              title="Zoom in"
+            >
+              <ZoomIn size={15} />
+            </button>
+            {zoom !== 1 && (
+              <button
+                type="button"
+                className="btn-outline pdf-zoom-btn"
+                onClick={() => setZoom(1)}
+                aria-label="Reset zoom"
+                title="Fit width"
+              >
+                <RotateCcw size={14} />
+              </button>
+            )}
+          </div>
+        </div>
+
+        <div className="pdf-canvas-scroll">
+          {loading && (
+            <div className="pdf-loading-pill">
+              <Loader2 size={16} className="pdf-spinner" />
+              <span>Rendering pages...</span>
+            </div>
+          )}
+
+          {renderError ? (
+            <div className="dashed-banner" style={{ margin: '16px' }}>
+              <p className="dashed-banner-title">Unable to display PDF inline</p>
+              <p className="dashed-banner-text">{renderError}</p>
+            </div>
+          ) : (
+            <div ref={containerRef} className="pdf-pages-stack" />
+          )}
         </div>
 
         <div className="pdf-viewer-footer">
           <span>
-            Viewing inside Paperpath. If inline PDF rendering is unsupported on your mobile browser,
-            use <strong>Open</strong> or <strong>Download</strong> above.
+            Viewing inside Graphic Era PYQ Library — scroll to read all pages directly on mobile or
+            desktop.
           </span>
         </div>
       </div>

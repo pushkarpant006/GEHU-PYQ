@@ -48,11 +48,11 @@ export function PaperListPage() {
         backLabel="Back"
         eyebrow={`${course.title} / ${year.title} / ${semester.title} / ${subject.title}`}
         title={categoryLabel}
-        subtitle="Tap any paper below to open the PDF inside Paperpath."
+        subtitle="Tap any paper below to read it directly inside Graphic Era PYQ Library."
         rightAction={
-          <Link to={`${subjectPath}/${normalizedType}/analysis`} className="btn-primary">
+          <Link to={`${subjectPath}/${normalizedType}/analysis`} className="btn-analyzer">
             <Sparkles size={16} />
-            <span>Analysis</span>
+            <span>Analyze Papers</span>
           </Link>
         }
       />

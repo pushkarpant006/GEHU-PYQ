@@ -9,17 +9,18 @@ interface AppShellProps {
 export function AppShell({ children }: AppShellProps) {
   const { pathname } = useLocation();
   const isHome = pathname === '/';
+  const currentYear = new Date().getFullYear();
 
   return (
     <div className="app-shell">
       <header className="app-header">
         <div className="app-header-inner">
-          <Link to="/" className="brand-link" aria-label="Paperpath home">
+          <Link to="/" className="brand-link" aria-label="Graphic Era PYQ Library home">
             <span className="brand-icon-tile">
               <Library size={20} strokeWidth={2} />
             </span>
             <span className="brand-text">
-              <span className="brand-name">paperpath</span>
+              <span className="brand-name">Graphic Era PYQ Library</span>
               <span className="brand-tag">UNIVERSITY ARCHIVE</span>
             </span>
           </Link>
@@ -37,7 +38,8 @@ export function AppShell({ children }: AppShellProps) {
       </main>
 
       <footer className="app-footer">
-        A little less searching. A little more studying.
+        <p>© {currentYear} Graphic Era PYQ Library. All rights reserved.</p>
+        <p className="app-footer-sub">Created by Graphic Era students</p>
       </footer>
     </div>
   );

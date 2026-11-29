@@ -18,9 +18,18 @@
                 "id": "tch-101",
                 "title": "Engineering Chemistry (TCH-101)",
                 "code": "TCH-101",
-                "subtitle": "2 question papers",
+                "subtitle": "3 question papers",
                 "papers": {
                   "theory": [
+                    {
+                      "id": "btech-sem-1-tch-101-2025-tch-101-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 \u00b7 End Term",
+                      "subtitle": "TCH-101 END 2025.pdf",
+                      "fileName": "TCH-101 END 2025.pdf",
+                      "fileSize": "538 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2025/TCH-101 END 2025.pdf"
+                    },
                     {
                       "id": "btech-sem-1-tch-101-2024-tch-101-end-2024-pdf",
                       "year": 2024,
@@ -248,7 +257,7 @@
                 "id": "thu-101",
                 "title": "Professional Communication (THU-101)",
                 "code": "THU-101",
-                "subtitle": "2 question papers",
+                "subtitle": "3 question papers",
                 "papers": {
                   "theory": [
                     {
@@ -268,6 +277,15 @@
                       "fileName": "THU-101, END, 2024.pdf",
                       "fileSize": "264 KB",
                       "pdfUrl": "/papers/btech/sem-1/2024/THU-101, END, 2024.pdf"
+                    },
+                    {
+                      "id": "btech-sem-1-thu-101-2023-thu-101-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "THU-101-END-2023.pdf",
+                      "fileName": "THU-101-END-2023.pdf",
+                      "fileSize": "586 KB",
+                      "pdfUrl": "/papers/btech/sem-1/2023/THU-101-END-2023.pdf"
                     }
                   ],
                   "practical": []
@@ -370,6 +388,33 @@
                 }
               }
             ]
+          },
+          {
+            "id": "sem-2",
+            "title": "Semester 2",
+            "subtitle": "2nd Semester subjects",
+            "subjects": [
+              {
+                "id": "tec-201",
+                "title": "Basic Electronics Engineering (TEC-201)",
+                "code": "TEC-201",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-2-tec-201-2023-tec-201-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TEC-201-END-2023.pdf",
+                      "fileName": "TEC-201-END-2023.pdf",
+                      "fileSize": "173 KB",
+                      "pdfUrl": "/papers/btech/sem-2/2023/TEC-201-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
           }
         ]
       },
@@ -387,7 +432,7 @@
                 "id": "tcs-302",
                 "title": "Data Structures with C (TCS-302)",
                 "code": "TCS-302",
-                "subtitle": "2 question papers",
+                "subtitle": "3 question papers",
                 "papers": {
                   "theory": [
                     {
@@ -407,6 +452,15 @@
                       "fileName": "TCS-302,END-2024.pdf",
                       "fileSize": "533 KB",
                       "pdfUrl": "/papers/btech/sem-3/2024/TCS-302,END-2024.pdf"
+                    },
+                    {
+                      "id": "btech-sem-3-tcs-302-2023-tcs-302-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TCS-302-END-2023.pdf",
+                      "fileName": "TCS-302-END-2023.pdf",
+                      "fileSize": "331 KB",
+                      "pdfUrl": "/papers/btech/sem-3/2023/TCS-302-END-2023.pdf"
                     }
                   ],
                   "practical": []
@@ -709,7 +763,7 @@
                 "id": "tcs-502",
                 "title": "Operating System (TCS-502)",
                 "code": "TCS-502",
-                "subtitle": "2 question papers",
+                "subtitle": "3 question papers",
                 "papers": {
                   "theory": [
                     {
@@ -720,6 +774,15 @@
                       "fileName": "TCS-502 END 2025.pdf",
                       "fileSize": "714 KB",
                       "pdfUrl": "/papers/btech/sem-5/2025/TCS-502 END 2025.pdf"
+                    },
+                    {
+                      "id": "btech-sem-5-tcs-502-2024-tcs-502-end-2024-pdf",
+                      "year": 2024,
+                      "title": "2024 \u00b7 End Term",
+                      "subtitle": "TCS-502, END, 2024.pdf",
+                      "fileName": "TCS-502, END, 2024.pdf",
+                      "fileSize": "1.4 MB",
+                      "pdfUrl": "/papers/btech/sem-5/2024/TCS-502, END, 2024.pdf"
                     },
                     {
                       "id": "btech-sem-5-tcs-502-2023-tcs-502-end-2023-pdf",
@@ -980,6 +1043,26 @@
                 }
               },
               {
+                "id": "tcs-591",
+                "title": "Computer System Security (TCS-591)",
+                "code": "TCS-591",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-5-tcs-591-2023-tcs-591-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TCS-591-END-2023.pdf",
+                      "fileName": "TCS-591-END-2023.pdf",
+                      "fileSize": "62 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2023/TCS-591-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              },
+              {
                 "id": "tcs-592",
                 "title": "Ethical Hacking (TCS-592)",
                 "code": "TCS-592",
@@ -1072,7 +1155,7 @@
                 "id": "xcs-501",
                 "title": "Career Skills (XCS-501)",
                 "code": "XCS-501",
-                "subtitle": "1 question paper",
+                "subtitle": "2 question papers",
                 "papers": {
                   "theory": [
                     {
@@ -1083,6 +1166,76 @@
                       "fileName": "XCS-501-END-2023.pdf",
                       "fileSize": "2.1 MB",
                       "pdfUrl": "/papers/btech/sem-5/2023/XCS-501-END-2023.pdf"
+                    },
+                    {
+                      "id": "btech-sem-5-xcs-501-2023-xcs-500-501-jan-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term (Jan)",
+                      "subtitle": "XCS-500-501-JAN-2023.pdf",
+                      "fileName": "XCS-500-501-JAN-2023.pdf",
+                      "fileSize": "2.7 MB",
+                      "pdfUrl": "/papers/btech/sem-5/2023/XCS-500-501-JAN-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
+          },
+          {
+            "id": "sem-6",
+            "title": "Semester 6",
+            "subtitle": "6th Semester subjects",
+            "subjects": [
+              {
+                "id": "tcs-604",
+                "title": "Computer Network-I (TCS-604)",
+                "code": "TCS-604",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-6-tcs-604-2023-tcs-604-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TCS-604-END-2023.pdf",
+                      "fileName": "TCS-604-END-2023.pdf",
+                      "fileSize": "103 KB",
+                      "pdfUrl": "/papers/btech/sem-6/2023/TCS-604-END-2023.pdf"
+                    }
+                  ],
+                  "practical": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "year-4",
+        "title": "Year 4",
+        "subtitle": "4th Year PYQs",
+        "semesters": [
+          {
+            "id": "sem-7",
+            "title": "Semester 7",
+            "subtitle": "7th Semester subjects",
+            "subjects": [
+              {
+                "id": "tcs-771",
+                "title": "Natural Language Processing Using Big Data (TCS-771)",
+                "code": "TCS-771",
+                "subtitle": "1 question paper",
+                "papers": {
+                  "theory": [
+                    {
+                      "id": "btech-sem-7-tcs-771-2023-tcs-771-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TCS-771-END-2023.pdf",
+                      "fileName": "TCS-771-END-2023.pdf",
+                      "fileSize": "106 KB",
+                      "pdfUrl": "/papers/btech/sem-7/2023/TCS-771-END-2023.pdf"
                     }
                   ],
                   "practical": []
@@ -2086,7 +2239,7 @@
                 "id": "tbc-102",
                 "title": "Foundations of Computer Programming (TBC-102)",
                 "code": "TBC-102",
-                "subtitle": "2 question papers",
+                "subtitle": "3 question papers",
                 "papers": {
                   "theory": [
                     {
@@ -2106,6 +2259,15 @@
                       "fileName": "TBC-102-END-2024.pdf",
                       "fileSize": "74 KB",
                       "pdfUrl": "/papers/bca/sem-1/2024/TBC-102-END-2024.pdf"
+                    },
+                    {
+                      "id": "bca-sem-1-tbc-102-2023-tbc-102-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 \u00b7 End Term",
+                      "subtitle": "TBC-102-END-2023.pdf",
+                      "fileName": "TBC-102-END-2023.pdf",
+                      "fileSize": "190 KB",
+                      "pdfUrl": "/papers/bca/sem-1/2023/TBC-102-END-2023.pdf"
                     }
                   ],
                   "practical": []

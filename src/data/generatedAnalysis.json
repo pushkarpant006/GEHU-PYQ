@@ -1,140 +1,111 @@
 {
   "btech/sem-1/tch-101/theory": {
-    "papersAnalyzed": 2,
+    "papersAnalyzed": 3,
     "yearsAnalyzed": [
+      2025,
       2024,
       2023
     ],
-    "summary": "Engineering Chemistry papers follow a consistent 5-unit structure covering chemical bonding/MOT, water softening and hardness numericals, polymers, fuels with bomb calorimeter calculations, and electrochemistry/corrosion.",
+    "summary": "Engineering Chemistry repeats the exact same 5-unit structure across all 3 years: bonding/MOT, water softening & hardness/lime-soda numericals, polymers, fuels/biogas/bomb calorimeter numericals, and electrochemistry/corrosion.",
     "topics": [
       {
-        "topic": "Water Treatment, Hardness Numericals & Boiler Troubles",
+        "topic": "Water Treatment, Hardness/Lime-Soda Numericals & Boiler Troubles",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
+          2025,
           2024,
           2023
         ],
-        "questionCount": 6,
+        "questionCount": 9,
         "subtopics": [
-          "Temporary and permanent hardness calculations in ppm",
-          "Ion exchange and zeolite water-softening processes",
-          "Scale and sludge formation, boiler feed water, reverse osmosis, and Calgon conditioning"
+          "Temporary/permanent hardness and lime-soda requirement numericals",
+          "Ion exchange and zeolite water-softening processes with reactions",
+          "Boiler troubles (scale and sludge formation), reverse osmosis, and Calgon conditioning"
         ],
         "sampleQuestions": [
-          "Describe the ion exchange process for water softening with the help of proper chemical reactions.",
-          "Calculate the temporary and permanent hardness of a water sample containing Ca(HCO3)2, MgSO4, CaSO4, and CaCl2."
+          "Discuss the ion exchange process for water softening with the help of proper chemical reactions.",
+          "What are the disadvantages of hard water in terms of boiler troubles? Discuss scale and sludge formation and removal methods."
         ]
       },
       {
         "topic": "Polymers, Properties & Industrial Applications",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
+          2025,
           2024,
           2023
         ],
-        "questionCount": 6,
+        "questionCount": 9,
         "subtopics": [
-          "Thermoplastic vs. thermosetting polymers and monomer functionality",
-          "Conducting and biodegradable polymers",
-          "Preparation, properties, and uses of Bakelite, Nylon-6,6, and PET"
+          "Thermoplastic vs. thermosetting polymers",
+          "Conducting polymers and biodegradable polymers",
+          "Preparation, properties, and uses of Bakelite, PVC, Nylon-6,6, and PET"
         ],
         "sampleQuestions": [
-          "Differentiate between thermoplastic and thermosetting polymers. Write the preparation, properties, and uses of Bakelite.",
-          "Explain conducting polymers with their types and applications."
+          "Differentiate between thermoplastic and thermosetting polymers. Explain the preparation, properties, and uses of Bakelite.",
+          "Write detailed notes on conducting polymers with applications and biodegradable polymers."
         ]
       },
       {
         "topic": "Fuels, Biogas & Bomb Calorimeter Numericals",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
+          2025,
           2024,
           2023
         ],
-        "questionCount": 6,
+        "questionCount": 9,
         "subtopics": [
-          "High (gross) and low (net) calorific value calculations using bomb calorimeter",
-          "Biogas components and construction/working of a biogas plant",
-          "Characteristics of a good fuel, biomass, CNG, and LPG"
+          "GCV (HCV) and NCV (LCV) bomb calorimeter numericals",
+          "Biogas components and working of a biogas plant with diagram",
+          "Classification and characteristics of a good fuel"
         ],
         "sampleQuestions": [
-          "Define gross and net calorific value of a fuel and calculate HCV and LCV from bomb calorimeter experimental data.",
-          "What are the major components of biogas? Explain the construction and working of a biogas plant with a neat diagram."
+          "Define GCV and NCV of a fuel and calculate HCV and LCV from bomb calorimeter experimental data.",
+          "Explain the working of a biogas plant with a neat and clean diagram and list major biogas components."
         ]
       },
       {
         "topic": "Chemical Bonding, Hydrogen Bonding & Molecular Orbital Theory",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
+          2025,
           2024,
           2023
         ],
-        "questionCount": 5,
+        "questionCount": 8,
         "subtopics": [
-          "Hydrogen bonding conditions, types, and effect on volatility/boiling point",
-          "MOT diagrams, bond order, and magnetic nature (HF, N2)",
-          "Metallic bonding and band theory of metals"
+          "Hydrogen bonding types, conditions, and why acetone is more volatile than alcohol",
+          "MOT diagrams, bond order, and magnetic nature (HF, NO, N2 species)",
+          "Metallic bonding, band theory of metals, and nanomaterials"
         ],
         "sampleQuestions": [
-          "What are the conditions for hydrogen bond formation? Discuss different types of hydrogen bonding and explain why acetone is more volatile than alcohol.",
-          "Draw the MOT diagram of the HF molecule and report its bond order and magnetic nature."
+          "Discuss hydrogen bonding with its types and explain why acetone is more volatile than alcohol.",
+          "Draw the MOT diagram of the NO/HF molecule and arrange N2, N2+, N2-, and N2^2- in order of stability."
         ]
       },
       {
-        "topic": "Electrochemistry, Nernst Equation & Electrochemical Cells",
+        "topic": "Electrochemistry, Nernst Equation & Corrosion",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
+          2025,
           2024,
           2023
         ],
-        "questionCount": 4,
+        "questionCount": 9,
         "subtopics": [
-          "Electrode potential, factors affecting it, and redox reactions for cell EMF",
-          "Cell potential numerical calculations and half-cell reactions",
-          "Concentration cells and fuel cells"
+          "Electrode potential, concentration cells, and fuel cells",
+          "Cell potential (EMF) numerical calculations using Nernst equation",
+          "Electrochemical theory and mechanism of corrosion"
         ],
         "sampleQuestions": [
-          "Define and calculate the cell potential of Cu(s)/Cu2+(0.01M)//Ag+(0.1M)/Ag(s) at 25°C and write the half-cell reactions.",
-          "Describe electrode potential and discuss the factors affecting it. How is a redox reaction responsible for cell EMF?"
-        ]
-      },
-      {
-        "topic": "Corrosion & Electrochemical Theory",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2024,
-          2023
-        ],
-        "questionCount": 2,
-        "subtopics": [
-          "Definition and mechanism of electrochemical corrosion",
-          "Anodic and cathodic reactions in corrosion"
-        ],
-        "sampleQuestions": [
-          "What do you understand by corrosion? Explain it with the help of the electrochemical theory of corrosion."
-        ]
-      },
-      {
-        "topic": "Nanomaterials & Spectroscopy Applications",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2024,
-          2023
-        ],
-        "questionCount": 2,
-        "subtopics": [
-          "Short notes on nanomaterials",
-          "Applications of spectroscopy"
-        ],
-        "sampleQuestions": [
-          "Write a short note on nanomaterials.",
-          "Write a short note on applications of spectroscopy."
+          "Calculate the cell potential of Cr(s)/Cr3+(0.1M)//Fe2+(0.01M)/Fe(s) given standard electrode potentials.",
+          "Define corrosion and explain its mechanism with the help of the electrochemical theory of corrosion."
         ]
       }
     ]
@@ -932,121 +903,107 @@
     ]
   },
   "btech/sem-1/thu-101/theory": {
-    "papersAnalyzed": 2,
+    "papersAnalyzed": 3,
     "yearsAnalyzed": [
       2025,
-      2024
+      2024,
+      2023
     ],
-    "summary": "Professional Communication follows a very stable structure combining applied English grammar (tenses, subject-verb agreement, passive voice, error spotting) with workplace communication skills (report writing, presentation/PPT skills, reading, and essays/anecdotes).",
+    "summary": "Professional Communication consistently tests English grammar (tenses, subject-verb agreement, passive voice, Indianisms, error spotting), vocabulary (synonyms/antonyms), and workplace communication (communication process, reading, presentation, and formal report writing).",
     "topics": [
       {
-        "topic": "Tenses, Verb Usage & Error Spotting",
+        "topic": "Tenses, Verb Usage & Grammar Error Spotting",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
           2025,
-          2024
+          2024,
+          2023
+        ],
+        "questionCount": 11,
+        "subtopics": [
+          "Identifying tenses and filling correct verb forms in sentences",
+          "Error spotting based on parts of speech, prepositions, and tense usage",
+          "Subject-verb agreement and active-to-passive voice conversion"
+        ],
+        "sampleQuestions": [
+          "Find out the common error on the basis of parts of speech/tenses and correct each sentence.",
+          "Fill in the blanks with the correct form of the verb given in brackets."
+        ]
+      },
+      {
+        "topic": "Reading Skills, Essays & Book Reviews",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
         ],
         "questionCount": 7,
         "subtopics": [
-          "Filling correct verb forms in context and tense identification",
-          "Spotting and correcting tense/agreement errors in sentences",
-          "Composing stories or sentences in specified tenses"
-        ],
-        "sampleQuestions": [
-          "Spot the error in the given sentences and rewrite them correctly on the basis of tenses.",
-          "Fill in the blanks with the correct form of the verb given in brackets across ten sentences."
-        ]
-      },
-      {
-        "topic": "Reading Skills & Book/Essay Analysis",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2025,
-          2024
-        ],
-        "questionCount": 6,
-        "subtopics": [
-          "Definition, objectives, and types of reading (skimming, scanning, intensive, extensive)",
-          "Book review and chapter/moral elucidation",
-          "Essay on 'What is Science' by Meghnad Saha"
+          "Types of reading (skimming, scanning, intensive, extensive)",
+          "Book review and thematic essays (including 'What is Science')"
         ],
         "sampleQuestions": [
           "Define reading skills and explain the different types of reading with examples.",
-          "Write a review on any book of your choice or write a 200-word essay on 'What is Science' by Meghnad Saha."
+          "Write a review on any book of your choice or write an essay on 'What is Science' by Meghnad Saha."
         ]
       },
       {
-        "topic": "Presentation Skills & PowerPoint Design",
+        "topic": "Presentation Skills & Formal Report Writing",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
           2025,
-          2024
+          2024,
+          2023
+        ],
+        "questionCount": 9,
+        "subtopics": [
+          "Guidelines for effective presentations and PowerPoint dos and don'ts",
+          "Structure and characteristics of a formal report and drafting event reports"
+        ],
+        "sampleQuestions": [
+          "Discuss the key guidelines of presentation skills and major dos and don'ts while preparing PowerPoint slides.",
+          "Define report writing, describe the structure of a formal report, and draft a report on a college event."
+        ]
+      },
+      {
+        "topic": "Vocabulary, Synonyms, Antonyms & Indianisms",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2024,
+          2023
         ],
         "questionCount": 5,
         "subtopics": [
-          "Significance, types, and delivery guidelines for effective presentations",
-          "PowerPoint presentation definition and major dos and don'ts"
+          "Synonyms and antonyms of advanced academic/business vocabulary",
+          "Rectifying common Indianisms into standard English"
         ],
         "sampleQuestions": [
-          "Discuss the key guidelines of presentation skills with tips to deliver an effective presentation.",
-          "Define a PowerPoint presentation and describe the major dos and don'ts while preparing slides."
+          "Rewrite the given sentences omitting the errors of Indianism (e.g., 'I gave my history exam yesterday').",
+          "Write an antonym and synonym for each of the given vocabulary words."
         ]
       },
       {
-        "topic": "Creative, Thematic & Anecdotal Writing",
+        "topic": "Communication Process & Creative/Thematic Writing",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
           2025,
-          2024
+          2024,
+          2023
         ],
-        "questionCount": 5,
+        "questionCount": 6,
         "subtopics": [
-          "Reflective paragraphs and thematic compositions (teamwork, dreams, gifting culture)",
-          "Personal anecdote writing from school/life experiences"
+          "Definition and step-by-step process of communication",
+          "Thematic paragraphs and personal anecdotes"
         ],
         "sampleQuestions": [
-          "Compose a 200–250 word piece on the theme 'There is no I in Teamwork' or 'The Gifting Culture'.",
-          "Describe a personal anecdote where something went wrong but turned out funny later."
-        ]
-      },
-      {
-        "topic": "Subject-Verb Agreement & Passive Voice Transformation",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2025,
-          2024
-        ],
-        "questionCount": 4,
-        "subtopics": [
-          "Selecting singular/plural verbs in complex subject structures",
-          "Converting active declarative, interrogative, modal, and imperative sentences to passive voice"
-        ],
-        "sampleQuestions": [
-          "Choose the correct verb option for each sentence based on subject-verb agreement rules.",
-          "Change the given active-voice sentences (including interrogatives and modals) into passive voice."
-        ]
-      },
-      {
-        "topic": "Formal Report Writing",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2025,
-          2024
-        ],
-        "questionCount": 3,
-        "subtopics": [
-          "Characteristics and structure of a formal report",
-          "Drafting event/cultural festival reports for management or HoD"
-        ],
-        "sampleQuestions": [
-          "Define report writing by highlighting its main characteristics and describe the structure of a formal report.",
-          "As Cultural Secretary, write a formal report to your Head of Department on a week-long Music and Dance festival organized by your institution."
+          "What do you mean by communication? Discuss the process of communication in detail.",
+          "Compose a 200-250 word paragraph on a given theme or narrate a personal anecdote."
         ]
       }
     ]
@@ -1446,138 +1403,126 @@
     ]
   },
   "btech/sem-3/tcs-302/theory": {
-    "papersAnalyzed": 2,
+    "papersAnalyzed": 3,
     "yearsAnalyzed": [
       2025,
-      2024
+      2024,
+      2023
     ],
-    "summary": "Data Structures with C focuses heavily on practical algorithm tracing and C implementations for linked lists, balanced/search trees (BST, AVL, B-tree), graph algorithms (BFS, Dijkstra, MST), hashing, Huffman coding, and merge sort.",
+    "summary": "Data Structures with C focuses heavily across all three years on tree structures (BST, AVL, B/B+, threaded/expression trees), graph algorithms (BFS, Dijkstra, Kruskal's MST), C linked-list coding, sorting, and hashing.",
     "topics": [
       {
-        "topic": "Trees: BST, AVL, B/B+ Trees & Expression Trees",
+        "topic": "Trees: BST, AVL, B/B+ Trees, Threaded & Expression Trees",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
           2025,
-          2024
+          2024,
+          2023
         ],
-        "questionCount": 7,
+        "questionCount": 12,
         "subtopics": [
-          "AVL tree insertion, rotations, and height-balanced reconstruction",
-          "BST creation, node deletion, and structural counting functions in C",
-          "Multi-way search trees / B-trees (order 3/4), B+ trees, and expression trees"
+          "BST creation, node deletion, and C functions to count/traverse nodes",
+          "AVL tree construction, rotations, and threaded binary trees",
+          "Multi-way search trees (B-tree / B+ tree construction) and expression trees"
         ],
         "sampleQuestions": [
-          "Write an algorithm to delete a node from a binary search tree and illustrate it on a given tree.",
-          "Explain B and B+ trees, and construct a balanced multi-way search tree / B-tree from a given key insertion sequence."
+          "What is a Binary Search Tree? Write a C function to create a BST and count nodes having a left child only.",
+          "Draw an AVL tree and a B-tree of order 3 for the given key insertion sequences."
         ]
       },
       {
-        "topic": "Graph Representation, Traversals, Shortest Paths & MST",
+        "topic": "Graph Algorithms: Traversal, Dijkstra's & Minimum Spanning Tree",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
           2025,
-          2024
+          2024,
+          2023
         ],
-        "questionCount": 7,
+        "questionCount": 10,
         "subtopics": [
-          "Shortest-hop path finding using Breadth-First Search (BFS)",
+          "Graph representations (adjacency/linked) and BFS minimum-hop traversal",
           "Dijkstra's single-source shortest path tracing",
-          "Minimum Spanning Tree (Kruskal's/Prim's) and weighted graph representation in C"
+          "Minimum Spanning Tree using Kruskal's/Prim's algorithm"
         ],
         "sampleQuestions": [
-          "Name and apply the graph traversal technique on the given graph to find a path with the minimum number of intermediate nodes.",
-          "Apply Dijkstra's algorithm to find the shortest path from source vertex A to all other vertices in the given weighted graph."
+          "Find the minimal spanning tree from the given weighted graph using Kruskal's algorithm (show all steps).",
+          "Using Dijkstra's algorithm, find the shortest distance from source vertex A to all remaining vertices."
         ]
       },
       {
-        "topic": "Singly & Circular Linked List Operations in C",
+        "topic": "Singly & Circular Linked List C Functions",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
           2025,
-          2024
+          2024,
+          2023
+        ],
+        "questionCount": 8,
+        "subtopics": [
+          "Searching, deleting nodes, and removing duplicates in singly linked lists",
+          "Rearranging even/odd nodes, merging sorted lists, and circular linked list counting/splitting"
+        ],
+        "sampleQuestions": [
+          "Write a C function to search for a number in a singly linked list and delete that node if found, or remove duplicate nodes.",
+          "Write a C function to count total nodes in a circular linked list or merge two sorted singly linked lists."
+        ]
+      },
+      {
+        "topic": "Sorting, Heaps & File Organization",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
         ],
         "questionCount": 5,
         "subtopics": [
-          "Node insertion/deletion (even-value deletion, before first/last node)",
-          "Rearranging even-positioned and odd-positioned nodes, finding Nth node from end",
-          "Merging two sorted singly linked lists and splitting a circular linked list"
+          "Selection sort on strings, Merge Sort tracing, and Min-Heap creation in C",
+          "Sequential and index-sequential file organization"
         ],
         "sampleQuestions": [
-          "Write a C function to rearrange a singly linked list so that all even-positioned nodes appear first followed by odd-positioned nodes while maintaining relative order.",
-          "Write a C function to merge two sorted singly linked lists into a third linked list."
+          "Explain sorting and its types, and write a C function to sort strings using Selection Sort or trace Merge Sort.",
+          "Explain sequential file organization and index-sequential file organization with examples."
         ]
       },
       {
-        "topic": "Sorting Algorithms & Heaps",
+        "topic": "Hashing & Collision Resolution (Linear Probing)",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
           2025,
-          2024
+          2024,
+          2023
         ],
         "questionCount": 3,
         "subtopics": [
-          "Step-by-step tracing of Merge Sort on an integer list",
-          "C function to construct a Min-Heap one key at a time and worst-case complexity"
+          "Hash collision explanation with example",
+          "Inserting keys into a fixed-size hash table using linear probing"
         ],
         "sampleQuestions": [
-          "Apply Merge Sort to the given sequence of integers and show the intermediate sorting steps.",
-          "Write a C function to create a Min-Heap inserting one key at a time and state its worst-case time complexity."
+          "Explain hash collision with an example and insert the given keys into a hash table of size 10/12 using linear probing."
         ]
       },
       {
-        "topic": "Hashing & Collision Resolution",
+        "topic": "Huffman Coding & Stack Expression Evaluation",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 2 of 3 papers",
         "years": [
           2025,
           2024
         ],
-        "questionCount": 2,
+        "questionCount": 4,
         "subtopics": [
-          "Hash collision concepts with examples",
-          "Linear probing with division-remainder hashing into a fixed-size table"
+          "Huffman tree construction and binary prefix coding",
+          "Infix-to-postfix conversion and postfix evaluation using stacks"
         ],
         "sampleQuestions": [
-          "Explain hash collision with an example and insert the given keys into a hash table of size 12 using remainder division and linear probing."
-        ]
-      },
-      {
-        "topic": "Huffman Coding & Data Compression",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2025,
-          2024
-        ],
-        "questionCount": 2,
-        "subtopics": [
-          "Constructing Huffman trees from character frequencies",
-          "Generating binary prefix codes and computing minimum weighted path length"
-        ],
-        "sampleQuestions": [
-          "Apply Huffman's algorithm to compress the given character sequence, generate binary codes, and find the minimum weighted path length."
-        ]
-      },
-      {
-        "topic": "Stacks & Expression Conversion / Evaluation",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2025,
-          2024
-        ],
-        "questionCount": 2,
-        "subtopics": [
-          "Infix-to-postfix conversion using a stack",
-          "Postfix expression evaluation showing all stack steps"
-        ],
-        "sampleQuestions": [
-          "Evaluate the given postfix expression using a stack and show all intermediate steps.",
-          "Convert the given infix expression into postfix form using a stack."
+          "Apply Huffman's algorithm to compress a character sequence and compute minimum weighted path length.",
+          "Convert an infix expression to postfix form and evaluate a postfix expression using a stack."
         ]
       }
     ]
@@ -2724,140 +2669,129 @@
     ]
   },
   "btech/sem-5/tcs-502/theory": {
-    "papersAnalyzed": 2,
+    "papersAnalyzed": 3,
     "yearsAnalyzed": [
       2025,
+      2024,
       2023
     ],
-    "summary": "Operating Systems blends conceptual OS internals (process states, deadlocks, virtual memory, file systems) with heavy numerical problem-solving in CPU scheduling, Banker's algorithm, paging/TLB, page replacement, and disk scheduling.",
+    "summary": "Operating Systems consistently combines OS architecture concepts (booting, system calls, fork() tracing, privileged instructions) with numerical problems on CPU scheduling, synchronization, deadlocks/RAG, paging/page replacement, and disk scheduling.",
     "topics": [
       {
-        "topic": "OS Fundamentals, System Calls, Interrupts & System Performance",
+        "topic": "OS Internals, System Calls, fork() & Privileged Instructions",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
           2025,
+          2024,
           2023
         ],
-        "questionCount": 7,
+        "questionCount": 10,
         "subtopics": [
-          "OS categories (Batch, Real-Time) and system call lifecycle / blocking vs. non-blocking",
-          "Interrupt handling, context-switch overhead, spooling, and buffering",
-          "IPC models and CPU vs. I/O bound throughput calculations"
+          "System call lifecycle, booting sequence, and privileged vs non-privileged instructions",
+          "Tracing fork() process creation trees and output",
+          "Batch/Real-Time OS, interrupts, and IPC models"
         ],
         "sampleQuestions": [
-          "Describe the use of system calls and explain the lifecycle of a system call from user mode to kernel mode.",
-          "Differentiate between batch processing and real-time processing systems, and compare the two models of inter-process communication."
+          "What is the purpose of system calls? Trace a given C program containing multiple fork() calls to find child processes and output.",
+          "Discuss the booting process sequence and identify which instructions must be privileged."
         ]
       },
       {
-        "topic": "Process States & CPU Scheduling Algorithms",
+        "topic": "CPU Scheduling Algorithms & Process States",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
           2025,
+          2024,
           2023
         ],
-        "questionCount": 6,
+        "questionCount": 8,
         "subtopics": [
-          "Process vs. program, process state transition diagrams, and schedulers",
-          "FCFS and SRTF Gantt charts and average turnaround time calculations",
-          "Starvation and dynamically changing priority scheduling"
+          "Preemptive vs non-preemptive priority scheduling turnaround time calculations",
+          "FCFS, SRTF, and overlapped I/O CPU idle-time numericals",
+          "Process state diagrams and starvation"
         ],
         "sampleQuestions": [
-          "Compute average turnaround time and draw Gantt charts for a process table using FCFS and SRTF scheduling.",
-          "Explain process state transitions and discuss starvation in CPU scheduling algorithms."
+          "Compare turnaround times of processes using preemptive and non-preemptive priority scheduling.",
+          "Draw Gantt charts and compute average turnaround time using FCFS and SRTF scheduling."
         ]
       },
       {
-        "topic": "Memory Management, Paging, TLB, Page Replacement & Thrashing",
+        "topic": "Memory Management, Paging, Allocation & Page Replacement",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
           2025,
+          2024,
           2023
         ],
-        "questionCount": 6,
+        "questionCount": 9,
         "subtopics": [
-          "Contiguous allocation (First/Best/Worst Fit), paging vs. segmentation",
-          "Single-level paging address formats, TLB, and effective memory access time",
-          "FIFO, LRU, Optimal page replacement faults/hit ratio and thrashing"
+          "FIFO, LRU, and Optimal page replacement page-fault calculations",
+          "First Fit / Best Fit / Worst Fit allocation and internal vs external fragmentation",
+          "Segmented paging, TLB effective access time, and thrashing"
         ],
         "sampleQuestions": [
-          "Calculate the number of page faults and hit ratio for the given reference string using FIFO, LRU, and Optimal page replacement.",
-          "Explain TLB with a diagram and compute TLB access time given hit ratio and effective memory access time."
-        ]
-      },
-      {
-        "topic": "File Systems, Allocation Methods & Linux Shell",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2025,
-          2023
-        ],
-        "questionCount": 5,
-        "subtopics": [
-          "Linked allocation corruption impact and FAT size/block calculations",
-          "File access methods and Linux VFS / kernel support for multiple file systems",
-          "Linux commands (ls, umask, chmod, chown) and shell scripting"
-        ],
-        "sampleQuestions": [
-          "Given disk capacity, block size, and pointer size, calculate FAT entries, FAT size, blocks needed, and maximum file size.",
-          "Write a shell script to check whether a file exists and whether it is readable, writable, or both."
-        ]
-      },
-      {
-        "topic": "Deadlocks & Banker's Algorithm",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2025,
-          2023
-        ],
-        "questionCount": 3,
-        "subtopics": [
-          "Four necessary conditions for deadlock and Resource Allocation Graphs",
-          "Safety check and safe-sequence detection using Banker's algorithm"
-        ],
-        "sampleQuestions": [
-          "Explain the conditions that lead to deadlock and show how a Resource Allocation Graph represents or detects it.",
-          "Using Banker's algorithm, determine whether given system snapshots are safe or unsafe and find safe sequences."
-        ]
-      },
-      {
-        "topic": "Disk Scheduling Algorithms & Disk Structure",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2025,
-          2023
-        ],
-        "questionCount": 3,
-        "subtopics": [
-          "Total head movement calculations for FCFS, SSTF, SCAN, LOOK, and C-SCAN",
-          "Physical disk structure diagram"
-        ],
-        "sampleQuestions": [
-          "Calculate the total disk arm head movement (in cylinders) for the given request queue using FCFS, SSTF, SCAN, LOOK, and C-SCAN."
+          "Calculate the number of page faults for the given page reference string using LRU and Optimal replacement.",
+          "Trace First Fit and Best Fit memory allocation policies and explain internal vs external fragmentation."
         ]
       },
       {
         "topic": "Process Synchronization (Peterson's & Semaphores)",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
           2025,
+          2024,
           2023
         ],
-        "questionCount": 2,
+        "questionCount": 4,
         "subtopics": [
-          "Peterson's two-process critical section solution",
-          "Tracing concurrent processes synchronized via binary semaphores"
+          "Critical section requirements and limitations of Peterson's solution",
+          "Producer-consumer semaphore bug detection and concurrent trace problems"
         ],
         "sampleQuestions": [
-          "Demonstrate the working of Peterson's algorithm for two processes.",
-          "Trace a three-process program using binary semaphores to determine how many times an output is printed."
+          "What are the necessary conditions for a critical section solution? Identify and fix a bug in a given producer-consumer semaphore solution.",
+          "Demonstrate Peterson's algorithm for two processes and trace semaphore-synchronized output."
+        ]
+      },
+      {
+        "topic": "Deadlocks, Resource Allocation Graphs & Banker's Algorithm",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 5,
+        "subtopics": [
+          "Resource Allocation Graph deadlock detection and safe-sequence finding",
+          "Deadlock/starvation analysis under custom resource preemption policies and Banker's safety check"
+        ],
+        "sampleQuestions": [
+          "Analyze the given Resource Allocation Graph to check whether the system is in a deadlock state or find a safe sequence.",
+          "Using Banker's algorithm, determine whether system snapshots are safe or unsafe."
+        ]
+      },
+      {
+        "topic": "Disk Scheduling & File Allocation Schemes",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 9,
+        "subtopics": [
+          "FCFS, SSTF, SCAN, LOOK, and C-SCAN disk head movement numericals",
+          "Contiguous, linked, indexed, and multilevel file allocation schemes and FAT calculations"
+        ],
+        "sampleQuestions": [
+          "Show disk head movement and calculate total head movements using FCFS, SSTF, and C-SCAN scheduling.",
+          "Discuss contiguous, linked, indexed, and multilevel indexing file allocation schemes."
         ]
       }
     ]
@@ -4352,96 +4286,98 @@
     ]
   },
   "btech/sem-5/xcs-501/theory": {
-    "papersAnalyzed": 1,
+    "papersAnalyzed": 2,
     "yearsAnalyzed": [
       2023
     ],
-    "summary": "Career Skills (XCS-501 Set B, partially excerpted in the digest) tests critical/logical reasoning arguments alongside quantitative aptitude problems on compound/simple interest, profit/loss/discount, and Venn-diagram percentages.",
+    "summary": "Both 2023 Career Skills (XCS-500/501) 100-MCQ papers heavily test quantitative aptitude (profit/loss/discount, simple & compound interest, percentages, averages, ages, divisibility/remainders) alongside verbal reasoning and sentence correction.",
     "topics": [
       {
-        "topic": "Simple Interest & Compound Interest",
+        "topic": "Profit, Loss, Mark-up & Discount Calculations",
         "priority": "High",
-        "frequencyLabel": "Core topic (1 paper)",
+        "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2023
         ],
-        "questionCount": 6,
+        "questionCount": 10,
         "subtopics": [
-          "Finding rate of interest from consecutive-year SI/CI amounts",
-          "Multi-year compound growth and SI-to-CI conversions",
-          "Finding principal from the 2-year difference between CI and SI"
+          "Dishonest shopkeeper weight vs mark-up profit percentage",
+          "Equating CP of M items to SP of N items and successive/buy-get-free discounts",
+          "Comparing profit margins across selling prices"
         ],
         "sampleQuestions": [
-          "The difference between simple interest and compound interest on a sum for 2 years at 15% is Rs. 180; find the principal.",
-          "A sum of money invested at compound interest amounts to Rs. 1,600 in 3 years and Rs. 1,760 in 4 years; find the annual rate of interest."
+          "A shopkeeper sells goods at a 25% mark-up and uses an 800g weight instead of 1000g; find overall profit or loss percentage.",
+          "The cost price of 20 articles equals the selling price of 18 articles; find the gain percentage."
         ]
       },
       {
-        "topic": "Profit, Loss & Discount Calculations",
+        "topic": "Simple Interest & Compound Interest",
         "priority": "High",
-        "frequencyLabel": "Core topic (1 paper)",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2023
+        ],
+        "questionCount": 9,
+        "subtopics": [
+          "2-year CI minus SI difference problems",
+          "Doubling/multiplying money over years under SI and CI",
+          "Rate of interest from consecutive-year CI amounts"
+        ],
+        "sampleQuestions": [
+          "Find the difference between compound interest and simple interest on Rs. 5,000 at 8% p.a. for 2 years.",
+          "If a sum becomes 4 times in 7 years at CI, in how many years will it become 16 times itself?"
+        ]
+      },
+      {
+        "topic": "Averages, Ratios, Percentages & Ages",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
+        "years": [
+          2023
+        ],
+        "questionCount": 11,
+        "subtopics": [
+          "Weighted averages, replacement in groups, and income/expenditure/savings percentage shifts",
+          "Past/present/future age ratio equations",
+          "Two-set Venn diagram percentage problems"
+        ],
+        "sampleQuestions": [
+          "A man spends 80% of his income; his income rises by 20% and expenditure by 10%. Find the percentage increase in savings.",
+          "Eight years ago a father's age was three times his son's; today it is 2.5 times. Find their age ratio after 8 years."
+        ]
+      },
+      {
+        "topic": "Number Systems, Divisibility & Remainders",
+        "priority": "Medium",
+        "frequencyLabel": "Asked in 1 of 2 papers",
         "years": [
           2023
         ],
         "questionCount": 4,
         "subtopics": [
-          "Profit/loss percentage from cost price vs. selling price ratios",
-          "Equating cost price of M items to selling price of N items",
-          "Comparing percentage discounts across two articles"
+          "Smallest N-digit numbers satisfying dual remainder conditions",
+          "Counting numbers divisible by A or B in a range and digit-interchange properties"
         ],
         "sampleQuestions": [
-          "The cost price of 20 articles is equal to the selling price of 18 articles; find the gain percentage.",
-          "The percent profit when an article is sold for Rs. 630 is twice that when sold for Rs. 470; find the cost price."
+          "How many numbers from 1 to 250 are divisible by either 4 or 5?",
+          "Find the smallest 4-digit number giving remainders 3 and 7 when divided by 5 and 9."
         ]
       },
       {
-        "topic": "Argument Evaluation & Boldface Analysis",
-        "priority": "Core",
-        "frequencyLabel": "Core topic (1 paper)",
+        "topic": "Verbal Ability, Critical Reasoning & Grammar",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 2 papers",
         "years": [
           2023
         ],
-        "questionCount": 2,
+        "questionCount": 5,
         "subtopics": [
-          "Determining how a second speaker's remark reinforces or modifies an argument",
-          "Analyzing the logical role of boldface portions in a scientific passage"
+          "Subject-verb agreement and sentence improvement MCQs",
+          "Evaluating arguments, boldface roles, and logical fallacies"
         ],
         "sampleQuestions": [
-          "Identify how a second speaker's evidence reinforces or qualifies an initial claim about carbon emissions.",
-          "Determine the logical relationship between two boldfaced statements in a scientific explanation."
-        ]
-      },
-      {
-        "topic": "Logical Fallacies & Argument Defense",
-        "priority": "Core",
-        "frequencyLabel": "Core topic (1 paper)",
-        "years": [
-          2023
-        ],
-        "questionCount": 2,
-        "subtopics": [
-          "Exposing probability/gambler's fallacy in independent trials",
-          "Selecting evidence that best defends an organization against a statistical charge"
-        ],
-        "sampleQuestions": [
-          "Identify the observation that reveals the logical fallacy in betting against a streak on a fair roulette wheel.",
-          "Select the statement that best defends a company against workplace discrimination statistics."
-        ]
-      },
-      {
-        "topic": "Set Theory & Percentage Applications",
-        "priority": "Core",
-        "frequencyLabel": "Core topic (1 paper)",
-        "years": [
-          2023
-        ],
-        "questionCount": 1,
-        "subtopics": [
-          "Two-set Venn diagram union and intersection percentage problems",
-          "Converting percentage distributions into absolute counts"
-        ],
-        "sampleQuestions": [
-          "In a school, 35% play only football, 25% play only cricket, and 20% play neither; find the number playing both."
+          "Choose the grammatically correct sentence improvement regarding subject-verb agreement and parallelism.",
+          "Identify how a second speaker's evidence reinforces or exposes a fallacy in an argument."
         ]
       }
     ]
@@ -8291,126 +8227,130 @@
     ]
   },
   "bca/sem-1/tbc-102/theory": {
-    "papersAnalyzed": 2,
+    "papersAnalyzed": 3,
     "yearsAnalyzed": [
       2025,
-      2024
+      2024,
+      2023
     ],
-    "summary": "Core C programming concepts repeat heavily across both papers, with major emphasis on loops and conditionals, functions and parameter passing, arrays/sorting, and storage classes/dynamic memory.",
+    "summary": "Core C programming concepts repeat heavily across all three years, with strong emphasis on loops and operators, functions and recursion, arrays/matrices, storage classes, structures, and file handling.",
     "topics": [
-      {
-        "topic": "Control Statements & Loops",
-        "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
-        "years": [
-          2025,
-          2024
-        ],
-        "questionCount": 7,
-        "subtopics": [
-          "Conditional statements (if-else, switch, ternary operator)",
-          "for, while, and do-while loops (entry vs exit controlled)",
-          "Jump statements (break and continue)",
-          "Programs for leap year, multiplication table, number reversal, and natural number sum"
-        ],
-        "sampleQuestions": [
-          "Explain different types of loops in C. Differentiate between entry-controlled and exit-controlled loops with examples.",
-          "Explain the syntax and usage of the ternary operator (? :) in C and write a program to check whether a given year is a leap year."
-        ]
-      },
       {
         "topic": "Functions, Parameter Passing & Recursion",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
           2025,
-          2024
+          2024,
+          2023
         ],
-        "questionCount": 6,
+        "questionCount": 9,
         "subtopics": [
-          "Function declaration, definition, types, and calling",
-          "Call by value vs call by reference/address",
-          "Passing arrays to functions",
-          "Recursion (factorial program)"
+          "Function declaration, prototype, definition, and calling",
+          "Call by value vs call by reference with pointer examples",
+          "Passing arrays to functions and recursive factorial programs"
         ],
         "sampleQuestions": [
-          "Write a C program to demonstrate call by value and call by reference using functions.",
-          "Explain the concept of Recursion by writing a program to find the factorial of a number using recursion."
+          "Explain call by value and call by reference using pointers with a suitable C example.",
+          "Explain the concept of recursion and write a C program to find the factorial of a number using recursion."
         ]
       },
       {
-        "topic": "C Program Structure, Operators & Preprocessor",
+        "topic": "Control Statements, Loops & Pattern Programs",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
           2025,
-          2024
+          2024,
+          2023
         ],
-        "questionCount": 5,
+        "questionCount": 9,
         "subtopics": [
-          "Structure and compilation lifecycle of a C program",
-          "Operators and implicit vs explicit type conversion",
-          "Preprocessor directives (#define, #include) and macros"
+          "Entry-controlled vs exit-controlled loops (for, while, do-while)",
+          "Conditional branching (if-else, switch, ternary operator) and break/continue",
+          "Series sum, leap year, number reversal, and star/pattern printing programs"
         ],
         "sampleQuestions": [
-          "Explain type conversion in C. Differentiate between implicit and explicit conversions with examples.",
-          "What are preprocessor directives in C? Why and when do we use #define and #include directives?"
+          "Explain different types of loops in C and differentiate between entry-controlled and exit-controlled loops.",
+          "Write a C program to find the sum of the series 1^2 + 2^2 + 3^2 + ... + n^2 or print a given pattern."
+        ]
+      },
+      {
+        "topic": "C Fundamentals, Operators & Preprocessor Directives",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 3 papers",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 9,
+        "subtopics": [
+          "Structured programming approach, syntax vs logical errors, and compiler vs interpreter",
+          "Operator precedence, associativity, bitwise operators, and type conversion",
+          "Preprocessor directives (#define, #include, macros, conditional compilation)"
+        ],
+        "sampleQuestions": [
+          "What do you mean by operator precedence and associativity? Also explain the use of bitwise operators.",
+          "Write short notes on preprocessor directives: macros, file inclusion (#include), and conditional compilation."
         ]
       },
       {
         "topic": "Arrays, Sorting & Matrix Operations",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
           2025,
-          2024
+          2024,
+          2023
         ],
-        "questionCount": 4,
+        "questionCount": 6,
         "subtopics": [
-          "1D and multidimensional array declaration and initialization",
-          "Sorting algorithms (Bubble Sort and Insertion Sort)",
-          "Matrix multiplication program"
+          "1D/2D array declaration, advantages, and limitations",
+          "Matrix addition and multiplication programs",
+          "Sorting algorithms (Bubble Sort and Insertion Sort)"
         ],
         "sampleQuestions": [
-          "Explain how a 1D array is declared, initialized, and accessed in C. Also write a program to implement insertion sort.",
-          "Write a C program to sort an array of integers using the Bubble Sort algorithm."
+          "What is an array in C? Explain its advantages and limitations, and write a program to find the sum of array elements.",
+          "Write a C program to perform addition/multiplication of 3x3 matrices or implement insertion/bubble sort."
+        ]
+      },
+      {
+        "topic": "Structures, Unions, Strings & File Handling",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 3 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 7,
+        "subtopics": [
+          "Difference between structure and union, and array of structures for student records",
+          "String library functions (strcat, strcmp, strcpy, gets/puts)",
+          "File operations and C program to copy contents of one file to another"
+        ],
+        "sampleQuestions": [
+          "Explain Structure vs Union in C and write a program using an array of structures to store student records.",
+          "List various file operations in C and write a program to copy the contents of one file to another."
         ]
       },
       {
         "topic": "Storage Classes & Dynamic Memory Allocation",
         "priority": "High",
-        "frequencyLabel": "Asked in 2 of 2 papers",
+        "frequencyLabel": "Asked in 3 of 3 papers",
         "years": [
           2025,
-          2024
+          2024,
+          2023
         ],
-        "questionCount": 4,
+        "questionCount": 5,
         "subtopics": [
-          "Four storage classes in C (auto, static, extern, register)",
-          "Dynamic memory functions (malloc, calloc, realloc, free)",
-          "Segmentation faults, data type sizes, and dynamic linking"
+          "Storage classes in C (auto, static, extern, register): storage, scope, default value, and lifetime",
+          "Dynamic memory allocation (malloc, calloc, realloc, free)"
         ],
         "sampleQuestions": [
-          "Explain different types of storage classes in C and write a C program to demonstrate their use.",
+          "Write in detail about storage classes in C mentioning place of storage, default value, scope, and lifetime.",
           "Discuss the differences between malloc, calloc, realloc, and free with examples."
-        ]
-      },
-      {
-        "topic": "Structures, Strings, File Handling & CLI Arguments",
-        "priority": "High",
-        "frequencyLabel": "Asked in 1 of 2 papers",
-        "years": [
-          2024
-        ],
-        "questionCount": 4,
-        "subtopics": [
-          "Array of structures (Student record management)",
-          "String manipulation library functions",
-          "Command-line arguments and file handling functions"
-        ],
-        "sampleQuestions": [
-          "Define a structure named Student with fields for student ID, name, age, and marks in three subjects, and display the student with the highest average marks.",
-          "What is File Handling? Briefly explain the various functions used in file handling in C."
         ]
       }
     ]
@@ -15331,6 +15271,371 @@
         "sampleQuestions": [
           "Construct the key differences between coaching and mentoring, and write short notes on career development and competency mapping.",
           "Formulate the emerging trends in HRD systems and explain the significance of the Balanced Scorecard."
+        ]
+      }
+    ]
+  },
+  "btech/sem-2/tec-201/theory": {
+    "papersAnalyzed": 1,
+    "yearsAnalyzed": [
+      2023
+    ],
+    "summary": "Basic Electronics Engineering (Sem 2) covers five core units evenly: digital logic gates & K-map simplification, semiconductor physics & PN diodes, rectifiers & Zener voltage regulators, BJT configurations/biasing, and 741 Op-Amp circuits.",
+    "topics": [
+      {
+        "topic": "Digital Logic, Boolean Algebra & K-Map Simplification",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Realizing basic/derived gates using universal gates (NAND and NOR)",
+          "Boolean algebra proofs, binary arithmetic using 1's complement, and 4-variable K-map reduction"
+        ],
+        "sampleQuestions": [
+          "Realize OR, NOT, AND gates using NOR gates only, and EX-OR/EX-NOR gates using NAND gates only.",
+          "Simplify the Boolean function f(A, B, C, D) = sum m(0, 2, 3, 8, 9, 10, 11, 12, 13, 14, 15) using a K-map."
+        ]
+      },
+      {
+        "topic": "Semiconductor Physics & PN Junction Diode Numericals",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Energy band theory comparison of conductors, semiconductors, and insulators",
+          "Breakdown mechanisms (Avalanche/Zener), carrier concentration, and diode forward voltage numericals"
+        ],
+        "sampleQuestions": [
+          "Distinguish between insulators, semiconductors, and conductors on the basis of energy band theory.",
+          "Determine majority/minority carrier concentration in doped silicon and calculate forward diode voltage from current and reverse saturation current."
+        ]
+      },
+      {
+        "topic": "Rectifiers & Zener Diode Voltage Regulator",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Bridge rectifier operation, ripple factor, and maximum efficiency derivation",
+          "Half-wave rectifier DC voltage/power numericals and Zener regulator circuit"
+        ],
+        "sampleQuestions": [
+          "Discuss the working of a Bridge rectifier and determine its ripple factor and maximum rectification efficiency.",
+          "Draw a neat circuit diagram of a Zener diode-based voltage regulator circuit and discuss its working."
+        ]
+      },
+      {
+        "topic": "Bipolar Junction Transistors (BJT) & Biasing",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "CB, CE, and CC configurations and input/output characteristics of CE",
+          "Leakage currents (ICBO, ICEO) relation and voltage-divider bias numerical (Ic, Vce)"
+        ],
+        "sampleQuestions": [
+          "Draw the circuits for CB, CE, and CC configurations of BJT along with input/output characteristics of CE.",
+          "Determine collector current Ic and Vce for a given voltage-divider biased BJT circuit."
+        ]
+      },
+      {
+        "topic": "Operational Amplifiers (741 Op-Amp) & Applications",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "741 IC pin diagram and ideal Op-Amp characteristics",
+          "Non-inverting amplifier and differentiator derivations plus difference-amplifier numerical"
+        ],
+        "sampleQuestions": [
+          "Draw and explain the pin diagram of the 741 Op-Amp IC and list ideal Op-Amp characteristics.",
+          "Draw Op-Amp non-inverting amplifier and differentiator circuits and derive their output voltage expressions."
+        ]
+      }
+    ]
+  },
+  "btech/sem-5/tcs-591/theory": {
+    "papersAnalyzed": 1,
+    "yearsAnalyzed": [
+      2023
+    ],
+    "summary": "Computer System Security (TCS-591) covers software/memory vulnerabilities (buffer overflow, format string, return-to-libc, race conditions, Dirty COW, Heartbleed), web security (XSS, HTTPS/SSL/TLS/SSH), mobile/Android security, and Meltdown/Spectre/SCADA/ACLs.",
+    "topics": [
+      {
+        "topic": "Memory Corruption & OS Kernel Vulnerabilities",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Buffer overflow phases and prevention steps",
+          "Format string vulnerability, Return-to-libc, and race condition protections",
+          "Dirty COW and Heartbleed attacks"
+        ],
+        "sampleQuestions": [
+          "Explain the three important phases of a buffer overflow attack with a block diagram and state steps to stop it.",
+          "Explain Format String Vulnerability, Return-to-libc attack, Dirty COW attack, and Heartbleed attack."
+        ]
+      },
+      {
+        "topic": "Web Security & Secure Transport Protocols",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Cross-Site Scripting (XSS) detection and mitigation",
+          "HTTPS, SSL/TLS, and SSH in web security"
+        ],
+        "sampleQuestions": [
+          "What do you mean by Cross-Site Scripting (XSS) attack? How can we detect and solve XSS attacks?",
+          "Explain the concepts of HTTPS, SSL/TLS, and SSH with regards to web security."
+        ]
+      },
+      {
+        "topic": "Android & Mobile Device Security",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Android Security Model block diagram",
+          "Spyware, botnets, and Android app repackaging attacks with defenses"
+        ],
+        "sampleQuestions": [
+          "Explain the Android Security Model in detail with a suitable block diagram.",
+          "What is a Repackaging attack in Android mobile phones and how can we protect devices against it?"
+        ]
+      },
+      {
+        "topic": "Hardware Side-Channel, SCADA & Access Control",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Meltdown and Spectre attacks and protection measures",
+          "SCADA security vs conventional IT security",
+          "Access Control Lists (ACL), fuzzing, and robust software techniques"
+        ],
+        "sampleQuestions": [
+          "Explain Meltdown and Spectre attacks along with their protection measures.",
+          "Explain SCADA security and give an example of Access Control List (ACL) implementation."
+        ]
+      }
+    ]
+  },
+  "btech/sem-6/tcs-604/theory": {
+    "papersAnalyzed": 1,
+    "yearsAnalyzed": [
+      2023
+    ],
+    "summary": "Computer Network-I (Sem 6) covers TCP/IP layers and delay calculations, HTTP/cookies/DNS/mail protocols, TCP header & 3-way handshake, reliable data transfer (ARQ/checksum), IP datagrams, subnetting numericals, and DHCP/NAT/ICMP/IPsec.",
+    "topics": [
+      {
+        "topic": "IP Addressing, Subnetting & IP Datagram Header",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "IPv4 datagram header format with field functionalities",
+          "CIDR subnetting, finding router/host interface IPs and subnetwork addresses",
+          "DHCP, NAT, ICMP, and IPsec in IPv4"
+        ],
+        "sampleQuestions": [
+          "Divide the network 200.1.2.0 into 4 subnets and find the subnetwork address for host 200.10.5.68/28.",
+          "Explain the IP datagram header format with a suitable diagram, plus DHCP, NAT, ICMP, and IP Security."
+        ]
+      },
+      {
+        "topic": "TCP Segment Header, Connection Setup & Transport Services",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Connection-oriented vs connectionless transport services",
+          "TCP header fields diagram and 3-way handshake connection establishment"
+        ],
+        "sampleQuestions": [
+          "Explain the working functionality of the TCP header segment with a suitable diagram.",
+          "Explain the connection establishment concept of TCP with a suitable diagram."
+        ]
+      },
+      {
+        "topic": "Reliable Data Transfer (ARQ) & Checksum Calculation",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Stop-and-Wait, Go-Back-N, and Selective Repeat protocols",
+          "8-bit binary checksum computation at sender and receiver for error detection"
+        ],
+        "sampleQuestions": [
+          "Compute the 8-bit checksum at sender and receiver side for four 8-bit frames to check whether the data is error-free.",
+          "Explain the working of Stop-and-Wait, Go-Back-N, and Selective Repeat protocols."
+        ]
+      },
+      {
+        "topic": "Application Layer: HTTP, Cookies, Proxy, DNS & Mail Protocols",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "HTTP cookies, web proxy caching, and conditional GET",
+          "DNS hierarchy/resolution and mail access protocols (POP3, IMAP)"
+        ],
+        "sampleQuestions": [
+          "Explain the working of cookies, proxy server, and conditional GET with an example and diagram.",
+          "Explain the working functionality of DNS and compare mail access protocols."
+        ]
+      },
+      {
+        "topic": "Network Architecture, Switching & Delay Numericals",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "TCP/IP protocol stack layers and circuit vs packet switching",
+          "Propagation delay vs transmission delay numericals"
+        ],
+        "sampleQuestions": [
+          "Explain the TCP/IP protocol stack with a diagram and compare circuit switching vs packet switching.",
+          "Express propagation delay and transmission time for a link and find distance m where d_prop equals d_trans."
+        ]
+      }
+    ]
+  },
+  "btech/sem-7/tcs-771/theory": {
+    "papersAnalyzed": 1,
+    "yearsAnalyzed": [
+      2023
+    ],
+    "summary": "Natural Language Processing Using Big Data (Sem 7) spans NLP fundamentals and linguistic ambiguity, Bag-of-Words and Python web scraping, POS tagging and Naive Bayes text classification, deep learning in NLP, and chatbots/dialog systems.",
+    "topics": [
+      {
+        "topic": "NLP Fundamentals, Ambiguity & Libraries (SpaCy / NLTK)",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Programming vs natural languages and NLP processing challenges",
+          "Lexical, syntactic, and semantic ambiguity with examples",
+          "Key features and advantages of SpaCy and NLTK"
+        ],
+        "sampleQuestions": [
+          "Give examples of lexical, syntactic, and semantic ambiguity and explain how they affect natural language understanding.",
+          "Explain the role, features, and advantages of NLP libraries like SpaCy and NLTK."
+        ]
+      },
+      {
+        "topic": "Chatbots, Dialog Systems & Conversation State",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Objectives and use cases of chatbots / dialog systems",
+          "Managing conversation state in chatbots",
+          "Deep learning vs traditional rule-based chatbot approaches"
+        ],
+        "sampleQuestions": [
+          "Explain the concept of a conversation state and how it is managed in a chatbot.",
+          "Discuss the advantages and limitations of deep learning for chatbot development compared to rule-based approaches."
+        ]
+      },
+      {
+        "topic": "POS Tagging, Sentence Structure & Naive Bayes Classification",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Importance of POS tagging and how SpaCy performs POS tagging",
+          "Sentence structure analysis for meaning extraction",
+          "Naive Bayes classifier and conditional probability for text classification"
+        ],
+        "sampleQuestions": [
+          "What is Part-of-Speech (POS) tagging and how does SpaCy perform POS tagging on text?",
+          "What is a Naive Bayes classifier and how is conditional probability applied in NLP text classification?"
+        ]
+      },
+      {
+        "topic": "Bag-of-Words, Web Scraping & Linguistic Analysis",
+        "priority": "High",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 3,
+        "subtopics": [
+          "Bag-of-Words vocabulary, term frequency, and document-term matrix",
+          "Steps for Python web scraping and linguistic analysis components"
+        ],
+        "sampleQuestions": [
+          "Discuss the key components of the Bag of Words model including vocabulary, term frequency, and document-term matrix.",
+          "Explain the steps involved in web scraping using Python to extract information from web pages."
+        ]
+      },
+      {
+        "topic": "Text Classification, Deep Learning & Higher Abstractions",
+        "priority": "Core",
+        "frequencyLabel": "Core topic (1 paper)",
+        "years": [
+          2023
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Text classification applications and deep learning models in NLP",
+          "Higher-level abstractions in text analysis"
+        ],
+        "sampleQuestions": [
+          "What is text classification? Provide examples of NLP applications and deep learning models used in NLP.",
+          "Explain how higher-level abstractions help in understanding the meaning of texts."
         ]
       }
     ]

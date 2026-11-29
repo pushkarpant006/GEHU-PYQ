@@ -11,8 +11,9 @@ dist-ssr
 .env.*
 !.env.example
 
-# Large local archive (exceeds GitHub 100 MB limit)
+# Large local archives
 pyq all.zip
+left pyq.zip
 
 # Editor & OS files
 .vscode/*

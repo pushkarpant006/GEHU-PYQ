@@ -53,8 +53,7 @@ export function CoursePage() {
       <section className="dashed-banner">
         <span className="micro-label-muted">PDF LIBRARY</span>
         <p className="dashed-banner-text">
-          Select a year folder to browse semesters. Sample library — replace demo documents with
-          university papers before publishing.
+          Select a year folder to browse semesters, question papers, and topic analysis.
         </p>
       </section>
     </>

@@ -40,7 +40,7 @@ export function SubjectPage() {
         backLabel="Back"
         eyebrow={`${course.title} / ${year.title} / ${semester.title}`}
         title={subject.title}
-        subtitle="Choose Theory or Practical papers"
+        subtitle="Choose Theory or Practical papers — last-night fight yahin se shuru hoti hai ⚔️📚"
       />
 
       <section style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
@@ -56,7 +56,7 @@ export function SubjectPage() {
             subtitle={
               theoryCount > 0
                 ? `${theoryCount} exam paper${theoryCount === 1 ? '' : 's'} available`
-                : 'No exam paper for now'
+                : 'Paper gayab hai bhai 💀'
             }
             actionLabel="View papers"
             icon={<BookOpen size={22} strokeWidth={1.9} />}
@@ -68,7 +68,7 @@ export function SubjectPage() {
             subtitle={
               practicalCount > 0
                 ? `${practicalCount} exam paper${practicalCount === 1 ? '' : 's'} available`
-                : 'No exam paper for now'
+                : 'Paper gayab hai bhai 💀'
             }
             actionLabel="View papers"
             icon={<FlaskConical size={22} strokeWidth={1.9} />}

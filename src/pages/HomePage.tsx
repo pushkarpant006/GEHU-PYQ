@@ -9,10 +9,11 @@ export function HomePage() {
   return (
     <>
       <section className="hero-block">
-        <span className="micro-label">GRAPHIC ERA / PYQ LIBRARY</span>
-        <h1 className="page-title">Find past papers. Spot repeated topics.</h1>
+        <span className="micro-label">GRAPHIC ERA / PYQ SURVIVAL KIT 🌙☕</span>
+        <h1 className="page-title">Find past papers. Survive the semester. 🎓🔥</h1>
         <p className="page-subtitle">
-          Previous-year question papers and topic analysis, neatly filed by course and semester.
+          1-night fight engineers ke liye official survival kit — PYQs aur repeated topics, bina 10
+          WhatsApp groups chhane 😴📚
         </p>
 
         <div className="path-callout" style={{ marginTop: '6px' }}>

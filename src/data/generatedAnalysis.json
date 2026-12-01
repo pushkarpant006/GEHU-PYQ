@@ -3645,7 +3645,7 @@
       2023,
       2022
     ],
-    "summary": "Computer Networks-I (TCS-514, formerly TCS-604; 2025, 2023 & 2022) shows near-identical exam structure across all 3 papers: TCP/IP vs OSI stack, Circuit vs Packet Switching, Transmission & Propagation Delay numericals, DNS iterative/recursive resolution, HTTP (persistent/non-persistent timing, cookies, proxy, conditional GET), Connection-Oriented vs Connectionless Transport & UDP/TCP headers, TCP 3-Way Handshake, Sliding Window protocols (Stop-and-Wait, Go-Back-N, Selective Repeat) & utilization, IPv4 Header vs IPv6, and IPv4 Subnetting/CIDR.",
+    "summary": "Computer Networks-I (TCS-514, formerly TCS-604) repeats the same core structure across all 3 papers: TCP/IP vs OSI & switching, delay numericals, HTTP/DNS/mail, sliding-window transport & TCP handshakes, and IPv4 subnetting/IPv6.",
     "topics": [
       {
         "topic": "TCP/IP Protocol Stack & OSI Model Comparison",

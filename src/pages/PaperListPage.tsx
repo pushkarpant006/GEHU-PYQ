@@ -48,7 +48,7 @@ export function PaperListPage() {
         backLabel="Back"
         eyebrow={`${course.title} / ${year.title} / ${semester.title} / ${subject.title}`}
         title={categoryLabel}
-        subtitle="Tap any paper below to read it directly inside Graphic Era PYQ Library."
+        subtitle="Tap any paper below — raat ke 2 baje WhatsApp groups chhanne se toh better hi hai 😮‍💨📄"
       />
 
       <section style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
@@ -66,13 +66,13 @@ export function PaperListPage() {
                 <Sparkles size={20} strokeWidth={2} />
               </div>
               <div style={{ minWidth: 0 }}>
-                <span className="micro-label">TOPIC ANALYZER</span>
+                <span className="micro-label">⚡ LAST-NIGHT SHORTCUT</span>
                 <h3 className="analyzer-callout-title">
-                  Important Topics &amp; Repeated Questions
+                  Saare PDFs Padhne Ka Time Nahi Hai? 👀
                 </h3>
                 <p className="analyzer-callout-desc">
-                  See high-priority topics, how often they repeat across years, and sample questions
-                  before you study.
+                  Smart ban, majdoor nahi 🧠 — yahaan dekho kaunse questions har saal chapte hain
+                  before you panic-scroll {papers.length} PDF{papers.length === 1 ? '' : 's'} 🏃‍♂️💨
                 </p>
               </div>
             </div>
@@ -82,7 +82,7 @@ export function PaperListPage() {
               className="btn-analyzer analyzer-callout-btn"
             >
               <Sparkles size={16} />
-              <span>View Topic Analysis</span>
+              <span>Show Repeated Gold 🏆</span>
               <ArrowRight size={15} />
             </Link>
           </div>
@@ -92,11 +92,12 @@ export function PaperListPage() {
           <div className="dashed-banner" style={{ alignItems: 'flex-start', padding: '24px 20px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
               <FileX2 size={18} color="var(--accent)" />
-              <h3 className="dashed-banner-title">No exam paper for now</h3>
+              <h3 className="dashed-banner-title">Paper Gayab Hai Bhai 🕳️💀</h3>
             </div>
             <p className="dashed-banner-text">
-              There are currently no {categoryLabel.toLowerCase()} question papers uploaded for{' '}
-              <strong>{subject.title}</strong>.
+              Seniors ne abhi tak {categoryLabel.toLowerCase()} paper upload nahi kiya for{' '}
+              <strong>{subject.title}</strong>... lagta hai aaj notes aur dost ke bharose jaana
+              padega 🫂🙏
             </p>
           </div>
         ) : (

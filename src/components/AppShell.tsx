@@ -45,22 +45,24 @@ export function AppShell({ children }: AppShellProps) {
       <footer className="app-footer">
         <div className="app-container" style={{ gap: '16px' }}>
           <section className="dashed-banner footer-cta-banner" aria-label="Archive information">
-            <h3 className="dashed-banner-title">Have a missing question paper or suggestion?</h3>
+            <h3 className="dashed-banner-title">Paper deke aaye ho? Juniors ki dua le lo 🤲✨</h3>
             <p className="dashed-banner-text">
-              Tap any course above to read PDFs directly inside Graphic Era PYQ Library, or help
-              your juniors by uploading missing PYQs (PDF or photo) or sending feedback.
+              Missing PYQ upload kar do — raat ke 3 baje kisi ki back bach jayegi 😭🙏 (PDF ya photo
+              bhi chalega, ya feedback bhej do).
             </p>
             <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', marginTop: '6px' }}>
               <Link to="/upload" className="btn-secondary">
-                Upload PYQ
+                Upload PYQ 📄
               </Link>
               <Link to="/feedback" className="btn-outline">
-                Send Feedback
+                Send Feedback 💬
               </Link>
             </div>
           </section>
 
-          <p className="app-footer-sub">Created by Graphic Era students</p>
+          <p className="app-footer-sub">
+            Created by Graphic Era students ☕🔥 (Powered by 2 AM Maggi &amp; Panic)
+          </p>
         </div>
       </footer>
     </div>

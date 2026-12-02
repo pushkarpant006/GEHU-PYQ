@@ -122,31 +122,26 @@ export function PaperListPage() {
                     <FileText size={20} strokeWidth={1.9} />
                   </div>
 
-                  <div style={{ minWidth: 0 }}>
+                  <div className="list-card-meta">
                     <h3 className="folder-card-title" style={{ fontSize: '16px' }}>
                       {paper.title}
                     </h3>
-                    <p
-                      className="folder-card-subtitle"
-                      style={{
-                        fontSize: '13px',
-                        overflow: 'hidden',
-                        textOverflow: 'ellipsis',
-                        whiteSpace: 'nowrap',
-                      }}
-                    >
+                    <p className="list-card-file">
                       {paper.fileName} · {paper.fileSize}
                     </p>
                     {paper.contributedBy && (
-                      <span className="contributor-pill">
-                        🙏 Contributed by <strong>{paper.contributedBy}</strong> · Thank you!
-                      </span>
+                      <div className="contributor-pill">
+                        <span aria-hidden="true">🙏</span>
+                        <span>
+                          Contributed by <strong>{paper.contributedBy}</strong> · Thanks!
+                        </span>
+                      </div>
                     )}
                   </div>
                 </div>
 
-                <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexShrink: 0 }}>
-                  <span className="btn-secondary">
+                <div className="list-card-actions">
+                  <span className="btn-secondary list-card-view-btn">
                     <Eye size={15} />
                     <span>View PDF</span>
                   </span>

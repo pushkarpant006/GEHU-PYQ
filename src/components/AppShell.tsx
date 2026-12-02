@@ -57,7 +57,7 @@ export function AppShell({ children }: AppShellProps) {
             </span>
           </Link>
 
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
+          <div className="header-actions">
             <Link to="/contribute" className="header-home-pill header-contribute-pill">
               <UploadCloud size={15} />
               <span>Upload / Feedback</span>

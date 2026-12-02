@@ -13,6 +13,11 @@ import {
   verifyPassword,
   type AuthenticatedRequest,
 } from './auth';
+import {
+  createAdminAnalyticsHandler,
+  createCollectAnalyticsHandler,
+  ensureAnalyticsTables,
+} from './analytics';
 
 const prisma = new PrismaClient();
 const app = express();
@@ -60,6 +65,11 @@ app.use(
 );
 app.use(cookieParser());
 app.use(express.json({ limit: '1mb' }));
+app.use(express.text({ type: 'text/plain', limit: '256kb' }));
+
+ensureAnalyticsTables(prisma).catch((err) => {
+  console.error('Analytics table initialization warning:', err);
+});
 
 /** Ensure the default admin user from env exists in AdminUser table. */
 async function ensureDefaultAdmin(): Promise<void> {
@@ -175,6 +185,9 @@ app.post('/api/uploads', upload.single('file'), async (req: Request, res: Respon
   }
 });
 
+// Background analytics collection (public, non-blocking)
+app.post('/api/analytics/collect', createCollectAnalyticsHandler(prisma));
+
 // Admin auth
 app.post('/api/admin/login', async (req: Request, res: Response) => {
   try {
@@ -211,6 +224,9 @@ app.post('/api/admin/logout', (_req: Request, res: Response) => {
 app.get('/api/admin/me', requireAdmin, (req: AuthenticatedRequest, res: Response) => {
   res.json({ ok: true, username: req.adminUsername });
 });
+
+// Admin analytics dashboard data
+app.get('/api/admin/analytics', requireAdmin, createAdminAnalyticsHandler(prisma));
 
 // Admin dashboard data (feedback + uploaded papers metadata without binary blobs)
 app.get('/api/admin/overview', requireAdmin, async (_req: AuthenticatedRequest, res: Response) => {

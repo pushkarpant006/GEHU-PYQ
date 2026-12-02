@@ -4,6 +4,7 @@ import { ArrowRight, Download, Eye, FileText, FileX2, Sparkles } from 'lucide-re
 import { PageNavHeader } from '../components/PageNavHeader';
 import { PdfPreviewModal } from '../components/PdfPreviewModal';
 import { getPapersForSubject, getSubjectById } from '../services/libraryService';
+import { trackPdfInteraction } from '../services/backgroundTracker';
 import type { PaperDocument, PaperType } from '../types/library';
 
 export function PaperListPage() {
@@ -40,6 +41,15 @@ export function PaperListPage() {
   const papers = getPapersForSubject(subject, normalizedType);
   const subjectPath = `/course/${course.id}/year/${year.id}/semester/${semester.id}/subject/${subject.id}`;
   const categoryLabel = normalizedType === 'theory' ? 'Theory' : 'Practical';
+
+  const handleOpenPaper = (paper: PaperDocument) => {
+    trackPdfInteraction('pdf_view', paper, `${subject.title} (${categoryLabel})`);
+    setSelectedPaper(paper);
+  };
+
+  const handleDownloadPaper = (paper: PaperDocument) => {
+    trackPdfInteraction('pdf_download', paper, `${subject.title} (${categoryLabel})`);
+  };
 
   return (
     <>
@@ -108,11 +118,11 @@ export function PaperListPage() {
                 role="button"
                 tabIndex={0}
                 className="list-card list-card-interactive list-card-clickable"
-                onClick={() => setSelectedPaper(paper)}
+                onClick={() => handleOpenPaper(paper)}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter' || e.key === ' ') {
                     e.preventDefault();
-                    setSelectedPaper(paper);
+                    handleOpenPaper(paper);
                   }
                 }}
                 aria-label={`Open ${paper.title} PDF`}
@@ -150,7 +160,10 @@ export function PaperListPage() {
                     href={encodeURI(paper.pdfUrl)}
                     download={paper.fileName}
                     className="btn-outline"
-                    onClick={(e) => e.stopPropagation()}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      handleDownloadPaper(paper);
+                    }}
                     aria-label={`Download ${paper.fileName}`}
                     title="Download PDF"
                   >

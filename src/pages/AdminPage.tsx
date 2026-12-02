@@ -1,5 +1,6 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import {
+  BarChart3,
   Check,
   Download,
   Eye,
@@ -12,6 +13,7 @@ import {
   Trash2,
   X,
 } from 'lucide-react';
+import { AnalyticsDashboard } from '../components/AnalyticsDashboard';
 import { PageNavHeader } from '../components/PageNavHeader';
 import { PdfPreviewModal } from '../components/PdfPreviewModal';
 import {
@@ -42,7 +44,7 @@ export function AdminPage() {
   const [loginError, setLoginError] = useState<string | null>(null);
   const [loginLoading, setLoginLoading] = useState(false);
 
-  const [tab, setTab] = useState<'submissions' | 'feedback'>('submissions');
+  const [tab, setTab] = useState<'submissions' | 'feedback' | 'analytics'>('submissions');
   const [submissions, setSubmissions] = useState<AdminSubmissionItem[]>([]);
   const [feedback, setFeedback] = useState<AdminFeedbackItem[]>([]);
   const [loadingData, setLoadingData] = useState(false);
@@ -280,9 +282,19 @@ export function AdminPage() {
           <MessageSquare size={15} />
           <span>Feedback ({feedback.length})</span>
         </button>
+        <button
+          type="button"
+          className={`filter-chip ${tab === 'analytics' ? 'filter-chip-active' : ''}`}
+          onClick={() => setTab('analytics')}
+        >
+          <BarChart3 size={15} />
+          <span>Site Analytics</span>
+        </button>
       </div>
 
-      {tab === 'submissions' ? (
+      {tab === 'analytics' ? (
+        <AnalyticsDashboard />
+      ) : tab === 'submissions' ? (
         submissions.length === 0 ? (
           <div className="dashed-banner">
             <p className="dashed-banner-title">No uploaded papers yet</p>

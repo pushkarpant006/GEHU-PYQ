@@ -191,3 +191,110 @@ export function getAdminFileUrl(id: number, download = false): string {
   const dl = download ? '&download=1' : '';
   return getApiUrl(`/api/admin/uploads/${id}/file?token=${token}${dl}`);
 }
+
+export type AnalyticsRange = '24h' | '7d' | '30d' | 'all';
+
+export interface AnalyticsBreakdownItem {
+  name: string;
+  count: number;
+  percent: number;
+}
+
+export interface AnalyticsTimelinePoint {
+  label: string;
+  fullDate: string;
+  visitors: number;
+  sessions: number;
+  pageviews: number;
+}
+
+export interface AnalyticsPageStat {
+  path: string;
+  label: string;
+  views: number;
+  visitors: number;
+  avgDurationMs: number;
+}
+
+export interface AnalyticsSubjectStat {
+  subjectKey: string;
+  label: string;
+  views: number;
+  avgDurationMs: number;
+}
+
+export interface AnalyticsPdfStat {
+  title: string;
+  path: string;
+  views: number;
+  downloads: number;
+}
+
+export interface AnalyticsJourneyEvent {
+  type: string;
+  path: string;
+  label: string | null;
+  durationMs: number;
+  createdAt: string;
+}
+
+export interface AnalyticsSessionItem {
+  sessionId: string;
+  visitorId: string;
+  deviceType: string;
+  os: string;
+  browser: string;
+  referrer: string;
+  entryPath: string;
+  totalDurationMs: number;
+  startedAt: string;
+  lastSeenAt: string;
+  events: AnalyticsJourneyEvent[];
+}
+
+export interface AdminAnalyticsResponse {
+  range: AnalyticsRange;
+  summary: {
+    visitors: number;
+    sessions: number;
+    pageviews: number;
+    avgDurationMs: number;
+    bounceRate: number;
+    pdfViews: number;
+    pdfDownloads: number;
+    activeNow: number;
+  };
+  analysisUsage: {
+    views: number;
+    uniqueVisitors: number;
+    sessionsUsingAnalysis: number;
+    adoptionPercent: number;
+    avgDurationMs: number;
+    totalTimeMs: number;
+    topPages: AnalyticsPageStat[];
+  };
+  timeline: AnalyticsTimelinePoint[];
+  topPages: AnalyticsPageStat[];
+  topSubjects: AnalyticsSubjectStat[];
+  topPdfs: AnalyticsPdfStat[];
+  devices: AnalyticsBreakdownItem[];
+  operatingSystems: AnalyticsBreakdownItem[];
+  browsers: AnalyticsBreakdownItem[];
+  referrers: AnalyticsBreakdownItem[];
+  recentSessions: AnalyticsSessionItem[];
+}
+
+export async function fetchAdminAnalytics(
+  range: AnalyticsRange
+): Promise<AdminAnalyticsResponse> {
+  const token = getStoredAdminToken();
+  const res = await fetch(getApiUrl(`/api/admin/analytics?range=${encodeURIComponent(range)}`), {
+    headers: adminHeaders(token),
+    credentials: 'include',
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    throw new Error(data.error || 'Failed to load analytics.');
+  }
+  return data;
+}

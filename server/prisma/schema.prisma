@@ -39,3 +39,43 @@ model AdminUser {
   passwordHash String
   createdAt    DateTime @default(now())
 }
+
+model AnalyticsSession {
+  id              Int              @id @default(autoincrement())
+  sessionId       String           @unique
+  visitorId       String
+  entryPath       String
+  referrer        String           @default("Direct")
+  deviceType      String           @default("Desktop")
+  browser         String           @default("Other")
+  os              String           @default("Other")
+  screenWidth     Int?
+  screenHeight    Int?
+  totalDurationMs Int              @default(0)
+  startedAt       DateTime         @default(now())
+  lastSeenAt      DateTime         @default(now())
+  events          AnalyticsEvent[]
+
+  @@index([startedAt])
+  @@index([lastSeenAt])
+  @@index([visitorId])
+}
+
+model AnalyticsEvent {
+  id         Int              @id @default(autoincrement())
+  sessionId  String
+  session    AnalyticsSession @relation(fields: [sessionId], references: [sessionId], onDelete: Cascade)
+  type       String
+  path       String
+  label      String?
+  courseId   String?
+  subjectId  String?
+  paperType  String?
+  durationMs Int              @default(0)
+  createdAt  DateTime         @default(now())
+
+  @@index([createdAt])
+  @@index([sessionId])
+  @@index([type])
+  @@index([path])
+}

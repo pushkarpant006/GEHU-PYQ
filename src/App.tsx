@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { Analytics } from '@vercel/analytics/react';
 import { AppShell } from './components/AppShell';
 import { HomePage } from './pages/HomePage';
@@ -11,17 +11,27 @@ import { PaperListPage } from './pages/PaperListPage';
 import { AnalysisPage } from './pages/AnalysisPage';
 import { SubmitPage } from './pages/SubmitPage';
 import { AdminPage } from './pages/AdminPage';
-import { wakeUpBackend } from './services/apiService';
 import { filterAnalyticsEvent } from './services/analyticsService';
+import { initBackgroundTracker, trackRouteVisit } from './services/backgroundTracker';
 
-export function App() {
+function BackgroundAnalyticsObserver() {
+  const { pathname } = useLocation();
+
   useEffect(() => {
-    // Silent non-blocking wake-up ping so backend (Render) warms up in background
-    wakeUpBackend();
+    initBackgroundTracker();
   }, []);
 
+  useEffect(() => {
+    trackRouteVisit(pathname);
+  }, [pathname]);
+
+  return null;
+}
+
+export function App() {
   return (
     <BrowserRouter>
+      <BackgroundAnalyticsObserver />
       <AppShell>
         <Routes>
           <Route path="/" element={<HomePage />} />

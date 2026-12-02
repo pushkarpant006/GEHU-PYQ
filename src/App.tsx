@@ -12,6 +12,7 @@ import { AnalysisPage } from './pages/AnalysisPage';
 import { SubmitPage } from './pages/SubmitPage';
 import { AdminPage } from './pages/AdminPage';
 import { wakeUpBackend } from './services/apiService';
+import { filterAnalyticsEvent } from './services/analyticsService';
 
 export function App() {
   useEffect(() => {
@@ -49,7 +50,7 @@ export function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </AppShell>
-      <Analytics />
+      <Analytics beforeSend={filterAnalyticsEvent} />
     </BrowserRouter>
   );
 }

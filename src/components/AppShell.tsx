@@ -1,14 +1,47 @@
-import type { ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Library, UploadCloud } from 'lucide-react';
+import { Library, Moon, Sun, UploadCloud } from 'lucide-react';
 
 interface AppShellProps {
   children: ReactNode;
 }
 
+type ThemeMode = 'light' | 'dark';
+
+function getInitialTheme(): ThemeMode {
+  if (typeof document !== 'undefined') {
+    const attr = document.documentElement.dataset.theme;
+    if (attr === 'dark' || attr === 'light') return attr;
+  }
+  try {
+    const saved = localStorage.getItem('pyq-theme');
+    if (saved === 'dark' || saved === 'light') return saved;
+  } catch {
+    // Ignore storage access errors.
+  }
+  if (typeof window !== 'undefined' && window.matchMedia?.('(prefers-color-scheme: dark)').matches) {
+    return 'dark';
+  }
+  return 'light';
+}
+
 export function AppShell({ children }: AppShellProps) {
   const { pathname } = useLocation();
   const isHome = pathname === '/';
+  const [theme, setTheme] = useState<ThemeMode>(getInitialTheme);
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    try {
+      localStorage.setItem('pyq-theme', theme);
+    } catch {
+      // Ignore storage access errors.
+    }
+  }, [theme]);
+
+  const toggleTheme = () => {
+    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
+  };
 
   return (
     <div className="app-shell">
@@ -34,6 +67,16 @@ export function AppShell({ children }: AppShellProps) {
                 All courses
               </Link>
             )}
+            <button
+              type="button"
+              className="header-home-pill theme-toggle-btn"
+              onClick={toggleTheme}
+              aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+              title={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+            >
+              {theme === 'dark' ? <Sun size={15} /> : <Moon size={15} />}
+              <span className="hide-xs">{theme === 'dark' ? 'Light' : 'Dark'}</span>
+            </button>
           </div>
         </div>
       </header>

@@ -17499,5 +17499,97 @@
         ]
       }
     ]
+  },
+  "btech/sem-5/tcs-502/practical": {
+    "papersAnalyzed": 1,
+    "yearsAnalyzed": [
+      2026
+    ],
+    "summary": "Operating System Lab Practical combines hands-on C implementation (LRU page replacement, Semaphore Producer-Consumer, FCFS/SCAN disk scheduling) with a 6-question conceptual & numerical test covering Round Robin scheduling, page table sizing, Optimal page replacement, semaphores, and disk access metrics.",
+    "topics": [
+      {
+        "topic": "Page Replacement Algorithms (LRU Implementation in C & Optimal Faults)",
+        "priority": "High",
+        "frequencyLabel": "Asked in Part A & Part B (2 questions)",
+        "years": [
+          2026
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "C program for LRU Page Replacement: input frames & reference string, print frame state per step & total faults",
+          "Calculating page faults with Optimal page replacement on a 3-frame empty memory"
+        ],
+        "sampleQuestions": [
+          "Write a C program to implement the LRU Page Replacement Algorithm and test on 9 4 6 9 3 4 2 1 4 6 2 3 1 2 9 4 2 1 1 1 (frame size 3).",
+          "Assume 3 empty page frames and reference string 1, 2, 3, 4, 2, 1, 5, 3, 2, 4, 6; find page faults using Optimal replacement."
+        ]
+      },
+      {
+        "topic": "Process Synchronization (Producer-Consumer C Program & Semaphores)",
+        "priority": "High",
+        "frequencyLabel": "Asked in Part A & Part B (2 questions)",
+        "years": [
+          2026
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "C program for bounded-buffer Producer-Consumer using semaphores (mutual exclusion, buffer full/empty handling)",
+          "Difference between binary and counting semaphores"
+        ],
+        "sampleQuestions": [
+          "Write a C program to implement the Producer-Consumer problem using semaphores with user-defined buffer size.",
+          "What are semaphores? Explain binary vs counting semaphores."
+        ]
+      },
+      {
+        "topic": "Disk Scheduling (FCFS / SCAN C Program & Disk Timing Metrics)",
+        "priority": "High",
+        "frequencyLabel": "Asked in Part A & Part B (2 questions)",
+        "years": [
+          2026
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "C program simulating FCFS/SCAN disk scheduling: validate requests, service order, total head movement & sweep counts",
+          "Definitions of seek time, rotational latency, and transfer time"
+        ],
+        "sampleQuestions": [
+          "Write a C program to implement FCFS/SCAN Disk Scheduling accepting tracks, requests, initial head, and direction.",
+          "Define seek time, rotational latency, and transfer time."
+        ]
+      },
+      {
+        "topic": "Paging & Page Table Size Calculation",
+        "priority": "Core",
+        "frequencyLabel": "Asked in Part B (2 questions)",
+        "years": [
+          2026
+        ],
+        "questionCount": 2,
+        "subtopics": [
+          "Role of a page table and fields stored in each Page Table Entry (PTE)",
+          "Calculating approximate page table size for 32-bit VAS, 64 MB RAM, and 4 KB page size"
+        ],
+        "sampleQuestions": [
+          "What is a page table? What information does it store for each page entry?",
+          "Consider 64 MB physical memory, 32-bit virtual address space, and 4 KB page size; find approximate page table size."
+        ]
+      },
+      {
+        "topic": "CPU Scheduling Numericals (Round Robin)",
+        "priority": "Core",
+        "frequencyLabel": "Asked in Part B (1 question)",
+        "years": [
+          2026
+        ],
+        "questionCount": 1,
+        "subtopics": [
+          "Computing average turnaround time for Round Robin scheduling with staggered arrival times"
+        ],
+        "sampleQuestions": [
+          "Processes P1–P4 arrive at 0, 1, 2, 4 ms with bursts 5, 4, 2, 6 ms. Compute average turnaround time under Round Robin (q = 3 ms)."
+        ]
+      }
+    ]
   }
 }

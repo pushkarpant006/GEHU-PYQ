@@ -1215,3 +1215,18 @@ button {
   color: var(--ink-muted);
   line-height: 1.4;
 }
+
+.contributor-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 6px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background-color: var(--bg-tint);
+  border: 1px solid #bfe3d1;
+  color: var(--accent);
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1.35;
+}

@@ -196,6 +196,7 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
               <p style={{ fontSize: '12px', color: 'var(--ink-muted)' }}>
                 {paper.fileName} · {paper.fileSize}
                 {numPages > 0 ? ` · ${numPages} page${numPages === 1 ? '' : 's'}` : ''}
+                {paper.contributedBy ? ` · Contributed by ${paper.contributedBy}` : ''}
               </p>
             </div>
           </div>
@@ -305,6 +306,9 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
 
         <div className="pdf-viewer-footer">
           <span>
+            {paper.contributedBy
+              ? `🙏 Special thanks to ${paper.contributedBy} for contributing this paper! `
+              : ''}
             Viewing inside Graphic Era PYQ Library — scroll to read all pages directly on mobile or
             desktop.
           </span>

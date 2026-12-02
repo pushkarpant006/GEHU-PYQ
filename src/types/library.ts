@@ -8,6 +8,7 @@ export interface PaperDocument {
   fileName: string;
   fileSize: string;
   pdfUrl: string;
+  contributedBy?: string;
 }
 
 export interface SubjectItem {

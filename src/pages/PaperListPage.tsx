@@ -137,6 +137,11 @@ export function PaperListPage() {
                     >
                       {paper.fileName} · {paper.fileSize}
                     </p>
+                    {paper.contributedBy && (
+                      <span className="contributor-pill">
+                        🙏 Contributed by <strong>{paper.contributedBy}</strong> · Thank you!
+                      </span>
+                    )}
                   </div>
                 </div>
 

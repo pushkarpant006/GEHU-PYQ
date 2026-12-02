@@ -763,7 +763,7 @@
                 "id": "tcs-502",
                 "title": "Operating System (TCS-502)",
                 "code": "TCS-502",
-                "subtitle": "5 question papers",
+                "subtitle": "6 question papers",
                 "papers": {
                   "theory": [
                     {
@@ -812,7 +812,18 @@
                       "pdfUrl": "/papers/btech/sem-5/2019/TCS-503-END-2019.pdf"
                     }
                   ],
-                  "practical": []
+                  "practical": [
+                    {
+                      "id": "btech-sem-5-tcs-502-practical-2026-os-lab-practical-2026-pdf",
+                      "year": 2026,
+                      "title": "2026 · Practical Lab Exam",
+                      "subtitle": "OS-LAB-PRACTICAL-2026.pdf",
+                      "fileName": "OS-LAB-PRACTICAL-2026.pdf",
+                      "fileSize": "222 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2026/OS-LAB-PRACTICAL-2026.pdf",
+                      "contributedBy": "Mukhyansh"
+                    }
+                  ]
                 }
               },
               {

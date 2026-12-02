@@ -1,9 +1,8 @@
 import { useMemo, useState } from 'react';
 import { useParams } from 'react-router-dom';
-import { Calendar, FileX2, Flame, Layers, RefreshCw, Repeat, Sparkles } from 'lucide-react';
+import { Calendar, Clock, FileX2, Flame, Layers, Repeat, Sparkles } from 'lucide-react';
 import { PageNavHeader } from '../components/PageNavHeader';
 import {
-  ENGINEERING_MEMES,
   getDynamicMemeVerdict,
   getFrequencySarcasmTag,
   getSarcasticPriorityLabel,
@@ -16,6 +15,14 @@ import {
 import type { ImportantTopicItem, PaperType } from '../types/library';
 
 type PriorityFilter = 'All' | ImportantTopicItem['priority'];
+type AnalysisScope = 'all' | 'last3';
+
+function formatYearRange(years: number[]): string {
+  if (years.length === 0) return '';
+  const minYear = Math.min(...years);
+  const maxYear = Math.max(...years);
+  return minYear === maxYear ? `${maxYear}` : `${minYear}–${maxYear}`;
+}
 
 function getPriorityBadgeClass(priority: ImportantTopicItem['priority']): string {
   if (priority === 'High') return 'badge-pill badge-priority-high';
@@ -40,36 +47,46 @@ export function AnalysisPage() {
     subjectId
   );
 
+  const [analysisScope, setAnalysisScope] = useState<AnalysisScope>('all');
   const [priorityFilter, setPriorityFilter] = useState<PriorityFilter>('All');
   const [summaryExpanded, setSummaryExpanded] = useState(false);
   const [nightBeforeMode, setNightBeforeMode] = useState(false);
-  const [memeIndex, setMemeIndex] = useState(0);
-  const [relatableTaps, setRelatableTaps] = useState(0);
 
   const analysis =
     course && semester && subject
       ? getSubjectAnalysis(course.id, semester.id, subject.id, normalizedType)
       : undefined;
 
+  const hasSeparateLast3 = Boolean(analysis?.lastThreeYears);
+  const lastThreeYearsAnalysis = analysis?.lastThreeYears ?? analysis;
+  const activeAnalysis =
+    analysisScope === 'last3' ? lastThreeYearsAnalysis : analysis;
+
+  const handleScopeChange = (nextScope: AnalysisScope) => {
+    setAnalysisScope(nextScope);
+    setPriorityFilter('All');
+    setSummaryExpanded(false);
+  };
+
   const availablePriorities = useMemo(() => {
-    if (!analysis) return [];
-    const seen = new Set(analysis.topics.map((t) => t.priority));
+    if (!activeAnalysis) return [];
+    const seen = new Set(activeAnalysis.topics.map((t) => t.priority));
     return (['High', 'Medium', 'Core'] as const).filter((p) => seen.has(p));
-  }, [analysis]);
+  }, [activeAnalysis]);
 
   const hasHighPriority = useMemo(
-    () => Boolean(analysis?.topics.some((t) => t.priority === 'High')),
-    [analysis]
+    () => Boolean(activeAnalysis?.topics.some((t) => t.priority === 'High')),
+    [activeAnalysis]
   );
 
   const filteredTopics = useMemo(() => {
-    if (!analysis) return [];
+    if (!activeAnalysis) return [];
     if (nightBeforeMode && hasHighPriority) {
-      return analysis.topics.filter((t) => t.priority === 'High');
+      return activeAnalysis.topics.filter((t) => t.priority === 'High');
     }
-    if (priorityFilter === 'All') return analysis.topics;
-    return analysis.topics.filter((t) => t.priority === priorityFilter);
-  }, [analysis, hasHighPriority, nightBeforeMode, priorityFilter]);
+    if (priorityFilter === 'All') return activeAnalysis.topics;
+    return activeAnalysis.topics.filter((t) => t.priority === priorityFilter);
+  }, [activeAnalysis, hasHighPriority, nightBeforeMode, priorityFilter]);
 
   if (!course || !year || !semester || !subject) {
     return (
@@ -86,9 +103,10 @@ export function AnalysisPage() {
   const backTo = `/course/${course.id}/year/${year.id}/semester/${semester.id}/subject/${subject.id}/${normalizedType}`;
   const categoryLabel = normalizedType === 'theory' ? 'Theory' : 'Practical';
   const papers = getPapersForSubject(subject, normalizedType);
-  const availableYears = Array.from(new Set(papers.map((p) => p.year))).sort((a, b) => b - a);
-  const currentMeme = ENGINEERING_MEMES[memeIndex % ENGINEERING_MEMES.length];
-  const highTopicCount = analysis?.topics.filter((t) => t.priority === 'High').length ?? 0;
+  const availableYears = activeAnalysis
+    ? [...activeAnalysis.yearsAnalyzed].sort((a, b) => b - a)
+    : [];
+  const highTopicCount = activeAnalysis?.topics.filter((t) => t.priority === 'High').length ?? 0;
 
   return (
     <>
@@ -100,7 +118,7 @@ export function AnalysisPage() {
         subtitle={`${subject.title} / ${categoryLabel}`}
       />
 
-      {papers.length === 0 || !analysis ? (
+      {papers.length === 0 || !analysis || !activeAnalysis || !lastThreeYearsAnalysis ? (
         <div className="dashed-banner" style={{ alignItems: 'flex-start', padding: '24px 20px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
             <FileX2 size={18} color="var(--accent)" />
@@ -113,6 +131,69 @@ export function AnalysisPage() {
         </div>
       ) : (
         <>
+          <section className="analysis-scope-section" aria-label="Analysis range selector">
+            <div className="section-header" style={{ flexWrap: 'wrap' }}>
+              <span className="micro-label">ANALYSIS RANGE</span>
+              <span className="micro-label-muted">
+                {hasSeparateLast3
+                  ? 'SWITCH BETWEEN LAST 3 YEARS & ALL PAPERS'
+                  : 'ALL AVAILABLE PAPERS ARE WITHIN LAST 3 YEARS'}
+              </span>
+            </div>
+
+            <div className="analysis-scope-grid" role="tablist" aria-label="Analysis range">
+              <button
+                type="button"
+                role="tab"
+                aria-selected={analysisScope === 'all'}
+                className={`analysis-scope-card ${
+                  analysisScope === 'all' ? 'analysis-scope-card-active' : ''
+                }`}
+                onClick={() => handleScopeChange('all')}
+              >
+                <div className="analysis-scope-card-top">
+                  <span className="analysis-scope-icon">
+                    <Layers size={16} />
+                  </span>
+                  <span className="analysis-scope-badge">
+                    {analysis.papersAnalyzed} paper
+                    {analysis.papersAnalyzed === 1 ? '' : 's'} ·{' '}
+                    {formatYearRange(analysis.yearsAnalyzed)}
+                  </span>
+                </div>
+                <strong className="analysis-scope-title">All Papers Analysis</strong>
+                <span className="analysis-scope-desc">
+                  Full multi-year topic frequency across every archived paper
+                </span>
+              </button>
+
+              <button
+                type="button"
+                role="tab"
+                aria-selected={analysisScope === 'last3'}
+                className={`analysis-scope-card ${
+                  analysisScope === 'last3' ? 'analysis-scope-card-active' : ''
+                }`}
+                onClick={() => handleScopeChange('last3')}
+              >
+                <div className="analysis-scope-card-top">
+                  <span className="analysis-scope-icon">
+                    <Clock size={16} />
+                  </span>
+                  <span className="analysis-scope-badge">
+                    {lastThreeYearsAnalysis.papersAnalyzed} paper
+                    {lastThreeYearsAnalysis.papersAnalyzed === 1 ? '' : 's'} ·{' '}
+                    {formatYearRange(lastThreeYearsAnalysis.yearsAnalyzed)}
+                  </span>
+                </div>
+                <strong className="analysis-scope-title">Last 3 Years Analysis</strong>
+                <span className="analysis-scope-desc">
+                  Recent exam trend &amp; most frequent topics from the latest 3 years
+                </span>
+              </button>
+            </div>
+          </section>
+
           <section className="analysis-topic-card analysis-overview-card">
             <div
               style={{
@@ -128,11 +209,16 @@ export function AnalysisPage() {
                   <Sparkles size={19} />
                 </div>
                 <div style={{ minWidth: 0 }}>
-                  <span className="micro-label">EXAM PATTERN OVERVIEW</span>
+                  <span className="micro-label">
+                    {analysisScope === 'last3'
+                      ? 'LAST 3 YEARS OVERVIEW'
+                      : 'ALL PAPERS OVERVIEW'}
+                  </span>
                   <h2 className="analysis-overview-heading">
-                    {analysis.papersAnalyzed} paper{analysis.papersAnalyzed === 1 ? '' : 's'} analyzed
+                    {activeAnalysis.papersAnalyzed} paper
+                    {activeAnalysis.papersAnalyzed === 1 ? '' : 's'} analyzed
                     {' · '}
-                    {analysis.topics.length} key topics
+                    {activeAnalysis.topics.length} key topics
                   </h2>
                 </div>
               </div>
@@ -165,9 +251,9 @@ export function AnalysisPage() {
                   summaryExpanded ? '' : 'analysis-summary-clamped'
                 }`}
               >
-                {analysis.summary}
+                {activeAnalysis.summary}
               </p>
-              {analysis.summary.length > 130 && (
+              {activeAnalysis.summary.length > 130 && (
                 <button
                   type="button"
                   className="analysis-summary-toggle"
@@ -180,7 +266,12 @@ export function AnalysisPage() {
 
             <div className="verdict-pill-row">
               <span className="verdict-pill">
-                🎯 {getDynamicMemeVerdict(highTopicCount, analysis.topics.length, analysis.papersAnalyzed)}
+                🎯{' '}
+                {getDynamicMemeVerdict(
+                  highTopicCount,
+                  activeAnalysis.topics.length,
+                  activeAnalysis.papersAnalyzed
+                )}
               </span>
             </div>
 
@@ -197,41 +288,6 @@ export function AnalysisPage() {
                   {yr}
                 </span>
               ))}
-            </div>
-          </section>
-
-          <section className="meme-card" aria-label="Engineering meme reality check">
-            <div className="meme-card-header">
-              <span className="micro-label">{currentMeme.tag}</span>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
-                <button
-                  type="button"
-                  className="meme-reaction-btn"
-                  onClick={() => setRelatableTaps((count) => count + 1)}
-                >
-                  <span>😭 Relatable</span>
-                  {relatableTaps > 0 && <span className="meme-reaction-count">{relatableTaps}</span>}
-                </button>
-                <button
-                  type="button"
-                  className="meme-reaction-btn meme-next-btn"
-                  onClick={() => setMemeIndex((idx) => (idx + 1) % ENGINEERING_MEMES.length)}
-                >
-                  <RefreshCw size={13} />
-                  <span>Next Meme</span>
-                </button>
-              </div>
-            </div>
-
-            <div className="meme-card-body">
-              <div className="meme-card-visual" aria-hidden="true">
-                {currentMeme.emojiScene}
-              </div>
-              <div className="meme-card-lines">
-                <p className="meme-line-top">{currentMeme.topLine}</p>
-                <p className="meme-line-bottom">{currentMeme.bottomLine}</p>
-                <p className="meme-caption">{currentMeme.caption}</p>
-              </div>
             </div>
           </section>
 
@@ -255,10 +311,10 @@ export function AnalysisPage() {
                   className={`filter-chip ${priorityFilter === 'All' ? 'filter-chip-active' : ''}`}
                   onClick={() => setPriorityFilter('All')}
                 >
-                  All ({analysis.topics.length})
+                  All ({activeAnalysis.topics.length})
                 </button>
                 {availablePriorities.map((prio) => {
-                  const count = analysis.topics.filter((t) => t.priority === prio).length;
+                  const count = activeAnalysis.topics.filter((t) => t.priority === prio).length;
                   return (
                     <button
                       key={prio}
@@ -277,7 +333,7 @@ export function AnalysisPage() {
               {filteredTopics.map((item, idx) => {
                 const sarcasmTag = getFrequencySarcasmTag(
                   item.years.length,
-                  analysis.papersAnalyzed
+                  activeAnalysis.papersAnalyzed
                 );
 
                 return (

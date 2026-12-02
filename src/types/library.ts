@@ -49,9 +49,13 @@ export interface ImportantTopicItem {
   sampleQuestions: string[];
 }
 
-export interface SubjectAnalysis {
+export interface AnalysisReport {
   papersAnalyzed: number;
   yearsAnalyzed: number[];
   summary: string;
   topics: ImportantTopicItem[];
+}
+
+export interface SubjectAnalysis extends AnalysisReport {
+  lastThreeYears?: AnalysisReport;
 }

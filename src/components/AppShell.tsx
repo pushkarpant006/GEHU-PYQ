@@ -47,12 +47,12 @@ export function AppShell({ children }: AppShellProps) {
     <div className="app-shell">
       <header className="app-header">
         <div className="app-header-inner">
-          <Link to="/" className="brand-link" aria-label="Graphic Era PYQ Library home">
+          <Link to="/" className="brand-link" aria-label="Graphic Era PYQ with Analysis home">
             <span className="brand-icon-tile">
               <Library size={20} strokeWidth={2} />
             </span>
             <span className="brand-text">
-              <span className="brand-name">Graphic Era PYQ Library</span>
+              <span className="brand-name">Graphic Era PYQ with Analysis</span>
               <span className="brand-tag">UNIVERSITY ARCHIVE</span>
             </span>
           </Link>
@@ -100,8 +100,30 @@ export function AppShell({ children }: AppShellProps) {
               <Link to="/feedback" className="btn-outline">
                 Send Feedback 💬
               </Link>
+              <Link to="/legal" className="btn-outline">
+                Legal &amp; Takedown ⚖️
+              </Link>
             </div>
           </section>
+
+          <div className="legal-footer-box">
+            <p className="legal-footer-text">
+              <strong>Disclaimer &amp; Attribution:</strong> All content on{' '}
+              <strong>Graphic Era PYQ with Analysis</strong> is sourced from the{' '}
+              <strong>GEHU Google Drive repository</strong> or{' '}
+              <strong>uploaded by students</strong> solely for educational &amp; exam-prep use. Not officially affiliated with Graphic Era University.
+              If the college/university or any rights holder has any issue with any content, please
+              email{' '}
+              <a href="mailto:rohangehu@gmail.com" className="legal-footer-link">
+                rohangehu@gmail.com
+              </a>{' '}
+              for prompt removal.{' '}
+              <Link to="/legal" className="legal-footer-link">
+                Read full Legal &amp; Privacy Policy
+              </Link>
+              .
+            </p>
+          </div>
 
           <p className="app-footer-sub">
             Created by Graphic Era students ☕🔥 (Powered by 2 AM Maggi &amp; Panic)

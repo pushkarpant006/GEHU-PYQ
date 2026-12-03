@@ -1,11 +1,12 @@
 import { useParams } from 'react-router-dom';
 import { FolderCard } from '../components/FolderCard';
 import { PageNavHeader } from '../components/PageNavHeader';
-import { getCourseById } from '../services/libraryService';
+import { getCourseById, useLibraryCourses } from '../services/libraryService';
 
 export function CoursePage() {
   const { courseId = '' } = useParams();
-  const course = getCourseById(courseId);
+  const courses = useLibraryCourses();
+  const course = getCourseById(courseId, courses);
 
   if (!course) {
     return (

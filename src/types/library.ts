@@ -9,6 +9,8 @@ export interface PaperDocument {
   fileSize: string;
   pdfUrl: string;
   contributedBy?: string;
+  mimeType?: string;
+  isDatabasePaper?: boolean;
 }
 
 export interface SubjectItem {

@@ -23,6 +23,7 @@ import {
   getPapersForSubject,
   getSubjectAnalysis,
   getSubjectById,
+  useLibraryCourses,
 } from '../services/libraryService';
 import type { ImportantTopicItem, PaperType } from '../types/library';
 
@@ -116,11 +117,13 @@ export function AnalysisPage() {
   } = useParams();
 
   const normalizedType: PaperType = paperType === 'practical' ? 'practical' : 'theory';
+  const courses = useLibraryCourses();
   const { course, year, semester, subject } = getSubjectById(
     courseId,
     yearId,
     semesterId,
-    subjectId
+    subjectId,
+    courses
   );
 
   const [analysisScope, setAnalysisScope] = useState<AnalysisScope>('all');
@@ -220,11 +223,23 @@ export function AnalysisPage() {
         <div className="dashed-banner" style={{ alignItems: 'flex-start', padding: '24px 20px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
             <FileX2 size={18} color="var(--accent)" />
-            <h2 className="dashed-banner-title">Paper Gayab Hai Bhai 🕳️💀</h2>
+            <h2 className="dashed-banner-title">
+              {papers.length > 0 ? 'Topic Analysis Coming Soon ⏳' : 'Paper Gayab Hai Bhai 🕳️💀'}
+            </h2>
           </div>
           <p className="dashed-banner-text">
-            Analysis karne ke liye pehle {categoryLabel.toLowerCase()} question papers chahiye for{' '}
-            <strong>{subject.title}</strong>... lagta hai aaj notes aur dost ke bharose jaana padega 🫂🙏
+            {papers.length > 0 ? (
+              <>
+                Community-uploaded {categoryLabel.toLowerCase()} paper{papers.length === 1 ? ' is' : 's are'}{' '}
+                available for <strong>{subject.title}</strong>, par repeated-topic analysis abhi
+                pending hai — jab offline archive update hoga tab analysis bhi aa jayega!
+              </>
+            ) : (
+              <>
+                Analysis karne ke liye pehle {categoryLabel.toLowerCase()} question papers chahiye for{' '}
+                <strong>{subject.title}</strong>... lagta hai aaj notes aur dost ke bharose jaana padega 🫂🙏
+              </>
+            )}
           </p>
         </div>
       ) : (

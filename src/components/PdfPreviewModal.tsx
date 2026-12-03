@@ -43,6 +43,8 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
     setZoom(1);
   }, [paper?.id]);
 
+  const isImage = Boolean(paper?.mimeType && paper.mimeType.startsWith('image/'));
+
   useEffect(() => {
     if (!paper) return;
 
@@ -52,6 +54,15 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
     const container = containerRef.current;
     const scrollEl = scrollRef.current;
     if (!container || !scrollEl) return;
+
+    if (isImage) {
+      setLoading(false);
+      setRenderError(null);
+      setNumPages(1);
+      setRenderedPages(1);
+      container.innerHTML = '';
+      return;
+    }
 
     const pdfSrc = encodeURI(paper.pdfUrl);
     setLoading(true);
@@ -299,6 +310,23 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
               <p className="dashed-banner-title">Unable to display PDF inline</p>
               <p className="dashed-banner-text">{renderError}</p>
             </div>
+          ) : isImage ? (
+            <div className="pdf-pages-stack">
+              <div className="pdf-page-sheet" style={{ width: '100%', alignItems: 'center' }}>
+                <img
+                  src={pdfSrc}
+                  alt={paper.title}
+                  style={{
+                    maxWidth: '100%',
+                    width: `${Math.round(zoom * 100)}%`,
+                    height: 'auto',
+                    borderRadius: '6px',
+                    backgroundColor: '#ffffff',
+                    boxShadow: '0 2px 10px rgba(25, 46, 41, 0.12)',
+                  }}
+                />
+              </div>
+            </div>
           ) : (
             <div ref={containerRef} className="pdf-pages-stack" />
           )}
@@ -309,8 +337,8 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
             {paper.contributedBy
               ? `🙏 Special thanks to ${paper.contributedBy} for contributing this paper! `
               : ''}
-            Viewing inside Graphic Era PYQ Library — scroll to read all pages directly on mobile or
-            desktop.
+            Viewing inside Graphic Era PYQ with Analysis — scroll to read all pages directly on
+            mobile or desktop.
           </span>
         </div>
       </div>

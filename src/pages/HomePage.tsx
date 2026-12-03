@@ -1,9 +1,9 @@
 import { Layers } from 'lucide-react';
 import { FolderCard } from '../components/FolderCard';
-import { getCourses } from '../services/libraryService';
+import { useLibraryCourses } from '../services/libraryService';
 
 export function HomePage() {
-  const courses = getCourses();
+  const courses = useLibraryCourses();
   const countLabel = `${String(courses.length).padStart(2, '0')} COURSES`;
 
   return (

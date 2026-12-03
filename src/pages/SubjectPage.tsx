@@ -2,15 +2,17 @@ import { useParams } from 'react-router-dom';
 import { BookOpen, FlaskConical } from 'lucide-react';
 import { FolderCard } from '../components/FolderCard';
 import { PageNavHeader } from '../components/PageNavHeader';
-import { getSubjectById } from '../services/libraryService';
+import { getSubjectById, useLibraryCourses } from '../services/libraryService';
 
 export function SubjectPage() {
   const { courseId = '', yearId = '', semesterId = '', subjectId = '' } = useParams();
+  const courses = useLibraryCourses();
   const { course, year, semester, subject } = getSubjectById(
     courseId,
     yearId,
     semesterId,
-    subjectId
+    subjectId,
+    courses
   );
 
   if (!course || !year || !semester || !subject) {

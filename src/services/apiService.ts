@@ -72,7 +72,53 @@ export interface AdminSubmissionItem {
   mimeType: string;
   fileSize: number;
   status: string;
+  targetCourseId?: string | null;
+  targetCourseTitle?: string | null;
+  targetYearId?: string | null;
+  targetSemesterId?: string | null;
+  targetSubjectId?: string | null;
+  targetSubjectTitle?: string | null;
+  targetSubjectCode?: string | null;
+  targetPaperType?: string | null;
+  targetPaperTitle?: string | null;
+  contributorName?: string | null;
+  approvedAt?: string | null;
   createdAt: string;
+}
+
+export interface ApprovedDatabasePaper {
+  id: number;
+  courseId: string;
+  courseTitle: string;
+  yearId: string;
+  semesterId: string;
+  subjectId: string;
+  subjectTitle: string;
+  subjectCode: string;
+  paperType: 'theory' | 'practical';
+  title: string;
+  examYear: number;
+  fileName: string;
+  mimeType: string;
+  fileSize: number;
+  contributedBy: string;
+  approvedAt: string;
+}
+
+export interface AdminSubmissionUpdatePayload {
+  status?: 'pending' | 'approved' | 'rejected';
+  examYear?: number;
+  fileName?: string;
+  targetCourseId?: string;
+  targetCourseTitle?: string;
+  targetYearId?: string;
+  targetSemesterId?: string;
+  targetSubjectId?: string;
+  targetSubjectTitle?: string;
+  targetSubjectCode?: string;
+  targetPaperType?: 'theory' | 'practical';
+  targetPaperTitle?: string;
+  contributorName?: string;
 }
 
 export function getStoredAdminToken(): string {
@@ -149,19 +195,67 @@ export async function fetchAdminOverview(): Promise<{
   return data;
 }
 
+export async function fetchApprovedDatabasePapers(): Promise<ApprovedDatabasePaper[]> {
+  const res = await fetch(getApiUrl('/api/papers/approved'));
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    throw new Error(data.error || 'Failed to load approved papers.');
+  }
+  return Array.isArray(data.papers) ? data.papers : [];
+}
+
 export async function updateSubmissionStatus(
   id: number,
   status: 'pending' | 'approved' | 'rejected'
-): Promise<void> {
+): Promise<AdminSubmissionItem> {
+  return updateAdminSubmission(id, { status });
+}
+
+export async function updateAdminSubmission(
+  id: number,
+  payload: AdminSubmissionUpdatePayload
+): Promise<AdminSubmissionItem> {
   const token = getStoredAdminToken();
   const res = await fetch(getApiUrl(`/api/admin/uploads/${id}`), {
     method: 'PATCH',
     headers: adminHeaders(token, { 'Content-Type': 'application/json' }),
     credentials: 'include',
-    body: JSON.stringify({ status }),
+    body: JSON.stringify(payload),
   });
   const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(data.error || 'Failed to update status.');
+  if (!res.ok) throw new Error(data.error || 'Failed to update submission.');
+  return data.submission;
+}
+
+export async function replaceSubmissionFile(
+  id: number,
+  fileBlob: Blob,
+  fileName: string
+): Promise<{ id: number; fileName: string; mimeType: string; fileSize: number }> {
+  const token = getStoredAdminToken();
+  const formData = new FormData();
+  formData.append('file', fileBlob, fileName);
+  const res = await fetch(getApiUrl(`/api/admin/uploads/${id}/file`), {
+    method: 'PUT',
+    headers: adminHeaders(token),
+    credentials: 'include',
+    body: formData,
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error || 'Failed to save redacted file.');
+  return data.submission;
+}
+
+export async function fetchAdminFileBuffer(id: number): Promise<ArrayBuffer> {
+  const token = getStoredAdminToken();
+  const res = await fetch(getApiUrl(`/api/admin/uploads/${id}/file`), {
+    headers: adminHeaders(token),
+    credentials: 'include',
+  });
+  if (!res.ok) {
+    throw new Error('Failed to load file for redaction.');
+  }
+  return res.arrayBuffer();
 }
 
 export async function deleteSubmission(id: number): Promise<void> {

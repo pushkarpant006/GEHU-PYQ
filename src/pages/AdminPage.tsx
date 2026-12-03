@@ -3,8 +3,10 @@ import {
   BarChart3,
   Check,
   Download,
+  Eraser,
   Eye,
   FileText,
+  FolderTree,
   Image as ImageIcon,
   Lock,
   LogOut,
@@ -16,6 +18,8 @@ import {
 import { AnalyticsDashboard } from '../components/AnalyticsDashboard';
 import { PageNavHeader } from '../components/PageNavHeader';
 import { PdfPreviewModal } from '../components/PdfPreviewModal';
+import { PdfRedactorModal } from '../components/PdfRedactorModal';
+import { PublishTargetModal } from '../components/PublishTargetModal';
 import {
   adminLogin,
   adminLogout,
@@ -28,6 +32,7 @@ import {
   type AdminFeedbackItem,
   type AdminSubmissionItem,
 } from '../services/apiService';
+import { refreshApprovedPapers } from '../services/libraryService';
 import type { PaperDocument } from '../types/library';
 
 function formatBytes(bytes: number): string {
@@ -54,6 +59,11 @@ export function AdminPage() {
     null
   );
   const [previewImage, setPreviewImage] = useState<{ url: string; title: string } | null>(null);
+  const [redactingSubmission, setRedactingSubmission] = useState<AdminSubmissionItem | null>(null);
+  const [publishingSubmission, setPublishingSubmission] = useState<AdminSubmissionItem | null>(
+    null
+  );
+  const [actionNotice, setActionNotice] = useState<string | null>(null);
 
   async function loadOverview() {
     setLoadingData(true);
@@ -111,13 +121,37 @@ export function AdminPage() {
   }
 
   async function handleStatus(id: number, status: 'pending' | 'approved' | 'rejected') {
-    await updateSubmissionStatus(id, status);
-    setSubmissions((prev) => prev.map((s) => (s.id === id ? { ...s, status } : s)));
+    const updated = await updateSubmissionStatus(id, status);
+    setSubmissions((prev) => prev.map((s) => (s.id === id ? { ...s, ...updated } : s)));
+    await refreshApprovedPapers();
   }
 
   async function handleDeleteSubmission(id: number) {
     await deleteSubmission(id);
     setSubmissions((prev) => prev.filter((s) => s.id !== id));
+    await refreshApprovedPapers();
+  }
+
+  function handleRedactionSaved(updatedFile: {
+    id: number;
+    fileName: string;
+    mimeType: string;
+    fileSize: number;
+  }) {
+    setSubmissions((prev) =>
+      prev.map((s) => (s.id === updatedFile.id ? { ...s, ...updatedFile } : s))
+    );
+    setActionNotice(
+      `Saved redacted PDF "${updatedFile.fileName}". Personal details are permanently hidden.`
+    );
+    void refreshApprovedPapers();
+  }
+
+  function handleTargetUpdated(updated: AdminSubmissionItem) {
+    setSubmissions((prev) => prev.map((s) => (s.id === updated.id ? { ...s, ...updated } : s)));
+    setActionNotice(
+      `Approved & listed "${updated.targetSubjectTitle || updated.subject || updated.fileName}" (${updated.contributorName || 'Contributor'}) on the PYQ site.`
+    );
   }
 
   async function handleDeleteFeedback(id: number) {
@@ -264,6 +298,12 @@ export function AdminPage() {
       </div>
 
       {dataError && <div className="form-alert form-alert-error">{dataError}</div>}
+      {actionNotice && (
+        <div className="form-alert form-alert-success">
+          <Check size={16} />
+          <span>{actionNotice}</span>
+        </div>
+      )}
 
       <div className="analysis-filter-row" role="tablist">
         <button
@@ -349,6 +389,22 @@ export function AdminPage() {
                     {item.notes && (
                       <p style={{ fontSize: '13.5px', marginTop: '6px' }}>Notes: {item.notes}</p>
                     )}
+                    {item.status === 'approved' && (
+                      <p
+                        style={{
+                          fontSize: '12.5px',
+                          color: 'var(--accent)',
+                          fontWeight: 600,
+                          marginTop: '6px',
+                        }}
+                      >
+                        Live on Site: {item.targetCourseTitle || item.course} /{' '}
+                        {(item.targetSemesterId || item.semester).replace('sem-', 'Semester ')} /{' '}
+                        {item.targetSubjectTitle || item.subject || 'General Paper'} (
+                        {item.targetPaperType === 'practical' ? 'Practical' : 'Theory'}) ·
+                        Contributor: {item.contributorName || item.uploaderName || 'GEHU Contributor'}
+                      </p>
+                    )}
                   </div>
 
                   <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
@@ -360,6 +416,15 @@ export function AdminPage() {
                       {isPdf ? <Eye size={15} /> : <ImageIcon size={15} />}
                       <span>Preview</span>
                     </button>
+                    <button
+                      type="button"
+                      className="btn-outline"
+                      onClick={() => setRedactingSubmission(item)}
+                      title="Hide Roll No or personal details on this PDF/image"
+                    >
+                      <Eraser size={15} />
+                      <span>Hide Roll No</span>
+                    </button>
                     <a
                       href={getAdminFileUrl(item.id, true)}
                       download={item.fileName}
@@ -368,16 +433,28 @@ export function AdminPage() {
                       <Download size={15} />
                       <span>Download</span>
                     </a>
-                    {item.status !== 'approved' && (
-                      <button
-                        type="button"
-                        className="btn-outline"
-                        onClick={() => handleStatus(item.id, 'approved')}
-                      >
-                        <Check size={15} />
-                        <span>Approve</span>
-                      </button>
-                    )}
+                    <button
+                      type="button"
+                      className={item.status === 'approved' ? 'btn-outline' : 'btn-analyzer'}
+                      onClick={() => setPublishingSubmission(item)}
+                      style={
+                        item.status === 'approved'
+                          ? undefined
+                          : { minHeight: '38px', padding: '8px 14px', fontSize: '13px' }
+                      }
+                    >
+                      {item.status === 'approved' ? (
+                        <>
+                          <FolderTree size={15} />
+                          <span>Edit Path / Contributor</span>
+                        </>
+                      ) : (
+                        <>
+                          <Check size={15} />
+                          <span>Set Path &amp; Approve</span>
+                        </>
+                      )}
+                    </button>
                     {item.status !== 'rejected' && (
                       <button
                         type="button"
@@ -454,6 +531,18 @@ export function AdminPage() {
         paper={previewPdf?.paper ?? null}
         subjectTitle={previewPdf?.title ?? ''}
         onClose={() => setPreviewPdf(null)}
+      />
+
+      <PdfRedactorModal
+        submission={redactingSubmission}
+        onClose={() => setRedactingSubmission(null)}
+        onSaved={handleRedactionSaved}
+      />
+
+      <PublishTargetModal
+        submission={publishingSubmission}
+        onClose={() => setPublishingSubmission(null)}
+        onUpdated={handleTargetUpdated}
       />
 
       {previewImage && (

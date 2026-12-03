@@ -3,7 +3,12 @@ import { Link, useParams } from 'react-router-dom';
 import { ArrowRight, Download, Eye, FileText, FileX2, Sparkles } from 'lucide-react';
 import { PageNavHeader } from '../components/PageNavHeader';
 import { PdfPreviewModal } from '../components/PdfPreviewModal';
-import { getPapersForSubject, getSubjectById } from '../services/libraryService';
+import {
+  getPapersForSubject,
+  getSubjectAnalysis,
+  getSubjectById,
+  useLibraryCourses,
+} from '../services/libraryService';
 import { trackPdfInteraction } from '../services/backgroundTracker';
 import type { PaperDocument, PaperType } from '../types/library';
 
@@ -17,11 +22,13 @@ export function PaperListPage() {
   } = useParams();
 
   const normalizedType: PaperType = paperType === 'practical' ? 'practical' : 'theory';
+  const courses = useLibraryCourses();
   const { course, year, semester, subject } = getSubjectById(
     courseId,
     yearId,
     semesterId,
-    subjectId
+    subjectId,
+    courses
   );
 
   const [selectedPaper, setSelectedPaper] = useState<PaperDocument | null>(null);
@@ -39,6 +46,7 @@ export function PaperListPage() {
   }
 
   const papers = getPapersForSubject(subject, normalizedType);
+  const hasAnalysis = Boolean(getSubjectAnalysis(course.id, semester.id, subject.id, normalizedType));
   const subjectPath = `/course/${course.id}/year/${year.id}/semester/${semester.id}/subject/${subject.id}`;
   const categoryLabel = normalizedType === 'theory' ? 'Theory' : 'Practical';
 
@@ -69,7 +77,7 @@ export function PaperListPage() {
           </span>
         </div>
 
-        {papers.length > 0 && (
+        {papers.length > 0 && hasAnalysis && (
           <div className="analyzer-callout-card">
             <div className="analyzer-callout-info">
               <div className="folder-icon-tile" style={{ width: '44px', height: '44px' }}>
@@ -95,6 +103,16 @@ export function PaperListPage() {
               <span>Show Repeated Gold 🏆</span>
               <ArrowRight size={15} />
             </Link>
+          </div>
+        )}
+
+        {papers.length > 0 && !hasAnalysis && (
+          <div className="dashed-banner" style={{ alignItems: 'flex-start', padding: '16px 18px' }}>
+            <span className="micro-label">COMMUNITY UPLOAD ARCHIVE</span>
+            <p className="dashed-banner-text">
+              These {categoryLabel.toLowerCase()} paper{papers.length === 1 ? ' was' : 's were'}{' '}
+              uploaded by student contributors. Topic analysis will be added in a future update.
+            </p>
           </div>
         )}
 

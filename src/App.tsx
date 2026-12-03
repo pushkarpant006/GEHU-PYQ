@@ -11,14 +11,17 @@ import { PaperListPage } from './pages/PaperListPage';
 import { AnalysisPage } from './pages/AnalysisPage';
 import { SubmitPage } from './pages/SubmitPage';
 import { AdminPage } from './pages/AdminPage';
+import { LegalPage } from './pages/LegalPage';
 import { filterAnalyticsEvent } from './services/analyticsService';
 import { initBackgroundTracker, trackRouteVisit } from './services/backgroundTracker';
+import { ensureApprovedPapersLoaded } from './services/libraryService';
 
 function BackgroundAnalyticsObserver() {
   const { pathname } = useLocation();
 
   useEffect(() => {
     initBackgroundTracker();
+    ensureApprovedPapersLoaded();
   }, []);
 
   useEffect(() => {
@@ -56,6 +59,7 @@ export function App() {
           <Route path="/contribute" element={<SubmitPage initialTab="upload" />} />
           <Route path="/upload" element={<SubmitPage initialTab="upload" />} />
           <Route path="/feedback" element={<SubmitPage initialTab="feedback" />} />
+          <Route path="/legal" element={<LegalPage />} />
           <Route path="/admin" element={<AdminPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

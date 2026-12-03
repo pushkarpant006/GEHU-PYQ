@@ -18,6 +18,14 @@ import {
   createCollectAnalyticsHandler,
   ensureAnalyticsTables,
 } from './analytics';
+import {
+  createAdminReplaceSubmissionFileHandler,
+  createAdminUpdateSubmissionHandler,
+  createListApprovedPapersHandler,
+  createStreamApprovedPaperFileHandler,
+  ensureSubmissionColumns,
+  listAllSubmissionMetadata,
+} from './submissions';
 
 const prisma = new PrismaClient();
 const app = express();
@@ -35,6 +43,20 @@ const upload = multer({
   storage: multer.memoryStorage(),
   limits: {
     fileSize: 10 * 1024 * 1024, // 10 MB per upload
+  },
+  fileFilter: (_req, file, cb) => {
+    if (ALLOWED_MIME_TYPES.has(file.mimetype)) {
+      cb(null, true);
+    } else {
+      cb(new Error('Only PDF, PNG, JPG, or WEBP files are allowed.'));
+    }
+  },
+});
+
+const adminFileUpload = multer({
+  storage: multer.memoryStorage(),
+  limits: {
+    fileSize: 20 * 1024 * 1024, // 20 MB for redacted PDFs
   },
   fileFilter: (_req, file, cb) => {
     if (ALLOWED_MIME_TYPES.has(file.mimetype)) {
@@ -69,6 +91,10 @@ app.use(express.text({ type: 'text/plain', limit: '256kb' }));
 
 ensureAnalyticsTables(prisma).catch((err) => {
   console.error('Analytics table initialization warning:', err);
+});
+
+ensureSubmissionColumns(prisma).catch((err) => {
+  console.error('Submission schema initialization warning:', err);
 });
 
 /** Ensure the default admin user from env exists in AdminUser table. */
@@ -188,6 +214,10 @@ app.post('/api/uploads', upload.single('file'), async (req: Request, res: Respon
 // Background analytics collection (public, non-blocking)
 app.post('/api/analytics/collect', createCollectAnalyticsHandler(prisma));
 
+// Public approved PYQ papers from database
+app.get('/api/papers/approved', createListApprovedPapersHandler(prisma));
+app.get('/api/papers/approved/:id/file', createStreamApprovedPaperFileHandler(prisma));
+
 // Admin auth
 app.post('/api/admin/login', async (req: Request, res: Response) => {
   try {
@@ -235,23 +265,7 @@ app.get('/api/admin/overview', requireAdmin, async (_req: AuthenticatedRequest, 
       prisma.feedback.findMany({
         orderBy: { createdAt: 'desc' },
       }),
-      prisma.paperSubmission.findMany({
-        orderBy: { createdAt: 'desc' },
-        select: {
-          id: true,
-          uploaderName: true,
-          course: true,
-          semester: true,
-          subject: true,
-          examYear: true,
-          notes: true,
-          fileName: true,
-          mimeType: true,
-          fileSize: true,
-          status: true,
-          createdAt: true,
-        },
-      }),
+      listAllSubmissionMetadata(prisma),
     ]);
 
     res.json({ feedback, submissions });
@@ -298,27 +312,16 @@ app.get('/api/admin/uploads/:id/file', requireAdmin, async (req: AuthenticatedRe
   }
 });
 
-// Update submission status
-app.patch('/api/admin/uploads/:id', requireAdmin, async (req: AuthenticatedRequest, res: Response) => {
-  try {
-    const id = Number.parseInt(String(req.params.id), 10);
-    const status = typeof req.body?.status === 'string' ? req.body.status : '';
-    if (!Number.isFinite(id) || !['pending', 'approved', 'rejected'].includes(status)) {
-      res.status(400).json({ error: 'Invalid id or status.' });
-      return;
-    }
+// Update submission status, target path, or contributor name
+app.patch('/api/admin/uploads/:id', requireAdmin, createAdminUpdateSubmissionHandler(prisma));
 
-    const updated = await prisma.paperSubmission.update({
-      where: { id },
-      data: { status },
-      select: { id: true, status: true },
-    });
-    res.json({ ok: true, submission: updated });
-  } catch (err) {
-    console.error('Update status error:', err);
-    res.status(500).json({ error: 'Failed to update status.' });
-  }
-});
+// Replace submission file (e.g. after redacting Roll No / personal details)
+app.put(
+  '/api/admin/uploads/:id/file',
+  requireAdmin,
+  adminFileUpload.single('file'),
+  createAdminReplaceSubmissionFileHandler(prisma)
+);
 
 // Delete submission
 app.delete('/api/admin/uploads/:id', requireAdmin, async (req: AuthenticatedRequest, res: Response) => {

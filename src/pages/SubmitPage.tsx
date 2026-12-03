@@ -1,7 +1,8 @@
-import { useState, type FormEvent } from 'react';
+import { useMemo, useState, type FormEvent } from 'react';
 import { CheckCircle2, FileUp, MessageSquarePlus, Send, UploadCloud } from 'lucide-react';
 import { PageNavHeader } from '../components/PageNavHeader';
 import { submitFeedback, uploadPaperSubmission } from '../services/apiService';
+import { getBaseCourses, getYearIdForSemester } from '../services/libraryService';
 
 interface SubmitPageProps {
   initialTab?: 'upload' | 'feedback';
@@ -21,6 +22,52 @@ export function SubmitPage({ initialTab = 'upload' }: SubmitPageProps) {
   const [uploadLoading, setUploadLoading] = useState(false);
   const [uploadError, setUploadError] = useState<string | null>(null);
   const [uploadSuccess, setUploadSuccess] = useState<string | null>(null);
+
+  const baseCourses = useMemo(() => getBaseCourses(), []);
+  const subjectSuggestions = useMemo(() => {
+    const courseNorm = course.trim().toLowerCase().replace(/[^a-z0-9]/g, '');
+    const matchedCourse = baseCourses.find((c) => c.id === courseNorm);
+    if (!matchedCourse) return [];
+    const semMatch = semester.match(/\d+/);
+    const semId = semMatch ? `sem-${semMatch[0]}` : 'sem-1';
+    const yearId = getYearIdForSemester(semId);
+    const year = matchedCourse.years.find((y) => y.id === yearId);
+    const sem = year?.semesters.find((s) => s.id === semId);
+    return sem?.subjects ?? [];
+  }, [baseCourses, course, semester]);
+
+  function handleFileChange(nextFile: File | null) {
+    setFile(nextFile);
+    if (!nextFile) return;
+
+    const name = nextFile.name;
+    const yearMatch = name.match(/\b(20[1-3]\d)\b/);
+    if (yearMatch) {
+      setExamYear(yearMatch[1]);
+    }
+
+    if (!subject.trim()) {
+      const codeMatch = name.match(/\b([A-Za-z]{2,5})\s*[-_]?\s*(\d{3})\b/);
+      if (codeMatch) {
+        const formattedCode = `${codeMatch[1].toUpperCase()}-${codeMatch[2]}`;
+        const matched = subjectSuggestions.find(
+          (s) => s.code.toUpperCase() === formattedCode
+        );
+        setSubject(matched ? matched.title : formattedCode);
+      }
+    }
+
+    if (!notes.trim()) {
+      const lower = name.toLowerCase();
+      if (lower.includes('practical') || lower.includes('lab')) {
+        setNotes('Practical');
+      } else if (lower.includes('mid')) {
+        setNotes('Mid Term');
+      } else if (lower.includes('end')) {
+        setNotes('End Term');
+      }
+    }
+  }
 
   // Feedback state
   const [fbName, setFbName] = useState('');
@@ -176,11 +223,17 @@ export function SubmitPage({ initialTab = 'upload' }: SubmitPageProps) {
               <span className="form-label">Subject Name / Paper Code (optional)</span>
               <input
                 type="text"
+                list="submit-subject-suggestions"
                 className="form-input"
                 placeholder="e.g. Engineering Chemistry (TCH-101)"
                 value={subject}
                 onChange={(e) => setSubject(e.target.value)}
               />
+              <datalist id="submit-subject-suggestions">
+                {subjectSuggestions.map((sub) => (
+                  <option key={sub.id} value={sub.title} />
+                ))}
+              </datalist>
             </label>
 
             <label className="form-field">
@@ -225,7 +278,7 @@ export function SubmitPage({ initialTab = 'upload' }: SubmitPageProps) {
               type="file"
               accept="application/pdf,image/png,image/jpeg,image/webp"
               className="form-input form-file-input"
-              onChange={(e) => setFile(e.target.files?.[0] ?? null)}
+              onChange={(e) => handleFileChange(e.target.files?.[0] ?? null)}
               required
             />
           </label>
@@ -237,6 +290,18 @@ export function SubmitPage({ initialTab = 'upload' }: SubmitPageProps) {
               <span>{uploadSuccess}</span>
             </div>
           )}
+
+          <div className="form-alert" style={{ backgroundColor: 'var(--bg-tint)', border: '1px solid var(--border-dashed)', color: 'var(--ink-primary)' }}>
+            <span>
+              <strong>Privacy &amp; Legal Note:</strong> Please try to hide/crop your Roll No before
+              uploading (our team also masks personal details before publishing). Papers are shared
+              for student exam prep; takedown requests:{' '}
+              <a href="mailto:rohangehu@gmail.com" style={{ color: 'var(--accent)', fontWeight: 600 }}>
+                rohangehu@gmail.com
+              </a>
+              .
+            </span>
+          </div>
 
           <div>
             <button type="submit" className="btn-analyzer" disabled={uploadLoading}>
@@ -253,7 +318,9 @@ export function SubmitPage({ initialTab = 'upload' }: SubmitPageProps) {
             </div>
             <div>
               <span className="micro-label">FEEDBACK</span>
-              <h2 style={{ fontSize: '18px', fontWeight: 700 }}>Help improve Graphic Era PYQ Library</h2>
+              <h2 style={{ fontSize: '18px', fontWeight: 700 }}>
+                Help improve Graphic Era PYQ with Analysis
+              </h2>
             </div>
           </div>
 

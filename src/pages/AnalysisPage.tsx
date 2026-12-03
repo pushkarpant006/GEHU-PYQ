@@ -1,6 +1,18 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useParams } from 'react-router-dom';
-import { Calendar, Clock, FileX2, Flame, Layers, Repeat, Sparkles } from 'lucide-react';
+import {
+  Calendar,
+  Check,
+  Clock,
+  Copy,
+  ExternalLink,
+  FileX2,
+  Flame,
+  Layers,
+  Repeat,
+  Sparkles,
+} from 'lucide-react';
+import { AnalysisReviewCard } from '../components/AnalysisReviewCard';
 import { PageNavHeader } from '../components/PageNavHeader';
 import {
   getDynamicMemeVerdict,
@@ -30,6 +42,70 @@ function getPriorityBadgeClass(priority: ImportantTopicItem['priority']): string
   return 'badge-pill badge-priority-core';
 }
 
+function buildTopicPrompt(
+  subjectTitle: string,
+  categoryLabel: string,
+  item: ImportantTopicItem
+): string {
+  const concepts = item.subtopics.map((s) => `- ${s}`).join('\n');
+  const questions = item.sampleQuestions.map((q) => `- ${q}`).join('\n');
+  return [
+    `Explain this exam topic simply with solved examples and quick revision notes:`,
+    `Subject: ${subjectTitle} (${categoryLabel})`,
+    `Topic: ${item.topic}`,
+    '',
+    'Key Concepts:',
+    concepts,
+    '',
+    'Past Exam Questions:',
+    questions,
+  ].join('\n');
+}
+
+function buildChatGptUrl(
+  subjectTitle: string,
+  categoryLabel: string,
+  item: ImportantTopicItem
+): string {
+  const fullPrompt = buildTopicPrompt(subjectTitle, categoryLabel, item);
+  const encoded = encodeURIComponent(fullPrompt);
+  if (encoded.length <= 1800) {
+    return `https://chatgpt.com/?q=${encoded}`;
+  }
+  const compactPrompt = [
+    `Explain this exam topic simply with solved examples and quick revision notes:`,
+    `Subject: ${subjectTitle} (${categoryLabel})`,
+    `Topic: ${item.topic}`,
+    `Key Concepts: ${item.subtopics.join('; ')}`,
+  ].join('\n');
+  return `https://chatgpt.com/?q=${encodeURIComponent(compactPrompt)}`;
+}
+
+async function copyTextToClipboard(text: string): Promise<boolean> {
+  try {
+    if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(text);
+      return true;
+    }
+  } catch {
+    // Fallback below
+  }
+  try {
+    const textarea = document.createElement('textarea');
+    textarea.value = text;
+    textarea.setAttribute('readonly', '');
+    textarea.style.position = 'fixed';
+    textarea.style.opacity = '0';
+    document.body.appendChild(textarea);
+    textarea.select();
+    const ok = document.execCommand('copy');
+    document.body.removeChild(textarea);
+    return ok;
+  } catch {
+    return false;
+  }
+}
+
 export function AnalysisPage() {
   const {
     courseId = '',
@@ -51,6 +127,16 @@ export function AnalysisPage() {
   const [priorityFilter, setPriorityFilter] = useState<PriorityFilter>('All');
   const [summaryExpanded, setSummaryExpanded] = useState(false);
   const [nightBeforeMode, setNightBeforeMode] = useState(false);
+  const [copiedTopic, setCopiedTopic] = useState<string | null>(null);
+  const copyTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (copyTimerRef.current !== null) {
+        window.clearTimeout(copyTimerRef.current);
+      }
+    };
+  }, []);
 
   const analysis =
     course && semester && subject
@@ -107,6 +193,18 @@ export function AnalysisPage() {
     ? [...activeAnalysis.yearsAnalyzed].sort((a, b) => b - a)
     : [];
   const highTopicCount = activeAnalysis?.topics.filter((t) => t.priority === 'High').length ?? 0;
+
+  const handleCopyPrompt = async (item: ImportantTopicItem) => {
+    const ok = await copyTextToClipboard(buildTopicPrompt(subject.title, categoryLabel, item));
+    if (!ok) return;
+    setCopiedTopic(item.topic);
+    if (copyTimerRef.current !== null) {
+      window.clearTimeout(copyTimerRef.current);
+    }
+    copyTimerRef.current = window.setTimeout(() => {
+      setCopiedTopic(null);
+    }, 2200);
+  };
 
   return (
     <>
@@ -399,11 +497,57 @@ export function AnalysisPage() {
                         ))}
                       </ul>
                     </div>
+
+                    <div className="topic-card-actions">
+                      <span className="topic-card-action-hint">
+                        Need a quick explanation? Open directly in ChatGPT with this topic pre-filled
+                      </span>
+                      <div className="topic-card-action-btns">
+                        <a
+                          href={buildChatGptUrl(subject.title, categoryLabel, item)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="chatgpt-link-btn"
+                        >
+                          <Sparkles size={14} />
+                          <span>Explain with ChatGPT</span>
+                          <ExternalLink size={13} />
+                        </a>
+                        <button
+                          type="button"
+                          className={`copy-ai-btn ${
+                            copiedTopic === item.topic ? 'copy-ai-btn-done' : ''
+                          }`}
+                          onClick={() => handleCopyPrompt(item)}
+                        >
+                          {copiedTopic === item.topic ? (
+                            <>
+                              <Check size={14} />
+                              <span>Copied!</span>
+                            </>
+                          ) : (
+                            <>
+                              <Copy size={14} />
+                              <span>Copy Prompt</span>
+                            </>
+                          )}
+                        </button>
+                      </div>
+                    </div>
                   </article>
                 );
               })}
             </div>
           </section>
+
+          <AnalysisReviewCard
+            courseTitle={course.title}
+            semesterTitle={semester.title}
+            subjectTitle={subject.title}
+            categoryLabel={categoryLabel}
+            scopeLabel={analysisScope === 'last3' ? 'Last 3 Years' : 'All Papers'}
+            reviewKey={`${course.id}-${semester.id}-${subject.id}-${normalizedType}`}
+          />
         </>
       )}
     </>

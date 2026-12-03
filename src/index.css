@@ -1705,3 +1705,162 @@ button {
   font-weight: 600;
   color: var(--accent);
 }
+
+/* Analysis Page Review Card */
+.analysis-review-card {
+  gap: 14px;
+}
+
+.analysis-review-votes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.review-vote-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-size: 13.5px;
+  font-weight: 600;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.12s ease;
+}
+
+.review-vote-btn:hover {
+  background-color: var(--bg-tint);
+  border-color: #bfe3d1;
+}
+
+.review-vote-btn:active {
+  transform: scale(0.97);
+}
+
+.review-vote-yes-active {
+  background-color: var(--bg-tint);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.review-vote-no-active {
+  background-color: #fff1f2;
+  border-color: #f43f5e;
+  color: #be123c;
+}
+
+.analysis-review-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+@media (min-width: 600px) {
+  .analysis-review-footer {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .analysis-review-name {
+    max-width: 260px;
+  }
+}
+
+:root[data-theme='dark'] .review-vote-btn:hover {
+  border-color: #2f574a;
+}
+
+:root[data-theme='dark'] .review-vote-no-active {
+  background-color: #35161f;
+  border-color: #be123c;
+  color: #fda4af;
+}
+
+/* Topic Card AI Actions (Explain with ChatGPT + Copy Prompt) */
+.topic-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-top: 12px;
+  margin-top: 2px;
+  border-top: 1px dashed var(--border-subtle);
+}
+
+.topic-card-action-hint {
+  font-size: 12px;
+  color: var(--ink-muted);
+  line-height: 1.4;
+}
+
+.topic-card-action-btns {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.chatgpt-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  background-color: var(--accent-solid);
+  border: 1px solid var(--accent-solid);
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 600;
+  transition: background-color 0.15s ease, transform 0.12s ease;
+}
+
+.chatgpt-link-btn:hover {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+.chatgpt-link-btn:active {
+  transform: scale(0.97);
+}
+
+.copy-ai-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-size: 12.5px;
+  font-weight: 600;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.12s ease;
+}
+
+.copy-ai-btn:hover {
+  background-color: var(--bg-tint);
+  border-color: #bfe3d1;
+  color: var(--accent);
+}
+
+.copy-ai-btn:active {
+  transform: scale(0.97);
+}
+
+.copy-ai-btn-done {
+  background-color: var(--bg-tint);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+:root[data-theme='dark'] .copy-ai-btn:hover {
+  border-color: #2f574a;
+}

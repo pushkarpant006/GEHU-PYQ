@@ -236,12 +236,7 @@ export function AnalysisReviewCard({
 
       <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
         <label className="form-field">
-          <span className="form-label">
-            How can we make it better?{' '}
-            <span style={{ color: 'var(--ink-muted)', fontWeight: 400 }}>
-              (only fill if you want to send a review)
-            </span>
-          </span>
+          <span className="form-label">How can we make it better?</span>
           <textarea
             className="form-input"
             rows={3}

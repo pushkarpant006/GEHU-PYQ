@@ -830,7 +830,7 @@
                 "id": "tcs-503",
                 "title": "Database Management System (TCS-503)",
                 "code": "TCS-503",
-                "subtitle": "3 question papers",
+                "subtitle": "5 question papers",
                 "papers": {
                   "theory": [
                     {
@@ -859,6 +859,24 @@
                       "fileName": "TCS-503-END-2023.pdf",
                       "fileSize": "269 KB",
                       "pdfUrl": "/papers/btech/sem-5/2023/TCS-503-END-2023.pdf"
+                    },
+                    {
+                      "id": "btech-sem-5-tcs-503-2022-tcs-503-end-2022-pdf",
+                      "year": 2022,
+                      "title": "2022 · End Term",
+                      "subtitle": "TCS-503-END-2022.pdf",
+                      "fileName": "TCS-503-END-2022.pdf",
+                      "fileSize": "88 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2022/TCS-503-END-2022.pdf"
+                    },
+                    {
+                      "id": "btech-sem-5-tcs-503-2018-tcs-402-end-2018-pdf",
+                      "year": 2018,
+                      "title": "2018 · End Term",
+                      "subtitle": "TCS-402-END-2018.pdf",
+                      "fileName": "TCS-402-END-2018.pdf",
+                      "fileSize": "906 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2018/TCS-402-END-2018.pdf"
                     }
                   ],
                   "practical": []

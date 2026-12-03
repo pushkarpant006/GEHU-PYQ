@@ -3363,134 +3363,278 @@
     }
   },
   "btech/sem-5/tcs-503/theory": {
-    "papersAnalyzed": 3,
+    "papersAnalyzed": 5,
     "yearsAnalyzed": [
       2025,
       2024,
-      2023
+      2023,
+      2022,
+      2018
     ],
-    "summary": "DBMS exams consistently cover schema architecture/data independence, ER diagram design and relational mapping, SQL/relational algebra, functional dependencies/normalization/decomposition, and transaction serializability/2PL/recovery.",
+    "summary": "Across all 5 end-term papers (2018–2025), DBMS repeats the exact same 6 core units every year: DBMS architecture/data independence, ER diagram design & relational mapping, SQL/relational algebra/joins, functional dependencies/normalization/lossless decomposition, transaction ACID & serializability, and concurrency control (2PL/locking) & crash recovery.",
     "topics": [
       {
         "topic": "Functional Dependencies, Normalization & Decomposition",
         "priority": "High",
-        "frequencyLabel": "Asked in 3 of 3 papers",
+        "frequencyLabel": "Asked in 5 of 5 papers",
         "years": [
           2025,
           2024,
-          2023
+          2023,
+          2022,
+          2018
         ],
-        "questionCount": 12,
+        "questionCount": 17,
         "subtopics": [
-          "Candidate keys, minimal cover, and equivalence of FD sets",
-          "Normal forms (1NF, 2NF, 3NF, BCNF) and identifying highest normal form",
+          "Candidate keys, attribute closure, minimal cover, and equivalence of FD sets",
+          "Data redundancy anomalies and normal forms (1NF, 2NF, 3NF, BCNF, 4NF/MVD, 5NF)",
           "Testing lossless-join and dependency-preserving decompositions"
         ],
         "sampleQuestions": [
-          "Given a relation schema and functional dependencies, determine the candidate keys and highest normal form.",
-          "Inspect whether a given decomposition is lossless-join and dependency-preserving, and test equivalence of two FD sets."
+          "Given a relation schema and functional dependencies, determine candidate keys, closure, and highest normal form (or prove 2NF vs 3NF/BCNF).",
+          "Test whether a given decomposition is lossless-join and dependency-preserving, or find minimal cover / equivalence of FD sets."
         ]
       },
       {
-        "topic": "ER Modeling & Relational Schema Mapping",
+        "topic": "SQL, Relational Algebra, Joins, Constraints & Triggers",
         "priority": "High",
-        "frequencyLabel": "Asked in 3 of 3 papers",
+        "frequencyLabel": "Asked in 5 of 5 papers",
         "years": [
           2025,
           2024,
-          2023
+          2023,
+          2022,
+          2018
         ],
-        "questionCount": 8,
+        "questionCount": 17,
         "subtopics": [
-          "ER diagram components, attributes, specialization/generalization, strong vs. weak entities",
-          "Mapping cardinalities, participation constraints, and minimum relational tables",
-          "Designing complete ER diagrams for University or Soccer Team scenarios"
+          "Writing queries in SQL (aggregate functions, LIKE/IN/BETWEEN, DQL/TCL) and Relational Algebra (Train/Employee schemas, division)",
+          "Inner, natural, cross, left outer, and right outer joins with examples",
+          "Referential integrity (ON DELETE CASCADE/SET NULL), domain constraints, cursors, and triggers"
         ],
         "sampleQuestions": [
-          "Design an ER diagram for a university or soccer match database showing cardinalities and primary keys, and convert it to relational schemas.",
-          "Differentiate between strong and weak entities and evaluate the minimum number of tables required for a given ER diagram."
+          "Write SQL and Relational Algebra queries on EMPLOYEE/WORKS_FOR/COMPANY, EMP/DEPT, or Train schemas.",
+          "Explain types of SQL joins, aggregate functions, and referential/domain integrity constraints (or cursors & triggers)."
         ]
       },
       {
-        "topic": "SQL, Relational Algebra, Joins & Integrity Constraints",
+        "topic": "DBMS Architecture, Data Independence, Data Models & Keys",
         "priority": "High",
-        "frequencyLabel": "Asked in 3 of 3 papers",
+        "frequencyLabel": "Asked in 5 of 5 papers",
         "years": [
           2025,
           2024,
-          2023
+          2023,
+          2022,
+          2018
         ],
-        "questionCount": 8,
+        "questionCount": 14,
         "subtopics": [
-          "Writing queries in SQL and Relational Algebra (including division)",
-          "Inner, natural, cross, left outer, and right outer joins",
-          "Referential integrity (ON DELETE CASCADE/SET NULL), SQL command types, and stored procedures"
+          "Three-schema architecture, view of data, extension vs intension, and logical vs physical data independence",
+          "Database users, DBA vs Database Manager, Codd’s rules, data models, and DBMS vs flat-file systems",
+          "Super key, candidate key, and primary key distinctions"
         ],
         "sampleQuestions": [
-          "Write SQL and Relational Algebra queries on the EMPLOYEE/WORKS_FOR/COMPANY schema.",
-          "Analyze cascading deletes across foreign-key-linked tables and contrast relational model integrity constraints."
+          "Describe the three-schema architecture and differentiate logical vs physical data independence with practical examples.",
+          "Explain database user types, DBA vs Database Manager, Codd’s rules, or candidate/primary/super key differences."
         ]
       },
       {
         "topic": "Transactions, ACID Properties & Serializability",
         "priority": "High",
-        "frequencyLabel": "Asked in 3 of 3 papers",
+        "frequencyLabel": "Asked in 5 of 5 papers",
         "years": [
           2025,
           2024,
-          2023
+          2023,
+          2022,
+          2018
         ],
-        "questionCount": 8,
+        "questionCount": 12,
         "subtopics": [
-          "ACID properties and transaction state transition diagrams",
+          "ACID properties with examples and transaction state transition diagrams",
           "Lost update problem and read/write conflicts",
           "Conflict serializability, equivalent serial schedules, and view serializability"
         ],
         "sampleQuestions": [
-          "Test whether the given schedule is conflict serializable and find an equivalent serial schedule (or check view equivalence).",
-          "Explain ACID properties with examples and trace transaction execution states."
+          "Test whether a given schedule is conflict serializable / view equivalent and find an equivalent serial schedule.",
+          "Explain transaction states and ACID properties with examples (and lost update problem)."
         ]
       },
       {
-        "topic": "DBMS Architecture, Data Independence & Keys",
+        "topic": "ER Modeling & Relational Schema Mapping",
         "priority": "High",
-        "frequencyLabel": "Asked in 3 of 3 papers",
+        "frequencyLabel": "Asked in 5 of 5 papers",
         "years": [
           2025,
           2024,
-          2023
+          2023,
+          2022,
+          2018
         ],
-        "questionCount": 8,
+        "questionCount": 11,
         "subtopics": [
-          "Three-schema architecture and logical vs. physical data independence",
-          "DBMS vs. flat-file systems, database models, client-server architectures, DBA role",
-          "Super key, candidate key, and primary key distinctions"
+          "ER diagram components, attribute types, structural constraints, specialization/generalization, strong vs weak entities",
+          "Mapping cardinalities, participation constraints, and converting ER models to relational tables",
+          "Designing complete ER diagrams for University, Car Insurance, or Soccer Team scenarios"
         ],
         "sampleQuestions": [
-          "Describe the three-schema architecture and differentiate between logical and physical data independence.",
-          "Distinguish between candidate key, primary key, and super key."
+          "Design an ER diagram for a University, Car Insurance, or Soccer database with cardinalities and primary keys, and map it to relations.",
+          "Explain structural constraints, attribute types, strong vs weak entities, and minimum relational tables required."
         ]
       },
       {
-        "topic": "Concurrency Control (2PL) & Crash Recovery",
+        "topic": "Concurrency Control (2PL / Locking), Deadlocks & Crash Recovery",
         "priority": "High",
-        "frequencyLabel": "Asked in 3 of 3 papers",
+        "frequencyLabel": "Asked in 5 of 5 papers",
         "years": [
           2025,
           2024,
-          2023
+          2023,
+          2022,
+          2018
         ],
-        "questionCount": 4,
+        "questionCount": 7,
         "subtopics": [
-          "Two-Phase Locking (2PL), Strict 2PL, and Rigorous 2PL guarantees",
-          "Log-based crash recovery with checkpoints, undo, and redo lists"
+          "Locking techniques, Two-Phase Locking (2PL), Strict 2PL, Rigorous 2PL, and deadlocks",
+          "Transaction & database failure types and log-based crash recovery with checkpoints, undo, and redo lists"
         ],
         "sampleQuestions": [
-          "Define 2PL and evaluate whether Strict 2PL always generates conflict-serializable and recoverable schedules.",
-          "Given a transaction log with a checkpoint and a crash, tabulate the undo and redo operations required for recovery."
+          "Define 2PL / locking techniques and explain why concurrency control is needed (including deadlocks).",
+          "Explain types of database failures, checkpoints, or tabulate undo/redo operations from a crash recovery log."
         ]
       }
-    ]
+    ],
+    "lastThreeYears": {
+      "papersAnalyzed": 3,
+      "yearsAnalyzed": [
+        2025,
+        2024,
+        2023
+      ],
+      "summary": "DBMS exams consistently cover schema architecture/data independence, ER diagram design and relational mapping, SQL/relational algebra, functional dependencies/normalization/decomposition, and transaction serializability/2PL/recovery.",
+      "topics": [
+        {
+          "topic": "Functional Dependencies, Normalization & Decomposition",
+          "priority": "High",
+          "frequencyLabel": "Asked in 3 of 3 papers",
+          "years": [
+            2025,
+            2024,
+            2023
+          ],
+          "questionCount": 12,
+          "subtopics": [
+            "Candidate keys, minimal cover, and equivalence of FD sets",
+            "Normal forms (1NF, 2NF, 3NF, BCNF) and identifying highest normal form",
+            "Testing lossless-join and dependency-preserving decompositions"
+          ],
+          "sampleQuestions": [
+            "Given a relation schema and functional dependencies, determine the candidate keys and highest normal form.",
+            "Inspect whether a given decomposition is lossless-join and dependency-preserving, and test equivalence of two FD sets."
+          ]
+        },
+        {
+          "topic": "ER Modeling & Relational Schema Mapping",
+          "priority": "High",
+          "frequencyLabel": "Asked in 3 of 3 papers",
+          "years": [
+            2025,
+            2024,
+            2023
+          ],
+          "questionCount": 8,
+          "subtopics": [
+            "ER diagram components, attributes, specialization/generalization, strong vs. weak entities",
+            "Mapping cardinalities, participation constraints, and minimum relational tables",
+            "Designing complete ER diagrams for University or Soccer Team scenarios"
+          ],
+          "sampleQuestions": [
+            "Design an ER diagram for a university or soccer match database showing cardinalities and primary keys, and convert it to relational schemas.",
+            "Differentiate between strong and weak entities and evaluate the minimum number of tables required for a given ER diagram."
+          ]
+        },
+        {
+          "topic": "SQL, Relational Algebra, Joins & Integrity Constraints",
+          "priority": "High",
+          "frequencyLabel": "Asked in 3 of 3 papers",
+          "years": [
+            2025,
+            2024,
+            2023
+          ],
+          "questionCount": 8,
+          "subtopics": [
+            "Writing queries in SQL and Relational Algebra (including division)",
+            "Inner, natural, cross, left outer, and right outer joins",
+            "Referential integrity (ON DELETE CASCADE/SET NULL), SQL command types, and stored procedures"
+          ],
+          "sampleQuestions": [
+            "Write SQL and Relational Algebra queries on the EMPLOYEE/WORKS_FOR/COMPANY schema.",
+            "Analyze cascading deletes across foreign-key-linked tables and contrast relational model integrity constraints."
+          ]
+        },
+        {
+          "topic": "Transactions, ACID Properties & Serializability",
+          "priority": "High",
+          "frequencyLabel": "Asked in 3 of 3 papers",
+          "years": [
+            2025,
+            2024,
+            2023
+          ],
+          "questionCount": 8,
+          "subtopics": [
+            "ACID properties and transaction state transition diagrams",
+            "Lost update problem and read/write conflicts",
+            "Conflict serializability, equivalent serial schedules, and view serializability"
+          ],
+          "sampleQuestions": [
+            "Test whether the given schedule is conflict serializable and find an equivalent serial schedule (or check view equivalence).",
+            "Explain ACID properties with examples and trace transaction execution states."
+          ]
+        },
+        {
+          "topic": "DBMS Architecture, Data Independence & Keys",
+          "priority": "High",
+          "frequencyLabel": "Asked in 3 of 3 papers",
+          "years": [
+            2025,
+            2024,
+            2023
+          ],
+          "questionCount": 8,
+          "subtopics": [
+            "Three-schema architecture and logical vs. physical data independence",
+            "DBMS vs. flat-file systems, database models, client-server architectures, DBA role",
+            "Super key, candidate key, and primary key distinctions"
+          ],
+          "sampleQuestions": [
+            "Describe the three-schema architecture and differentiate between logical and physical data independence.",
+            "Distinguish between candidate key, primary key, and super key."
+          ]
+        },
+        {
+          "topic": "Concurrency Control (2PL) & Crash Recovery",
+          "priority": "High",
+          "frequencyLabel": "Asked in 3 of 3 papers",
+          "years": [
+            2025,
+            2024,
+            2023
+          ],
+          "questionCount": 4,
+          "subtopics": [
+            "Two-Phase Locking (2PL), Strict 2PL, and Rigorous 2PL guarantees",
+            "Log-based crash recovery with checkpoints, undo, and redo lists"
+          ],
+          "sampleQuestions": [
+            "Define 2PL and evaluate whether Strict 2PL always generates conflict-serializable and recoverable schedules.",
+            "Given a transaction log with a checkpoint and a crash, tabulate the undo and redo operations required for recovery."
+          ]
+        }
+      ]
+    }
   },
   "btech/sem-5/tcs-509/theory": {
     "papersAnalyzed": 3,

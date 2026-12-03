@@ -2941,21 +2941,89 @@
     ]
   },
   "btech/sem-5/tcs-502/theory": {
-    "papersAnalyzed": 5,
+    "papersAnalyzed": 6,
     "yearsAnalyzed": [
+      2026,
       2025,
       2024,
       2023,
       2022,
       2019
     ],
-    "summary": "Across all 5 end-term papers (2019–2025), Operating Systems repeats the exact same core blueprint: OS classification/system calls, CPU scheduling & synchronization numericals, Banker's algorithm/RAG deadlocks, paging/TLB/page-replacement numericals, disk scheduling, and file allocation/FAT calculations.",
+    "summary": "Across all 6 end-term papers (2019–2026), Operating Systems repeats the exact same core blueprint: OS objectives/multiprogramming/system calls, process states & PCB, Peterson's/semaphores synchronization, CPU scheduling (FCFS/SJF/SRTF/Priority/RR), deadlocks/prevention/recovery & Banker's algorithm, paging/memory allocation/page replacement numericals, disk scheduling, and file allocation/FAT/I-O buffering.",
     "topics": [
       {
-        "topic": "CPU Scheduling Algorithms (FCFS, SRTF, RR, Preemptive & Dynamic Priority)",
+        "topic": "OS Classification, System Calls, Kernels & Booting Sequence",
         "priority": "High",
-        "frequencyLabel": "Asked in 5 of 5 papers",
+        "frequencyLabel": "Asked in 6 of 6 papers",
         "years": [
+          2026,
+          2025,
+          2024,
+          2023,
+          2022,
+          2019
+        ],
+        "questionCount": 14,
+        "subtopics": [
+          "OS objectives/functions, multiprogramming vs multitasking, Batch vs Real-Time, OS structure, and booting sequence",
+          "System calls (types & lifecycle), kernel vs command interpreter separation, privileged instructions, and fork() tracing"
+        ],
+        "sampleQuestions": [
+          "Explain major objectives & functions of OS; differentiate multiprogramming vs multitasking (with diagrams) and Batch vs Real-Time OS.",
+          "Define system calls and explain different types in detail / Trace nested fork() child processes."
+        ]
+      },
+      {
+        "topic": "Paging, Segmentation, TLB, Page Table Size & Fragmentation Numericals",
+        "priority": "High",
+        "frequencyLabel": "Asked in 6 of 6 papers",
+        "years": [
+          2026,
+          2025,
+          2024,
+          2023,
+          2022,
+          2019
+        ],
+        "questionCount": 12,
+        "subtopics": [
+          "Need for memory management, paging with diagram, segmented paging, page table size & max PTE calculations",
+          "TLB Effective Memory Access Time (EMAT), memory protection hardware, and internal vs external fragmentation"
+        ],
+        "sampleQuestions": [
+          "Explain need for memory management and paging with a suitable diagram; compute per-process page table size and TLB EMAT.",
+          "Differentiate logical vs physical address space, swapping, and demand segmentation."
+        ]
+      },
+      {
+        "topic": "CPU Scheduling Algorithms (FCFS, SJF/SRTF, RR, Preemptive & Dynamic Priority)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 6 of 6 papers",
+        "years": [
+          2026,
+          2025,
+          2024,
+          2023,
+          2022,
+          2019
+        ],
+        "questionCount": 11,
+        "subtopics": [
+          "Gantt chart, average waiting time, and turnaround time numericals (FCFS, Non-Preemptive SJF, SRTF, Round Robin, Priority)",
+          "CPU utilization with I/O overlap, SJF exponential averaging, and dynamic priority parameters"
+        ],
+        "sampleQuestions": [
+          "Compute average waiting time and average turnaround time using FCFS, Non-Preemptive SJF, and Preemptive SJF (SRTF).",
+          "Draw Gantt charts and compute turnaround/waiting time for Priority and Round Robin scheduling."
+        ]
+      },
+      {
+        "topic": "Deadlocks, Prevention/Recovery, RAG & Banker's Algorithm",
+        "priority": "High",
+        "frequencyLabel": "Asked in 6 of 6 papers",
+        "years": [
+          2026,
           2025,
           2024,
           2023,
@@ -2964,82 +3032,86 @@
         ],
         "questionCount": 10,
         "subtopics": [
-          "Gantt chart, waiting time, and turnaround time numericals (FCFS, SRTF, Round Robin, Priority)",
-          "CPU utilization with I/O overlap, SJF exponential averaging, and dynamic priority parameters"
+          "Deadlock prevention techniques, recovery methods after detection, Coffman conditions, and RAG cycle detection",
+          "Banker's algorithm Need matrix, total resources, safety sequence, and immediate resource request evaluation"
         ],
         "sampleQuestions": [
-          "Draw Gantt chart and compute average turnaround/waiting time for SRTF, Priority, and Round Robin scheduling.",
-          "Compute CPU utilization for processes alternating CPU & I/O bursts under FCFS and RR; trace SJF burst prediction."
+          "Describe Banker's algorithm for safe allocation: find Need matrix, total resources, safe state, and check an incoming request.",
+          "Explain techniques to prevent deadlocks and methods to recover from deadlocks after detection."
         ]
       },
       {
-        "topic": "Paging, Segmentation, TLB, Page Table Size & Fragmentation Numericals",
+        "topic": "File Allocation Schemes, Directory Implementation, I/O Buffering & FAT",
         "priority": "High",
-        "frequencyLabel": "Asked in 5 of 5 papers",
+        "frequencyLabel": "Asked in 6 of 6 papers",
         "years": [
+          2026,
           2025,
           2024,
           2023,
           2022,
           2019
         ],
-        "questionCount": 11,
+        "questionCount": 10,
         "subtopics": [
-          "Single-level/segmented paging, page table size & max PTE calculations, and power-of-2 page sizing",
-          "TLB Effective Memory Access Time (EMAT), memory protection hardware, and internal vs external fragmentation"
+          "Contiguous, Linked (advantages/disadvantages), and Indexed file allocation; directory implementation & file attributes/access",
+          "I/O buffering, free-space management, and FAT entries / size in MB / max file size calculations"
         ],
         "sampleQuestions": [
-          "Compute per-process page table size, maximum PTE size, and Effective Memory Access Time (EMAT) with TLB hit & page fault rates.",
-          "Differentiate logical vs physical address space, swapping, and demand segmentation."
+          "Explain linked allocation method of files and its advantages over other allocation methods; short notes on I/O buffering, file attributes, and directory implementation.",
+          "Compute FAT entries, FAT size in MB, HDD blocks used, and max file size for a 500 GB disk."
         ]
       },
       {
-        "topic": "OS Classification, System Calls, Kernels & Booting Sequence",
+        "topic": "Process States, PCB, Threads, IPC & Context Switching",
         "priority": "High",
-        "frequencyLabel": "Asked in 5 of 5 papers",
+        "frequencyLabel": "Asked in 6 of 6 papers",
         "years": [
+          2026,
           2025,
           2024,
           2023,
           2022,
           2019
         ],
-        "questionCount": 11,
+        "questionCount": 9,
         "subtopics": [
-          "OS categories (Batch vs Real-Time), OS structure approaches, virtual machines, and booting sequence",
-          "System call lifecycle, kernel vs command interpreter separation, privileged instructions, and fork() tracing"
+          "Process concept, 5-state transition diagrams, role of Process Control Block (PCB), and context switching",
+          "Thread-private vs shared resources, multi-threaded memory sizing, and IPC models (shared memory vs message passing)"
         ],
         "sampleQuestions": [
-          "Differentiate Batch vs Real-Time OS; explain OS structure approaches, kernels, system calls, and Virtual Machines.",
-          "Explain why the command interpreter is separate from the kernel / Trace nested fork() child processes."
-        ]
-      },
-      {
-        "topic": "Deadlocks, Resource Allocation Graphs (RAG) & Banker's Algorithm",
-        "priority": "High",
-        "frequencyLabel": "Asked in 5 of 5 papers",
-        "years": [
-          2025,
-          2024,
-          2023,
-          2022,
-          2019
-        ],
-        "questionCount": 7,
-        "subtopics": [
-          "Four necessary Coffman conditions and cycle detection in Resource Allocation Graphs (RAG)",
-          "Banker's algorithm Need matrix, safety sequence, and immediate resource request evaluation"
-        ],
-        "sampleQuestions": [
-          "Compute Need matrix, find a safe sequence using Banker's algorithm, and check if an incoming process request can be granted.",
-          "Analyze Resource Allocation Graph (RAG) for deadlock conditions."
+          "Explain the process concept in detail, process states with a neat transition diagram, and role of PCB.",
+          "List what is not shared by threads in a process and compare the two IPC models."
         ]
       },
       {
         "topic": "Process Synchronization (Critical Section, Peterson's, Readers-Writers & Semaphores)",
         "priority": "High",
-        "frequencyLabel": "Asked in 5 of 5 papers",
+        "frequencyLabel": "Asked in 6 of 6 papers",
         "years": [
+          2026,
+          2025,
+          2024,
+          2023,
+          2022,
+          2019
+        ],
+        "questionCount": 8,
+        "subtopics": [
+          "Peterson's solution (pseudocode) and Critical Section requirements (Mutual Exclusion, Progress, Bounded Waiting)",
+          "Readers-Writers problem, race conditions, and Producer-Consumer semaphore debugging/traces"
+        ],
+        "sampleQuestions": [
+          "Explain Peterson's Solution for the Critical Section Problem with pseudocode and show how it satisfies the 3 requirements.",
+          "Debug semaphore Producer-Consumer code / Trace binary semaphore output."
+        ]
+      },
+      {
+        "topic": "Disk Scheduling Algorithms (FCFS, SSTF, SCAN, LOOK, C-SCAN, C-LOOK)",
+        "priority": "High",
+        "frequencyLabel": "Asked in 6 of 6 papers",
+        "years": [
+          2026,
           2025,
           2024,
           2023,
@@ -3048,118 +3120,57 @@
         ],
         "questionCount": 7,
         "subtopics": [
-          "Critical Section requirements (Mutual Exclusion, Progress, Bounded Waiting) and race conditions",
-          "Peterson's 2-process solution, Readers-Writers problem, and Producer-Consumer semaphore debugging"
-        ],
-        "sampleQuestions": [
-          "State Critical Section requirements and provide a 2-process solution (Peterson's) or Readers-Writers solution.",
-          "Debug semaphore Producer-Consumer code / Trace binary semaphore output."
-        ]
-      },
-      {
-        "topic": "Process States, Threads, IPC & Context Switching",
-        "priority": "High",
-        "frequencyLabel": "Asked in 5 of 5 papers",
-        "years": [
-          2025,
-          2024,
-          2023,
-          2022,
-          2019
-        ],
-        "questionCount": 8,
-        "subtopics": [
-          "Process vs program, 5-state transition diagrams, cooperative vs independent processes, and context switching",
-          "Thread-private vs shared resources, multi-threaded memory sizing, and IPC models (shared memory vs message passing)"
-        ],
-        "sampleQuestions": [
-          "List what is not shared by threads in a process and calculate max client threads in 1 GB server RAM.",
-          "Compare the two IPC models in tabular form / Explain process state transitions and context switching."
-        ]
-      },
-      {
-        "topic": "File Allocation Schemes, Directory Structures & FAT Numericals",
-        "priority": "High",
-        "frequencyLabel": "Asked in 5 of 5 papers",
-        "years": [
-          2025,
-          2024,
-          2023,
-          2022,
-          2019
-        ],
-        "questionCount": 8,
-        "subtopics": [
-          "Contiguous, Linked, and Indexed file allocation schemes, directory structures, and free-space management",
-          "FAT table entries, FAT size in MB, blocks required, HDD overhead %, and max file size calculations"
-        ],
-        "sampleQuestions": [
-          "Compute FAT entries, FAT size in MB, HDD blocks used, and max file size for a 500 GB disk with 32 KB blocks.",
-          "Draw and explain types of directory structures and file allocation methods (Contiguous, Linked, Indexed)."
-        ]
-      },
-      {
-        "topic": "Disk Scheduling Algorithms (FCFS, SSTF, SCAN, LOOK, C-SCAN, C-LOOK)",
-        "priority": "High",
-        "frequencyLabel": "Asked in 5 of 5 papers",
-        "years": [
-          2025,
-          2024,
-          2023,
-          2022,
-          2019
-        ],
-        "questionCount": 6,
-        "subtopics": [
           "Calculating total head movement in cylinders across 150 / 200 / 5000 cylinder disks",
-          "Disk geometry fundamentals (cylinder, track, sector) and head direction handling"
+          "Disk geometry fundamentals (cylinder, track, sector) and previous-head direction handling"
         ],
         "sampleQuestions": [
           "Calculate total disk arm movement using FCFS, SSTF, SCAN, LOOK, C-SCAN, and C-LOOK algorithms."
         ]
       },
       {
-        "topic": "Page Replacement Algorithms (FIFO, LRU, Optimal) & Thrashing",
+        "topic": "Page Replacement Algorithms (FIFO, LRU, Optimal) & Virtual Memory / Thrashing",
         "priority": "High",
-        "frequencyLabel": "Asked in 4 of 5 papers",
+        "frequencyLabel": "Asked in 5 of 6 papers",
         "years": [
+          2026,
           2025,
           2024,
           2022,
           2019
         ],
-        "questionCount": 8,
+        "questionCount": 9,
         "subtopics": [
           "Counting page faults and hit ratios across 3, 4, or 5 frames using FIFO, LRU, and Optimal",
-          "Page fault handling steps, frame allocation factors, and virtual memory thrashing causes & remedies"
+          "Virtual memory concept, page fault handling steps, frame allocation, and thrashing causes & remedies"
         ],
         "sampleQuestions": [
-          "Calculate page faults and hit count for a reference string using FIFO, LRU, and Optimal replacement.",
+          "Explain virtual memory and calculate page faults for a reference string across 4 frames using LRU and FIFO (or Optimal).",
           "Explain page fault handling steps, thrashing, and one solution to prevent thrashing."
         ]
       },
       {
         "topic": "Memory Allocation Strategies (First Fit, Best Fit, Worst Fit)",
-        "priority": "Medium",
-        "frequencyLabel": "Asked in 3 of 5 papers",
+        "priority": "High",
+        "frequencyLabel": "Asked in 4 of 6 papers",
         "years": [
+          2026,
           2025,
           2024,
           2019
         ],
-        "questionCount": 3,
+        "questionCount": 4,
         "subtopics": [
           "Allocating processes into variable-sized memory partitions under First Fit, Best Fit, and Worst Fit",
-          "Comparing memory utilization efficiency and external fragmentation across strategies"
+          "Ranking algorithms by memory utilization efficiency and external fragmentation"
         ],
         "sampleQuestions": [
-          "Allocate given process sizes into memory partitions using First Fit, Best Fit, and Worst Fit and identify the most efficient."
+          "Allocate given process sizes into memory partitions using First Fit, Best Fit, and Worst Fit, and rank them in efficiency."
         ]
       },
       {
         "topic": "Shell Scripting, Linux Permissions & Environment Variables",
         "priority": "Core",
-        "frequencyLabel": "Asked in 1 of 5 papers",
+        "frequencyLabel": "Asked in 1 of 6 papers",
         "years": [
           2022
         ],
@@ -3177,100 +3188,105 @@
     "lastThreeYears": {
       "papersAnalyzed": 3,
       "yearsAnalyzed": [
+        2026,
         2025,
-        2024,
-        2023
+        2024
       ],
-      "summary": "Operating Systems consistently combines OS architecture concepts (booting, system calls, fork() tracing, privileged instructions) with numerical problems on CPU scheduling, synchronization, deadlocks/RAG, paging/page replacement, and disk scheduling.",
+      "summary": "Over the last 3 years (2024–2026), Operating Systems tests the exact same 10 core topics in every single paper: OS classification/system calls, process states & PCB, Peterson’s/semaphores synchronization, CPU scheduling numericals, deadlocks & Banker’s algorithm, paging/memory allocation/page replacement, disk scheduling, and file allocation/FAT.",
       "topics": [
         {
           "topic": "OS Classification, System Calls, fork() & Booting Sequence",
           "priority": "High",
           "frequencyLabel": "Asked in 3 of 3 papers",
           "years": [
+            2026,
             2025,
-            2024,
-            2023
+            2024
           ],
-          "questionCount": 6,
+          "questionCount": 7,
           "subtopics": [
-            "OS categories (Batch vs Real-time), system call lifecycle, and privileged instructions",
-            "Counting child processes created by nested fork() calls"
+            "OS objectives/functions, multiprogramming vs multitasking, Batch vs Real-Time, and booting sequence",
+            "System call types & lifecycle, privileged instructions, and nested fork() child counting"
           ],
           "sampleQuestions": [
-            "Explain functional categories of OS / Differentiate Batch vs Real-Time OS; Trace nested fork() child processes."
+            "Explain OS objectives/functions and differentiate multiprogramming vs multitasking; define system calls and their types.",
+            "Explain functional categories of OS / Trace nested fork() child processes."
           ]
         },
         {
-          "topic": "Process States, Transition Diagrams, IPC & Context Switching",
+          "topic": "CPU Scheduling Algorithms (FCFS, SJF/SRTF, Preemptive Priority)",
           "priority": "High",
           "frequencyLabel": "Asked in 3 of 3 papers",
           "years": [
+            2026,
             2025,
-            2024,
-            2023
-          ],
-          "questionCount": 4,
-          "subtopics": [
-            "Process vs program and 3-state/5-state transition diagrams",
-            "Interrupt handling, context switching overhead, and IPC models"
-          ],
-          "sampleQuestions": [
-            "Differentiate process vs program and explain process state transitions (and impossible transitions)."
-          ]
-        },
-        {
-          "topic": "CPU Scheduling Algorithms (FCFS, SRTF, Preemptive Priority & Dynamic Priority)",
-          "priority": "High",
-          "frequencyLabel": "Asked in 3 of 3 papers",
-          "years": [
-            2025,
-            2024,
-            2023
+            2024
           ],
           "questionCount": 6,
           "subtopics": [
-            "Gantt chart & turnaround time numericals (FCFS, SRTF, Preemptive/Non-Preemptive Priority)",
+            "Gantt chart, average waiting time & turnaround time numericals (FCFS, Non-Preemptive SJF, SRTF, Priority)",
             "Long-term vs short-term schedulers, starvation, and dynamic priority parameters"
           ],
           "sampleQuestions": [
-            "Draw Gantt chart and compute average turnaround time for FCFS, SRTF, and Priority scheduling."
+            "Compute average waiting time and turnaround time for FCFS, Non-Preemptive SJF, and Preemptive SJF (SRTF).",
+            "Draw Gantt chart and compute average turnaround time for Priority scheduling."
           ]
         },
         {
-          "topic": "Process Synchronization (Critical Section, Peterson's & Semaphores)",
+          "topic": "Deadlocks, Prevention/Recovery, RAG & Banker's Algorithm",
           "priority": "High",
           "frequencyLabel": "Asked in 3 of 3 papers",
           "years": [
+            2026,
             2025,
-            2024,
-            2023
+            2024
+          ],
+          "questionCount": 6,
+          "subtopics": [
+            "Deadlock prevention techniques, recovery after detection, Coffman conditions, and RAG cycle detection",
+            "Banker's algorithm Need matrix, safety sequence, and immediate resource request checks"
+          ],
+          "sampleQuestions": [
+            "Describe Banker's algorithm: compute Need matrix, total resources, safe state, and check a process request.",
+            "Explain deadlock prevention & recovery methods / Analyze RAG for deadlock."
+          ]
+        },
+        {
+          "topic": "Process Synchronization (Critical Section, Peterson’s & Semaphores)",
+          "priority": "High",
+          "frequencyLabel": "Asked in 3 of 3 papers",
+          "years": [
+            2026,
+            2025,
+            2024
           ],
           "questionCount": 4,
           "subtopics": [
-            "Peterson's solution requirements and limitations",
+            "Peterson's solution pseudocode and 3 critical section requirements",
             "Producer-Consumer deadlock bugs and multi-process binary semaphore traces"
           ],
           "sampleQuestions": [
-            "Demonstrate Peterson's algorithm / Debug the semaphore Producer-Consumer code / Trace binary semaphore output."
+            "Explain Peterson's Solution for Critical Section Problem with pseudocode and 3 requirements.",
+            "Debug semaphore Producer-Consumer code / Trace binary semaphore output."
           ]
         },
         {
-          "topic": "Deadlocks, Resource Allocation Graphs (RAG) & Banker's Algorithm",
+          "topic": "Process States, PCB, Transition Diagrams, IPC & Context Switching",
           "priority": "High",
           "frequencyLabel": "Asked in 3 of 3 papers",
           "years": [
+            2026,
             2025,
-            2024,
-            2023
+            2024
           ],
-          "questionCount": 5,
+          "questionCount": 4,
           "subtopics": [
-            "Four necessary Coffman conditions and cycle detection in RAG",
-            "Banker's algorithm safety sequence and unsafe-state verification"
+            "Process concept, 5-state transition diagrams, and role of Process Control Block (PCB)",
+            "Interrupt handling, context switching overhead, and IPC models"
           ],
           "sampleQuestions": [
-            "Determine safe sequence using Banker's algorithm / Analyze RAG for deadlock conditions."
+            "Explain process concept, different process states with neat transition diagram, and role of PCB.",
+            "Differentiate process vs program and explain impossible state transitions."
           ]
         },
         {
@@ -3278,17 +3294,72 @@
           "priority": "High",
           "frequencyLabel": "Asked in 3 of 3 papers",
           "years": [
+            2026,
             2025,
-            2024,
-            2023
+            2024
           ],
           "questionCount": 5,
           "subtopics": [
-            "Single-level paging, segmented paging, virtual-to-physical address breakdown, and TLB EMAT",
+            "Need for memory management, paging with diagram, segmented paging, and TLB EMAT",
             "Internal vs external fragmentation calculations"
           ],
           "sampleQuestions": [
-            "Compute TLB access time / page table entry size / external and internal fragmentation in fixed/paged partitions."
+            "Explain need for memory management and paging with diagram; compute TLB access time / fragmentation."
+          ]
+        },
+        {
+          "topic": "File Allocation Schemes (Linked, Contiguous, Indexed), I/O Buffering & FAT",
+          "priority": "High",
+          "frequencyLabel": "Asked in 3 of 3 papers",
+          "years": [
+            2026,
+            2025,
+            2024
+          ],
+          "questionCount": 5,
+          "subtopics": [
+            "Linked allocation advantages, directory implementation, file attributes, and I/O buffering",
+            "FAT table size / max file size and sequential access failure in corrupted linked blocks"
+          ],
+          "sampleQuestions": [
+            "Explain linked allocation method & advantages; short notes on I/O buffering, file attributes, and directory implementation.",
+            "Discuss Contiguous, Linked, and Indexed schemes / Compute FAT entries & max file size."
+          ]
+        },
+        {
+          "topic": "Page Replacement Algorithms (FIFO, LRU, Optimal) & Virtual Memory",
+          "priority": "High",
+          "frequencyLabel": "Asked in 3 of 3 papers",
+          "years": [
+            2026,
+            2025,
+            2024
+          ],
+          "questionCount": 4,
+          "subtopics": [
+            "Counting page faults across 3 or 4 frames using FIFO, LRU, and Optimal",
+            "Concept of virtual memory and causes of thrashing"
+          ],
+          "sampleQuestions": [
+            "Explain virtual memory and count page faults for 4 frames using LRU and FIFO (or Optimal)."
+          ]
+        },
+        {
+          "topic": "Memory Allocation Strategies (First Fit, Best Fit, Worst Fit)",
+          "priority": "High",
+          "frequencyLabel": "Asked in 3 of 3 papers",
+          "years": [
+            2026,
+            2025,
+            2024
+          ],
+          "questionCount": 3,
+          "subtopics": [
+            "Allocating processes into variable-sized memory partitions under First/Best/Worst Fit",
+            "Ranking strategies by memory utilization efficiency"
+          ],
+          "sampleQuestions": [
+            "Place processes into given memory partitions using First Fit, Best Fit, and Worst Fit, and rank efficiency."
           ]
         },
         {
@@ -3296,9 +3367,9 @@
           "priority": "High",
           "frequencyLabel": "Asked in 3 of 3 papers",
           "years": [
+            2026,
             2025,
-            2024,
-            2023
+            2024
           ],
           "questionCount": 3,
           "subtopics": [
@@ -3306,57 +3377,6 @@
           ],
           "sampleQuestions": [
             "Calculate total disk head movement using FCFS, SSTF, SCAN, LOOK, and C-SCAN algorithms."
-          ]
-        },
-        {
-          "topic": "File Concept, File Allocation Schemes (Contiguous, Linked, Indexed & FAT)",
-          "priority": "High",
-          "frequencyLabel": "Asked in 3 of 3 papers",
-          "years": [
-            2025,
-            2024,
-            2023
-          ],
-          "questionCount": 4,
-          "subtopics": [
-            "Sequential access failure in corrupted linked blocks",
-            "Directory overhead comparisons and FAT table size / max file size calculations"
-          ],
-          "sampleQuestions": [
-            "Discuss Contiguous, Linked, and Indexed file allocation schemes / Compute FAT entries, size, and max file size."
-          ]
-        },
-        {
-          "topic": "Memory Allocation Strategies (First Fit, Best Fit, Worst Fit)",
-          "priority": "Core",
-          "frequencyLabel": "Asked in 2 of 3 papers",
-          "years": [
-            2025,
-            2024
-          ],
-          "questionCount": 2,
-          "subtopics": [
-            "Allocating processes into variable-sized memory partitions under First/Best/Worst Fit"
-          ],
-          "sampleQuestions": [
-            "Allocate given process/segment sizes into memory holes using First Fit, Best Fit, and Worst Fit."
-          ]
-        },
-        {
-          "topic": "Page Replacement Algorithms (FIFO, LRU, Optimal) & Thrashing",
-          "priority": "Core",
-          "frequencyLabel": "Asked in 2 of 3 papers",
-          "years": [
-            2025,
-            2024
-          ],
-          "questionCount": 3,
-          "subtopics": [
-            "Counting page faults and hit ratios across 3 or 4 frames",
-            "Causes and scenarios of virtual memory thrashing"
-          ],
-          "sampleQuestions": [
-            "Calculate page faults and hit ratio for the page reference string using FIFO, LRU, and Optimal."
           ]
         }
       ]

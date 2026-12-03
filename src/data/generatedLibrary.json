@@ -763,9 +763,19 @@
                 "id": "tcs-502",
                 "title": "Operating System (TCS-502)",
                 "code": "TCS-502",
-                "subtitle": "6 question papers",
+                "subtitle": "7 question papers",
                 "papers": {
                   "theory": [
+                    {
+                      "id": "btech-sem-5-tcs-502-2026-tcs-502-end-2026-pdf",
+                      "year": 2026,
+                      "title": "2026 · End Term",
+                      "subtitle": "TCS-502-END-2026.pdf",
+                      "fileName": "TCS-502-END-2026.pdf",
+                      "fileSize": "242 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2026/TCS-502-END-2026.pdf",
+                      "contributedBy": "🫪"
+                    },
                     {
                       "id": "btech-sem-5-tcs-502-2025-tcs-502-end-2025-pdf",
                       "year": 2025,

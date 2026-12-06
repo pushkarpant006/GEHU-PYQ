@@ -5,6 +5,7 @@ import {
   FileText,
   Loader2,
   RotateCcw,
+  RotateCw,
   X,
   ZoomIn,
   ZoomOut,
@@ -27,6 +28,7 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
   const [numPages, setNumPages] = useState<number>(0);
   const [renderedPages, setRenderedPages] = useState<number>(0);
   const [zoom, setZoom] = useState<number>(1);
+  const [rotation, setRotation] = useState<number>(0);
   const [loading, setLoading] = useState<boolean>(false);
   const [renderError, setRenderError] = useState<string | null>(null);
 
@@ -41,6 +43,7 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
 
   useEffect(() => {
     setZoom(1);
+    setRotation(0);
   }, [paper?.id]);
 
   const isImage = Boolean(paper?.mimeType && paper.mimeType.startsWith('image/'));
@@ -96,9 +99,10 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
           const page = await pdfDoc.getPage(pageNum);
           if (cancelled) return;
 
-          const baseViewport = page.getViewport({ scale: 1 });
+          const totalRot = (page.rotate + rotation) % 360;
+          const baseViewport = page.getViewport({ scale: 1, rotation: totalRot });
           const fitScale = (availableWidth / baseViewport.width) * zoom;
-          const viewport = page.getViewport({ scale: fitScale });
+          const viewport = page.getViewport({ scale: fitScale, rotation: totalRot });
 
           const pageWrap = document.createElement('div');
           pageWrap.className = 'pdf-page-sheet';
@@ -162,7 +166,7 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
         loadingTask.destroy().catch(() => {});
       }
     };
-  }, [paper, zoom]);
+  }, [paper, zoom, rotation]);
 
   if (!paper) return null;
 
@@ -258,6 +262,17 @@ export function PdfPreviewModal({ paper, subjectTitle, onClose }: PdfPreviewModa
           </span>
 
           <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+            {!isImage && (
+              <button
+                type="button"
+                className="btn-outline pdf-zoom-btn"
+                onClick={() => setRotation((r) => (r + 90) % 360)}
+                aria-label="Rotate 90 degrees"
+                title="Rotate view 90° clockwise"
+              >
+                <RotateCw size={15} />
+              </button>
+            )}
             <button
               type="button"
               className="btn-outline pdf-zoom-btn"

@@ -6,15 +6,17 @@ import {
   Eraser,
   Loader2,
   RotateCcw,
+  RotateCw,
   ShieldAlert,
   Trash2,
+  Undo2,
   X,
   ZoomIn,
   ZoomOut,
 } from 'lucide-react';
 import * as pdfjsLib from 'pdfjs-dist';
 import pdfjsWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
-import { PDFDocument } from 'pdf-lib';
+import { PDFDocument, degrees } from 'pdf-lib';
 import {
   fetchAdminFileBuffer,
   replaceSubmissionFile,
@@ -43,12 +45,35 @@ function toPdfFileName(original: string): string {
   return `${base}.pdf`;
 }
 
+function normalizeRotation(deg: number): number {
+  return ((deg % 360) + 360) % 360;
+}
+
+function rotateBoxCoordinates(box: RedactionBox, delta: 90 | -90): RedactionBox {
+  if (delta === 90) {
+    return {
+      ...box,
+      x: Math.max(0, 1 - (box.y + box.h)),
+      y: box.x,
+      w: box.h,
+      h: box.w,
+    };
+  }
+  return {
+    ...box,
+    x: box.y,
+    y: Math.max(0, 1 - (box.x + box.w)),
+    w: box.h,
+    h: box.w,
+  };
+}
+
 function canvasToJpegBytes(canvas: HTMLCanvasElement, quality = 0.92): Promise<ArrayBuffer> {
   return new Promise((resolve, reject) => {
     canvas.toBlob(
       (blob) => {
         if (!blob) {
-          reject(new Error('Could not encode redacted page image.'));
+          reject(new Error('Could not encode edited page image.'));
           return;
         }
         blob.arrayBuffer().then(resolve).catch(reject);
@@ -74,6 +99,7 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
   const [zoom, setZoom] = useState(1);
   const [boxColor, setBoxColor] = useState<'white' | 'black'>('white');
   const [boxesByPage, setBoxesByPage] = useState<Record<number, RedactionBox[]>>({});
+  const [rotationsByPage, setRotationsByPage] = useState<Record<number, number>>({});
   const [canvasSize, setCanvasSize] = useState<{ w: number; h: number }>({ w: 0, h: 0 });
 
   // Active drag drawing state
@@ -104,6 +130,7 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
     setCurrentPage(1);
     setZoom(1);
     setBoxesByPage({});
+    setRotationsByPage({});
     setCanvasSize({ w: 0, h: 0 });
     rawBytesRef.current = null;
     pdfDocRef.current = null;
@@ -166,6 +193,8 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
     };
   }, [submission]);
 
+  const currentPageRotation = normalizeRotation(rotationsByPage[currentPage] ?? 0);
+
   // Render active page onto preview canvas
   useEffect(() => {
     if (!submission || loading || numPages === 0) return;
@@ -187,9 +216,10 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
           page.cleanup();
           return;
         }
-        const baseViewport = page.getViewport({ scale: 1 });
+        const totalRotation = normalizeRotation(page.rotate + currentPageRotation);
+        const baseViewport = page.getViewport({ scale: 1, rotation: totalRotation });
         const fitScale = (Math.max(baseDisplayWidth, 260) / baseViewport.width) * zoom;
-        const viewport = page.getViewport({ scale: fitScale });
+        const viewport = page.getViewport({ scale: fitScale, rotation: totalRotation });
         const cssW = Math.floor(viewport.width);
         const cssH = Math.floor(viewport.height);
 
@@ -209,8 +239,11 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
         page.cleanup();
       } else if (imageElRef.current) {
         const img = imageElRef.current;
+        const isSwapped = currentPageRotation === 90 || currentPageRotation === 270;
+        const natW = isSwapped ? img.naturalHeight : img.naturalWidth;
+        const natH = isSwapped ? img.naturalWidth : img.naturalHeight;
         const cssW = Math.floor(Math.max(baseDisplayWidth, 260) * zoom);
-        const cssH = Math.floor((img.naturalHeight / img.naturalWidth) * cssW);
+        const cssH = Math.floor((natH / Math.max(natW, 1)) * cssW);
 
         canvas.width = Math.floor(cssW * dpr);
         canvas.height = Math.floor(cssH * dpr);
@@ -221,7 +254,16 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
         ctx.fillStyle = '#ffffff';
         ctx.fillRect(0, 0, cssW, cssH);
-        ctx.drawImage(img, 0, 0, cssW, cssH);
+
+        ctx.save();
+        ctx.translate(cssW / 2, cssH / 2);
+        ctx.rotate((currentPageRotation * Math.PI) / 180);
+        if (isSwapped) {
+          ctx.drawImage(img, -cssH / 2, -cssW / 2, cssH, cssW);
+        } else {
+          ctx.drawImage(img, -cssW / 2, -cssH / 2, cssW, cssH);
+        }
+        ctx.restore();
       }
     }
 
@@ -236,12 +278,49 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
       cancelled = true;
       if (activeRender) activeRender.cancel();
     };
-  }, [submission, loading, numPages, currentPage, zoom]);
+  }, [submission, loading, numPages, currentPage, zoom, currentPageRotation]);
 
   if (!submission) return null;
 
   const currentBoxes = boxesByPage[currentPage] ?? [];
   const totalBoxes = Object.values(boxesByPage).reduce((sum, list) => sum + list.length, 0);
+  const hasAnyRotation = Object.values(rotationsByPage).some(
+    (deg) => normalizeRotation(deg) !== 0
+  );
+
+  function rotatePage(pageNum: number, delta: 90 | -90) {
+    setRotationsByPage((prev) => ({
+      ...prev,
+      [pageNum]: normalizeRotation((prev[pageNum] ?? 0) + delta),
+    }));
+    setBoxesByPage((prev) => {
+      const list = prev[pageNum];
+      if (!list || list.length === 0) return prev;
+      return {
+        ...prev,
+        [pageNum]: list.map((b) => rotateBoxCoordinates(b, delta)),
+      };
+    });
+  }
+
+  function rotateAllPages(delta: 90 | -90) {
+    if (numPages <= 0) return;
+    setRotationsByPage((prev) => {
+      const next: Record<number, number> = { ...prev };
+      for (let p = 1; p <= numPages; p++) {
+        next[p] = normalizeRotation((prev[p] ?? 0) + delta);
+      }
+      return next;
+    });
+    setBoxesByPage((prev) => {
+      const next: Record<number, RedactionBox[]> = {};
+      for (const [pageKey, list] of Object.entries(prev)) {
+        const pageNum = Number(pageKey);
+        next[pageNum] = list.map((b) => rotateBoxCoordinates(b, delta));
+      }
+      return next;
+    });
+  }
 
   function getNormalizedPoint(clientX: number, clientY: number): { x: number; y: number } {
     const el = overlayRef.current;
@@ -326,10 +405,10 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
     }));
   }
 
-  async function handleSaveRedactedPdf() {
+  async function handleSaveEditedPdf() {
     if (!submission || !rawBytesRef.current) return;
-    if (isPdf && totalBoxes === 0) {
-      setError('Draw at least one box over the Roll No / personal details before saving.');
+    if (isPdf && totalBoxes === 0 && !hasAnyRotation) {
+      setError('Rotate a page or draw at least one redaction box before saving.');
       return;
     }
 
@@ -345,15 +424,28 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
           ignoreEncryption: true,
         });
 
-        for (const [pageKey, pageBoxes] of Object.entries(boxesByPage)) {
-          const pageNum = Number(pageKey);
-          if (!pageBoxes || pageBoxes.length === 0) continue;
+        for (let pageNum = 1; pageNum <= pdfDocRef.current.numPages; pageNum++) {
+          const pageBoxes = boxesByPage[pageNum] ?? [];
+          const extraRot = normalizeRotation(rotationsByPage[pageNum] ?? 0);
+          if (pageBoxes.length === 0 && extraRot === 0) continue;
 
+          const pageIndex = pageNum - 1;
+
+          // Rotation-only change: update PDF page rotation directly without rasterizing
+          if (pageBoxes.length === 0 && extraRot !== 0) {
+            const origPage = outPdf.getPage(pageIndex);
+            const existingAngle = origPage.getRotation().angle;
+            origPage.setRotation(degrees(normalizeRotation(existingAngle + extraRot)));
+            continue;
+          }
+
+          // Has redactions (with or without rotation): flatten page cleanly
           const pdfJsPage = await pdfDocRef.current.getPage(pageNum);
-          const baseVp = pdfJsPage.getViewport({ scale: 1 });
-          const maxDim = Math.max(baseVp.width, baseVp.height);
+          const totalRotation = normalizeRotation(pdfJsPage.rotate + extraRot);
+          const unscaledVp = pdfJsPage.getViewport({ scale: 1, rotation: totalRotation });
+          const maxDim = Math.max(unscaledVp.width, unscaledVp.height);
           const renderScale = Math.min(2.2, 2200 / Math.max(maxDim, 1));
-          const vp = pdfJsPage.getViewport({ scale: renderScale });
+          const vp = pdfJsPage.getViewport({ scale: renderScale, rotation: totalRotation });
 
           const offCanvas = document.createElement('canvas');
           offCanvas.width = Math.max(1, Math.floor(vp.width));
@@ -383,37 +475,56 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
           const jpgBytes = await canvasToJpegBytes(offCanvas, 0.92);
           const embedded = await outPdf.embedJpg(jpgBytes);
 
-          const pageIndex = pageNum - 1;
-          const origPage = outPdf.getPage(pageIndex);
-          const { width, height } = origPage.getSize();
           outPdf.removePage(pageIndex);
-          const newPage = outPdf.insertPage(pageIndex, [width, height]);
-          newPage.drawImage(embedded, { x: 0, y: 0, width, height });
+          const newPage = outPdf.insertPage(pageIndex, [unscaledVp.width, unscaledVp.height]);
+          newPage.drawImage(embedded, {
+            x: 0,
+            y: 0,
+            width: unscaledVp.width,
+            height: unscaledVp.height,
+          });
         }
 
         const savedBytes = await outPdf.save();
         outputBlob = new Blob([new Uint8Array(savedBytes)], { type: 'application/pdf' });
       } else if (imageElRef.current) {
         const img = imageElRef.current;
-        const maxW = 1800;
-        const scale = img.naturalWidth > maxW ? maxW / img.naturalWidth : 1;
+        const extraRot = normalizeRotation(rotationsByPage[1] ?? 0);
+        const isSwapped = extraRot === 90 || extraRot === 270;
+        const srcW = isSwapped ? img.naturalHeight : img.naturalWidth;
+        const srcH = isSwapped ? img.naturalWidth : img.naturalHeight;
+
+        const maxDim = 1800;
+        const scale = Math.max(srcW, srcH) > maxDim ? maxDim / Math.max(srcW, srcH) : 1;
+        const outW = Math.max(1, Math.floor(srcW * scale));
+        const outH = Math.max(1, Math.floor(srcH * scale));
+
         const offCanvas = document.createElement('canvas');
-        offCanvas.width = Math.max(1, Math.floor(img.naturalWidth * scale));
-        offCanvas.height = Math.max(1, Math.floor(img.naturalHeight * scale));
+        offCanvas.width = outW;
+        offCanvas.height = outH;
         const offCtx = offCanvas.getContext('2d');
         if (!offCtx) throw new Error('Could not initialize image canvas.');
 
         offCtx.fillStyle = '#ffffff';
-        offCtx.fillRect(0, 0, offCanvas.width, offCanvas.height);
-        offCtx.drawImage(img, 0, 0, offCanvas.width, offCanvas.height);
+        offCtx.fillRect(0, 0, outW, outH);
+
+        offCtx.save();
+        offCtx.translate(outW / 2, outH / 2);
+        offCtx.rotate((extraRot * Math.PI) / 180);
+        if (isSwapped) {
+          offCtx.drawImage(img, -outH / 2, -outW / 2, outH, outW);
+        } else {
+          offCtx.drawImage(img, -outW / 2, -outH / 2, outW, outH);
+        }
+        offCtx.restore();
 
         for (const box of boxesByPage[1] ?? []) {
           offCtx.fillStyle = box.color === 'white' ? '#ffffff' : '#111827';
           offCtx.fillRect(
-            box.x * offCanvas.width,
-            box.y * offCanvas.height,
-            box.w * offCanvas.width,
-            box.h * offCanvas.height
+            box.x * outW,
+            box.y * outH,
+            box.w * outW,
+            box.h * outH
           );
         }
 
@@ -421,7 +532,7 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
         const outPdf = await PDFDocument.create();
         const embedded = await outPdf.embedJpg(jpgBytes);
         const pageW = 595;
-        const pageH = (offCanvas.height / offCanvas.width) * pageW;
+        const pageH = (outH / outW) * pageW;
         const page = outPdf.addPage([pageW, pageH]);
         page.drawImage(embedded, { x: 0, y: 0, width: pageW, height: pageH });
 
@@ -435,7 +546,7 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
       onSaved(updated);
       onClose();
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'Failed to save redacted PDF.');
+      setError(err instanceof Error ? err.message : 'Failed to save edited PDF.');
     } finally {
       setSaving(false);
     }
@@ -451,12 +562,22 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
         }
       : null;
 
+  const saveButtonLabel = saving
+    ? 'Saving PDF...'
+    : !isPdf && totalBoxes === 0 && !hasAnyRotation
+      ? 'Convert Image to PDF'
+      : totalBoxes > 0 && hasAnyRotation
+        ? 'Save Rotated & Redacted PDF'
+        : hasAnyRotation
+          ? 'Save Rotated PDF'
+          : 'Save Redacted PDF';
+
   return (
     <div
       className="modal-backdrop"
       role="dialog"
       aria-modal="true"
-      aria-label="Hide Roll Number and Personal Details"
+      aria-label="Rotate PDF and Hide Roll Number"
       onClick={() => {
         if (!saving) onClose();
       }}
@@ -468,7 +589,9 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
               <ShieldAlert size={18} />
             </div>
             <div style={{ minWidth: 0 }}>
-              <span className="micro-label-muted">PRIVACY REDACTOR · PERMANENTLY FLATTENED</span>
+              <span className="micro-label-muted">
+                ROTATE PAGES &amp; HIDE ROLL NO · SAVED TO DATABASE
+              </span>
               <h2
                 style={{
                   fontSize: '16px',
@@ -478,7 +601,7 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
                   whiteSpace: 'nowrap',
                 }}
               >
-                Hide Roll No / Personal Details — {submission.fileName}
+                Edit Paper — {submission.fileName}
               </h2>
             </div>
           </div>
@@ -488,7 +611,7 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
             className="btn-outline"
             onClick={onClose}
             disabled={saving}
-            aria-label="Close redactor"
+            aria-label="Close editor"
             style={{ minHeight: '38px', padding: '6px 10px' }}
           >
             <X size={16} />
@@ -499,11 +622,46 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
           <div style={{ display: 'flex', alignItems: 'center', gap: '6px', flexWrap: 'wrap' }}>
             <button
               type="button"
+              className="btn-outline pdf-zoom-btn"
+              onClick={() => rotatePage(currentPage, -90)}
+              disabled={saving || loading}
+              title="Rotate current page 90° left"
+            >
+              <RotateCcw size={14} />
+              <span>Rotate Left</span>
+            </button>
+            <button
+              type="button"
+              className="btn-outline pdf-zoom-btn"
+              onClick={() => rotatePage(currentPage, 90)}
+              disabled={saving || loading}
+              title="Rotate current page 90° right"
+            >
+              <RotateCw size={14} />
+              <span>Rotate Right</span>
+            </button>
+            {numPages > 1 && (
+              <button
+                type="button"
+                className="btn-outline pdf-zoom-btn"
+                onClick={() => rotateAllPages(90)}
+                disabled={saving || loading}
+                title="Rotate all pages 90° right"
+              >
+                <RotateCw size={14} />
+                <span>Rotate All</span>
+              </button>
+            )}
+
+            <span style={{ color: 'var(--border-subtle)', userSelect: 'none' }}>|</span>
+
+            <button
+              type="button"
               className={`filter-chip ${boxColor === 'white' ? 'filter-chip-active' : ''}`}
               style={{ minHeight: '32px', padding: '4px 10px' }}
               onClick={() => setBoxColor('white')}
             >
-              Whiteout Box
+              Whiteout
             </button>
             <button
               type="button"
@@ -511,7 +669,7 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
               style={{ minHeight: '32px', padding: '4px 10px' }}
               onClick={() => setBoxColor('black')}
             >
-              Blackout Box
+              Blackout
             </button>
             <button
               type="button"
@@ -520,7 +678,7 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
               disabled={currentBoxes.length === 0 || saving}
               title="Undo last box on this page"
             >
-              <RotateCcw size={14} />
+              <Undo2 size={14} />
               <span>Undo</span>
             </button>
             <button
@@ -531,7 +689,7 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
               title="Clear all boxes on this page"
             >
               <Trash2 size={14} />
-              <span>Clear Page</span>
+              <span>Clear</span>
             </button>
           </div>
 
@@ -582,22 +740,33 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
           </div>
         </div>
 
-        <div className="form-alert" style={{ backgroundColor: 'var(--bg-tint)', border: '1px solid var(--border-dashed)', color: 'var(--ink-primary)', padding: '8px 12px' }}>
+        <div
+          className="form-alert"
+          style={{
+            backgroundColor: 'var(--bg-tint)',
+            border: '1px solid var(--border-dashed)',
+            color: 'var(--ink-primary)',
+            padding: '8px 12px',
+          }}
+        >
           <Eraser size={15} />
           <span>
-            Click &amp; drag over any Roll No or student detail to cover it. Saved pages are flattened
-            so hidden text cannot be selected or recovered. ({totalBoxes} box
-            {totalBoxes === 1 ? '' : 'es'} placed)
+            Use <strong>Rotate Left / Right</strong> to fix horizontal/sideways scans, or click
+            &amp; drag over any Roll No to hide it. ({currentPageRotation}° rotated on this page ·{' '}
+            {totalBoxes} box{totalBoxes === 1 ? '' : 'es'} placed)
           </span>
         </div>
 
         {error && <div className="form-alert form-alert-error">{error}</div>}
 
-        <div className="pdf-canvas-scroll" style={{ display: 'flex', justifyContent: 'center', alignItems: 'flex-start' }}>
+        <div
+          className="pdf-canvas-scroll"
+          style={{ display: 'flex', justifyContent: 'center', alignItems: 'flex-start' }}
+        >
           {loading ? (
             <div className="pdf-loading-pill">
               <Loader2 size={16} className="pdf-spinner" />
-              <span>Loading paper for redaction...</span>
+              <span>Loading paper for editing...</span>
             </div>
           ) : (
             <div
@@ -706,8 +875,8 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
         >
           <span style={{ fontSize: '12.5px', color: 'var(--ink-muted)' }}>
             {!isPdf
-              ? 'Image submissions will be saved as a clean PDF.'
-              : 'Unedited pages stay unchanged; edited pages are permanently flattened.'}
+              ? 'Image submissions will be saved upright as a clean PDF.'
+              : 'Rotation-only changes preserve crisp vectors; redacted pages are flattened.'}
           </span>
 
           <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
@@ -717,17 +886,11 @@ export function PdfRedactorModal({ submission, onClose, onSaved }: PdfRedactorMo
             <button
               type="button"
               className="btn-analyzer"
-              onClick={handleSaveRedactedPdf}
-              disabled={saving || loading || (isPdf && totalBoxes === 0)}
+              onClick={handleSaveEditedPdf}
+              disabled={saving || loading || (isPdf && totalBoxes === 0 && !hasAnyRotation)}
             >
               {saving ? <Loader2 size={15} className="pdf-spinner" /> : <Check size={15} />}
-              <span>
-                {saving
-                  ? 'Flattening & Saving...'
-                  : !isPdf && totalBoxes === 0
-                    ? 'Convert Image to PDF'
-                    : 'Save Redacted PDF'}
-              </span>
+              <span>{saveButtonLabel}</span>
             </button>
           </div>
         </div>

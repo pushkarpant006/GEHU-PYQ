@@ -142,7 +142,7 @@ export function AdminPage() {
       prev.map((s) => (s.id === updatedFile.id ? { ...s, ...updatedFile } : s))
     );
     setActionNotice(
-      `Saved redacted PDF "${updatedFile.fileName}". Personal details are permanently hidden.`
+      `Saved updated PDF "${updatedFile.fileName}" (rotations & redactions applied).`
     );
     void refreshApprovedPapers();
   }
@@ -420,10 +420,10 @@ export function AdminPage() {
                       type="button"
                       className="btn-outline"
                       onClick={() => setRedactingSubmission(item)}
-                      title="Hide Roll No or personal details on this PDF/image"
+                      title="Rotate horizontal pages or hide Roll No / personal details"
                     >
                       <Eraser size={15} />
-                      <span>Hide Roll No</span>
+                      <span>Rotate / Hide Roll No</span>
                     </button>
                     <a
                       href={getAdminFileUrl(item.id, true)}

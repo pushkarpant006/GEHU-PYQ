@@ -1021,9 +1021,18 @@
                 "id": "tcs-519",
                 "title": "Natural Language Processing (TCS-519)",
                 "code": "TCS-519",
-                "subtitle": "1 question paper",
+                "subtitle": "4 question papers",
                 "papers": {
                   "theory": [
+                    {
+                      "id": "btech-sem-5-tcs-519-tcs564-2025-tcs-564-end-2025-pdf",
+                      "year": 2025,
+                      "title": "2025 · End Term (TCS-564)",
+                      "subtitle": "TCS-564 END 2025.pdf",
+                      "fileName": "TCS-564 END 2025.pdf",
+                      "fileSize": "761 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2025/TCS-564 END 2025.pdf"
+                    },
                     {
                       "id": "btech-sem-5-tcs-519-2024-tcs-519-end-2024-pdf",
                       "year": 2024,
@@ -1032,6 +1041,24 @@
                       "fileName": "TCS-519,END-2024.pdf",
                       "fileSize": "283 KB",
                       "pdfUrl": "/papers/btech/sem-5/2024/TCS-519,END-2024.pdf"
+                    },
+                    {
+                      "id": "btech-sem-5-tcs-519-tcs548-2023-tcs-548-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 · End Term (TCS-548 · CV)",
+                      "subtitle": "TCS-548-END-2023.pdf",
+                      "fileName": "TCS-548-END-2023.pdf",
+                      "fileSize": "211 KB",
+                      "pdfUrl": "/papers/btech/sem-5/2023/TCS-548-END-2023.pdf"
+                    },
+                    {
+                      "id": "btech-sem-5-tcs-519-tcs771-2023-tcs-771-end-2023-pdf",
+                      "year": 2023,
+                      "title": "2023 · End Term (TCS-771 · NLP)",
+                      "subtitle": "TCS-771-END-2023.pdf",
+                      "fileName": "TCS-771-END-2023.pdf",
+                      "fileSize": "106 KB",
+                      "pdfUrl": "/papers/btech/sem-7/2023/TCS-771-END-2023.pdf"
                     }
                   ],
                   "practical": []

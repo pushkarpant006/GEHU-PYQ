@@ -4266,95 +4266,201 @@
     ]
   },
   "btech/sem-5/tcs-519/theory": {
-    "papersAnalyzed": 1,
+    "papersAnalyzed": 4,
     "yearsAnalyzed": [
-      2024
+      2025,
+      2024,
+      2023
     ],
-    "summary": "Natural Language Processing tests linguistic foundations (morphology, ambiguity, topic modeling), text acquisition (regex, web scraping), syntactic parsing and treebanks, POS/NER tagging with spaCy, and TF-IDF representations.",
+    "summary": "Across 4 NLP and Computer Vision papers (TCS-564 2025, TCS-519 2024, TCS-548 2023, and TCS-771 2023), the NLP half repeatedly tests tokenization/chunking/stemming, SpaCy/NLTK POS & NER tagging, TF-IDF/Cosine Similarity/Bag-of-Words, word embeddings, linguistic ambiguity & parsing, and web scraping; the CV half centers on vision fundamentals/depth cues, image enhancement & compression (JPEG/Huffman), segmentation (K-Means, Graph Cut, Otsu), spatial filtering & Sobel/Canny edge detection, and CNN/YOLO/Haar object detection.",
     "topics": [
       {
-        "topic": "NLP Foundations, Morphology, Ambiguity & Topic Modeling",
+        "topic": "Text Preprocessing, Tokenization, Chunking & NLP Libraries (SpaCy / NLTK)",
         "priority": "High",
-        "frequencyLabel": "Core topic (1 paper)",
+        "frequencyLabel": "Asked in 3 of 4 papers (all NLP papers)",
         "years": [
-          2024
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 10,
+        "subtopics": [
+          "Social media tokenization (emojis, hashtags, elongated words), Hinglish code-mixed chunking, and stemming vs. no-stemming recall in Python",
+          "Regular expressions in text processing and role of chunking in sentence structure",
+          "SpaCy & NLTK features, POS tagging, NER, and baseline tagger evaluation (accuracy & F1-score)"
+        ],
+        "sampleQuestions": [
+          "Suggest improvements for tokenizing social media text (elongated words, emojis, hashtags) and handling Hinglish chunking.",
+          "Explain how SpaCy performs POS tagging and NER, and evaluate a baseline POS tagger using accuracy and F1-score.",
+          "Write a Python program comparing retrieval recall with stemming vs. no stemming."
+        ]
+      },
+      {
+        "topic": "TF, TF-IDF, Bag-of-Words, Word Embeddings & Text Classification",
+        "priority": "High",
+        "frequencyLabel": "Asked in 3 of 4 papers (all NLP papers)",
+        "years": [
+          2025,
+          2024,
+          2023
+        ],
+        "questionCount": 9,
+        "subtopics": [
+          "Bag-of-Words (vocabulary, term frequency, document-term matrix), TF vs. TF-IDF, and worked TF-IDF & Cosine Similarity numericals",
+          "Word embeddings (CBOW vs. Skip-gram with examples) and topic modeling in document analysis",
+          "Text classification with Naive Bayes (conditional probability), deep learning models, and NLTK/spaCy sentiment analysis code"
+        ],
+        "sampleQuestions": [
+          "Compute the TF-IDF weight of each word across three sentences and calculate Cosine Similarity between two documents.",
+          "Differentiate CBOW and Skip-gram word embeddings, and compare TF vs. TF-IDF for text classification.",
+          "Write NLTK/spaCy code for sentiment analysis on 1500 reviews, or explain Naive Bayes conditional probability for text classification."
+        ]
+      },
+      {
+        "topic": "NLP Ambiguity, Morphology & Syntactic Parsing",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 4 papers",
+        "years": [
+          2024,
+          2023
+        ],
+        "questionCount": 12,
+        "subtopics": [
+          "Programming vs. natural languages, NLP challenges, and lexical, syntactic, and semantic ambiguity with examples",
+          "Morphological analysis across languages, hierarchical document structure, linguistic analysis, and higher-level abstractions",
+          "Top-down vs. bottom-up parsing, greedy vs. exhaustive strategies, and manual vs. automatic treebanks"
+        ],
+        "sampleQuestions": [
+          "Why is NLP challenging? Give examples of lexical, syntactic, and semantic ambiguity and explain how they affect understanding.",
+          "Compare top-down vs. bottom-up parsing, greedy vs. exhaustive strategies, and manual vs. automatic treebanks."
+        ]
+      },
+      {
+        "topic": "Computer Vision Fundamentals, Ambiguity & Depth Cues",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 4 papers (both CV papers)",
+        "years": [
+          2025,
+          2023
+        ],
+        "questionCount": 6,
+        "subtopics": [
+          "Automated steps in Computer Vision, open problems, image ambiguity, and smart-city/real-world CV applications",
+          "Importance of feature extraction in image processing and vision systems",
+          "Monocular and binocular depth perception cues (relative size, texture gradient, interposition, linear perspective, binocular disparity & convergence)"
+        ],
+        "sampleQuestions": [
+          "What is Computer Vision, what are its automated steps and open problems, and why do images have ambiguity?",
+          "Explain the working principles of depth cues such as relative size, texture gradient, linear perspective, and binocular disparity."
+        ]
+      },
+      {
+        "topic": "Spatial Filtering, Convolution, Edge Detection & Morphology",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 4 papers (both CV papers)",
+        "years": [
+          2025,
+          2023
         ],
         "questionCount": 5,
         "subtopics": [
-          "Morphological analysis across languages and hierarchical document structure",
-          "Sources of ambiguity in natural language and core NLP tasks/applications",
-          "Topic modeling in document analysis"
+          "Linear Shift-Invariant Systems (LSIS), convolution in image processing, and Mean vs. Median smoothing on a 7x7 matrix",
+          "Sobel vs. Canny edge detection, double-integration edge detection, OpenCV code, and Hough Transform",
+          "Morphological dilation and erosion with structuring elements"
         ],
         "sampleQuestions": [
-          "Why is NLP considered challenging? Discuss the various sources of ambiguity in natural language.",
-          "Explain topic modeling and its application in document analysis."
+          "Differentiate Sobel and Canny edge detection, explain LSIS convolution, and write OpenCV code for both.",
+          "Compare Mean and Median filters on a 7x7 matrix, explain the Hough Transform, and perform morphological dilation and erosion."
         ]
       },
       {
-        "topic": "Syntactic Analysis, Chunking, Treebanks & Parsing",
+        "topic": "Image Segmentation (K-Means, Mean Shift, Graph Cut & Otsu)",
         "priority": "High",
-        "frequencyLabel": "Core topic (1 paper)",
+        "frequencyLabel": "Asked in 2 of 4 papers (both CV papers)",
         "years": [
-          2024
+          2025,
+          2023
         ],
         "questionCount": 4,
         "subtopics": [
-          "Role of chunking in syntactic analysis",
-          "Top-down vs. bottom-up parsing and greedy vs. exhaustive strategies",
-          "Manually annotated vs. automatically generated treebanks"
+          "Human segmentation criteria and subjective nature of segmentation",
+          "K-Means vs. Mean Shift segmentation, Graph Cut segmentation, and region splitting and merging",
+          "Optimal thresholding numerical using Otsu's method from a 3-bit histogram"
         ],
         "sampleQuestions": [
-          "Describe the differences between top-down and bottom-up parsing, and analyze trade-offs between greedy and exhaustive parsing.",
-          "Define chunking and explain how it helps in understanding sentence structure."
+          "What criteria do humans use to segment images? Explain K-Means/Mean Shift segmentation or Graph Cut segmentation.",
+          "Find the optimal threshold for the given 3-bit image histogram using Otsu's method."
         ]
       },
       {
-        "topic": "Regular Expressions & Web Scraping",
+        "topic": "Image Compression (JPEG & Huffman) & Enhancement",
         "priority": "High",
-        "frequencyLabel": "Core topic (1 paper)",
+        "frequencyLabel": "Asked in 2 of 4 papers (both CV papers)",
         "years": [
-          2024
+          2025,
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "Hue, brightness, saturation, contrast stretching, bit-plane slicing, and histogram equalization",
+          "JPEG compression algorithm and need for image compression",
+          "Huffman coding average code length calculation on an image matrix"
+        ],
+        "sampleQuestions": [
+          "Define hue, brightness, and saturation, and explain the JPEG compression algorithm in detail.",
+          "Calculate the average code length of the Huffman code for a given image matrix and explain histogram equalization."
+        ]
+      },
+      {
+        "topic": "Object Detection, Face Detection, Motion Analysis & CNNs",
+        "priority": "High",
+        "frequencyLabel": "Asked in 2 of 4 papers (both CV papers)",
+        "years": [
+          2025,
+          2023
+        ],
+        "questionCount": 4,
+        "subtopics": [
+          "YOLO working principle, architecture, recent version improvements, and object detection frameworks",
+          "OpenCV Haar Cascade face detection code and CNN architecture (pooling layer for dimensionality reduction)",
+          "Motion analysis frameworks and Motion History Images (MHI)"
+        ],
+        "sampleQuestions": [
+          "Explain YOLO architecture and improvements, and write OpenCV code to detect a face using Haar Cascades.",
+          "Describe a typical CNN architecture (identifying the dimensionality-reduction layer) and how Motion History Images encode motion."
+        ]
+      },
+      {
+        "topic": "Python Web Scraping & Ethics (Beautiful Soup / Scrapy)",
+        "priority": "Medium",
+        "frequencyLabel": "Asked in 2 of 4 papers",
+        "years": [
+          2024,
+          2023
         ],
         "questionCount": 3,
         "subtopics": [
-          "Use of regular expressions in text processing",
-          "Beautiful Soup vs. Scrapy for web scraping",
-          "Legal and ethical considerations in web scraping"
+          "Steps for Python web scraping to extract information from web pages",
+          "Beautiful Soup vs. Scrapy and legal/ethical considerations in NLP scraping"
         ],
         "sampleQuestions": [
-          "Explain the differences between Beautiful Soup and Scrapy for web scraping and discuss legal/ethical considerations."
+          "Explain the steps involved in Python web scraping, compare Beautiful Soup vs. Scrapy, and discuss legal/ethical considerations."
         ]
       },
       {
-        "topic": "POS Tagging & Named Entity Recognition (spaCy)",
+        "topic": "Chatbots, Dialog Systems & Conversation State",
         "priority": "Core",
-        "frequencyLabel": "Core topic (1 paper)",
+        "frequencyLabel": "Asked in 1 of 4 papers",
         "years": [
-          2024
+          2023
         ],
-        "questionCount": 2,
+        "questionCount": 3,
         "subtopics": [
-          "How spaCy performs NER and POS tagging",
-          "Evaluating baseline POS taggers using accuracy and F1-score"
+          "Objectives and use cases of chatbots / dialog systems",
+          "Managing conversation state and deep learning vs. rule-based chatbot approaches"
         ],
         "sampleQuestions": [
-          "Explain how spaCy identifies named entities and assigns POS tags, and evaluate a baseline tagger using accuracy and F1-score."
-        ]
-      },
-      {
-        "topic": "Text Representation & Classification (TF vs. TF-IDF)",
-        "priority": "Core",
-        "frequencyLabel": "Core topic (1 paper)",
-        "years": [
-          2024
-        ],
-        "questionCount": 1,
-        "subtopics": [
-          "Term Frequency (TF) vs. Inverse Document Frequency (TF-IDF) weighting",
-          "Effectiveness of lexical weighting in text classification tasks"
-        ],
-        "sampleQuestions": [
-          "Compare the effectiveness of Term Frequency (TF) and TF-IDF for text classification tasks."
+          "Explain conversation state management in a chatbot and compare deep learning vs. rule-based chatbot development."
         ]
       }
     ]
